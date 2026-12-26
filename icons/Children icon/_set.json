@@ -1,0 +1,17 @@
+{
+  "name": "Children icon",
+  "category": "Children",
+  "license": {
+    "title": "unknown"
+  },
+  "samples": [
+    "dinosaur",
+    "balloon",
+    "music",
+    "pinyin",
+    "numbers",
+    "weather",
+    "rocket",
+    "animals"
+  ]
+}

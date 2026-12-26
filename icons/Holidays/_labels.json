@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "vision-auto",
+    "model": "contact-sheet-review",
+    "at": "2026-12-25",
+    "reviewed": false,
+    "note": "自动识别生成初稿，待人工抽检；原有文件名已可读的保持英文语义名，仅修正拼写与 -alt 类无实义后缀"
+  },
+  "icons": {
+    "acorn": {
+      "zh": "橡果",
+      "en": "acorn",
+      "aliases": ["橡子", "坚果", "秋天", "nut", "oak", "autumn"]
+    },
+    "third-eye": {
+      "zh": "眉心轮",
+      "en": "third eye",
+      "aliases": ["第三只眼", "天眼", "眉心", "灵性", "ajna", "chakra", "third eye chakra"],
+      "original": "ajna"
+    },
+    "alien": {
+      "zh": "外星人",
+      "en": "alien",
+      "aliases": ["外星生物", "太空人", "飞碟", "extraterrestrial", "ufo", "space"]
+    },
+    "anarchy": {
+      "zh": "无政府主义",
+      "en": "anarchy",
+      "aliases": ["无政府", "反叛", "anarchism", "anarchy symbol", "punk"]
+    },
+    "ankh": {
+      "zh": "生命之符",
+      "en": "ankh",
+      "aliases": ["安卡", "埃及十字", "生命十字", "egyptian cross", "key of life", "egypt"]
+    },
+    "apple": {
+      "zh": "苹果",
+      "en": "apple",
+      "aliases": ["水果", "平安夜", "fruit", "red apple"]
+    },
+    "atheism": {
+      "zh": "无神论",
+      "en": "atheism",
+      "aliases": ["无神论标志", "原子", "atheist", "atom", "secular"]
+    },
+    "balloon": {
+      "zh": "气球",
+      "en": "balloon",
+      "aliases": ["派对气球", "生日", "party", "celebration", "birthday"]
+    },
+    "bat": {
+      "zh": "蝙蝠",
+      "en": "bat",
+      "aliases": ["万圣节蝙蝠", "夜行动物", "halloween", "vampire", "animal"]
+    },
+    "bread": {
+      "zh": "面包",
+      "en": "bread",
+      "aliases": ["烘焙", "主食", "吐司", "loaf", "bakery", "toast"]
+    },
+    "bunny": {
+      "zh": "兔子",
+      "en": "bunny",
+      "aliases": ["复活节兔子", "小兔", "兔子头", "rabbit", "easter bunny", "hare"]
+    },
+    "cake": {
+      "zh": "蛋糕",
+      "en": "cake",
+      "aliases": ["生日蛋糕", "甜点", "庆祝", "birthday cake", "dessert", "celebration"]
+    },
+    "candle": {
+      "zh": "蜡烛",
+      "en": "candle",
+      "aliases": ["烛光", "灯", "光明节", "flame", "light", "wax"]
+    },
+    "candy": {
+      "zh": "糖果",
+      "en": "candy",
+      "aliases": ["糖", "甜食", "包装糖", "sweets", "sweet", "sugar"]
+    },
+    "candy-cane": {
+      "zh": "拐杖糖",
+      "en": "candy cane",
+      "aliases": ["圣诞糖", "薄荷糖", "棍糖", "christmas candy", "peppermint", "cane sugar"],
+      "original": "candycane"
+    },
+    "carrot": {
+      "zh": "胡萝卜",
+      "en": "carrot",
+      "aliases": ["萝卜", "蔬菜", "雪人鼻子", "vegetable", "snowman nose"]
+    },
+    "celtic-cross": {
+      "zh": "凯尔特十字",
+      "en": "celtic cross",
+      "aliases": ["十字架", "凯尔特", "爱尔兰", "irish cross", "celtic", "ireland"]
+    },
+    "celtic-wheel": {
+      "zh": "凯尔特轮",
+      "en": "celtic wheel",
+      "aliases": ["凯尔特圆环", "太阳轮", "十字圆", "sun cross", "wheel", "celtic"]
+    },
+    "chai-life-symbol": {
+      "zh": "生命符号",
+      "en": "chai life symbol",
+      "aliases": ["希伯来生命符", "犹太生命", "chai", "hebrew", "life symbol", "judaism"],
+      "original": "chai"
+    },
+    "chef-hat": {
+      "zh": "厨师帽",
+      "en": "chef hat",
+      "aliases": ["厨师", "烹饪", "美食", "toque", "cook", "cooking", "food"],
+      "original": "chef"
+    },
+    "four-leaf-clover": {
+      "zh": "四叶草",
+      "en": "four-leaf clover",
+      "aliases": ["幸运草", "四叶苜蓿", "好运", "lucky clover", "luck", "four leaf clover"],
+      "original": "clover-alt"
+    },
+    "shamrock": {
+      "zh": "三叶草",
+      "en": "shamrock",
+      "aliases": ["爱尔兰三叶草", "圣帕特里克节", "三叶苜蓿", "clover", "irish", "st patrick", "ireland"],
+      "original": "clover"
+    },
+    "ten-commandments": {
+      "zh": "十诫",
+      "en": "ten commandments",
+      "aliases": ["十诫石板", "摩西", "石板", "tablets", "moses", "bible", "judaism"],
+      "original": "commandments"
+    },
+    "confucianism": {
+      "zh": "儒家",
+      "en": "confucianism",
+      "aliases": ["儒教", "孔子", "儒学", "confucian", "confucius", "chinese philosophy"]
+    },
+    "cookie": {
+      "zh": "饼干",
+      "en": "cookie",
+      "aliases": ["曲奇", "甜饼", "圣诞饼干", "biscuit", "sweets", "snack"]
+    },
+    "candy-corn": {
+      "zh": "玉米糖",
+      "en": "candy corn",
+      "aliases": ["万圣节糖", "玉米糖果", "halloween candy", "sweets", "corn"],
+      "original": "corn"
+    },
+    "cross": {
+      "zh": "十字架",
+      "en": "cross",
+      "aliases": ["基督教", "十字", "耶稣", "christian", "christianity", "jesus", "crucifix"]
+    },
+    "cupcake": {
+      "zh": "纸杯蛋糕",
+      "en": "cupcake",
+      "aliases": ["蛋糕", "甜点", "玛芬", "cake", "muffin", "dessert", "baking"]
+    },
+    "dharma-wheel": {
+      "zh": "法轮",
+      "en": "dharma wheel",
+      "aliases": ["佛教", "达摩轮", "八正道", "buddhism", "dharmachakra", "buddhist", "wheel of dharma"],
+      "original": "dharma"
+    },
+    "sugar-skull": {
+      "zh": "糖骷髅",
+      "en": "sugar skull",
+      "aliases": ["亡灵节", "墨西哥亡灵节", "骷髅头", "dia de los muertos", "day of the dead", "calavera", "mexico"],
+      "original": "dia-de-los-muertos"
+    },
+    "diya-lamp": {
+      "zh": "排灯节油灯",
+      "en": "diya lamp",
+      "aliases": ["排灯节", "灯节", "印度教", "diwali", "deepavali", "oil lamp", "hindu"],
+      "original": "diwali"
+    },
+    "dreidel": {
+      "zh": "光明节陀螺",
+      "en": "dreidel",
+      "aliases": ["陀螺", "犹太陀螺", "光明节", "hanukkah", "spinning top", "jewish"]
+    },
+    "drumstick": {
+      "zh": "鸡腿",
+      "en": "drumstick",
+      "aliases": ["火鸡腿", "感恩节", "鸡腿", "turkey leg", "chicken leg", "meat", "thanksgiving"]
+    },
+    "easter-egg": {
+      "zh": "复活节彩蛋",
+      "en": "easter egg",
+      "aliases": ["彩蛋", "复活节", "装饰蛋", "decorated egg", "easter", "egg"],
+      "original": "easter"
+    },
+    "egg": {
+      "zh": "蛋",
+      "en": "egg",
+      "aliases": ["鸡蛋", "复活节蛋", "蛋形", "easter egg", "chicken egg"]
+    },
+    "evolution-fish": {
+      "zh": "进化鱼",
+      "en": "evolution fish",
+      "aliases": ["进化", "达尔文", "长腿鱼", "darwin", "evolution", "fish with legs", "darwin fish"],
+      "original": "evolution"
+    },
+    "eye-of-horus": {
+      "zh": "荷鲁斯之眼",
+      "en": "eye of horus",
+      "aliases": ["埃及之眼", "鹰眼", "古埃及", "egyptian eye", "wedjat", "egypt", "protection"]
+    },
+    "faith-star": {
+      "zh": "信仰之星",
+      "en": "faith star",
+      "aliases": ["信仰", "星芒", "光芒", "star", "belief", "sparkle", "religion"],
+      "original": "faith"
+    },
+    "sparkler": {
+      "zh": "仙女棒",
+      "en": "sparkler",
+      "aliases": ["烟花棒", "手摇烟花", "火花", "fireworks", "sparkler stick", "celebration"],
+      "original": "firework-alt"
+    },
+    "firework-rocket": {
+      "zh": "火箭烟花",
+      "en": "firework rocket",
+      "aliases": ["烟花", "窜天猴", "礼花", "fireworks", "bottle rocket", "rocket firework"],
+      "original": "firework"
+    },
+    "flying-spaghetti-monster": {
+      "zh": "飞天面条神教",
+      "en": "flying spaghetti monster",
+      "aliases": ["飞天面条", "面条神", "pastafarian", "fsm", "spaghetti"],
+      "original": "fsm"
+    },
+    "gankyil": {
+      "zh": "吉祥旋",
+      "en": "gankyil",
+      "aliases": ["藏传佛教", "三旋", "吉祥结", "tibetan", "buddhism", "wheel of joy"]
+    },
+    "ghost": {
+      "zh": "幽灵",
+      "en": "ghost",
+      "aliases": ["鬼魂", "万圣节幽灵", "鬼", "halloween", "spirit", "boo"]
+    },
+    "gingerbread-man": {
+      "zh": "姜饼人",
+      "en": "gingerbread man",
+      "aliases": ["姜饼", "圣诞饼干", "gingerbread", "christmas cookie", "cookie"]
+    },
+    "ham": {
+      "zh": "火腿",
+      "en": "ham",
+      "aliases": ["圣诞火腿", "猪肉", "烤肉", "pork", "christmas ham", "meat"]
+    },
+    "hamsa": {
+      "zh": "法蒂玛之手",
+      "en": "hamsa",
+      "aliases": ["手掌护身符", "平安符", "手掌", "hand of fatima", "hand amulet", "protection", "judaism"]
+    },
+    "ice-cream": {
+      "zh": "冰淇淋",
+      "en": "ice cream",
+      "aliases": ["甜筒", "雪糕", "冰激凌", "icecream", "cone", "dessert", "summer"]
+    },
+    "jesus-fish": {
+      "zh": "耶稣鱼",
+      "en": "jesus fish",
+      "aliases": ["基督鱼", "鱼形", "基督教", "ichthys", "christian", "fish symbol"],
+      "original": "ichthys"
+    },
+    "jack-o-lantern": {
+      "zh": "南瓜灯",
+      "en": "jack-o-lantern",
+      "aliases": ["万圣节南瓜", "南瓜", "halloween pumpkin", "pumpkin", "carved pumpkin"]
+    },
+    "jediism": {
+      "zh": "绝地教",
+      "en": "jediism",
+      "aliases": ["绝地武士", "星球大战", "jedi", "star wars", "force", "religion"]
+    },
+    "khanda": {
+      "zh": "锡克教标志",
+      "en": "khanda",
+      "aliases": ["锡克教", "双刃剑", "sikh", "sikhism", "symbol"]
+    },
+    "kinara": {
+      "zh": "宽扎节烛台",
+      "en": "kinara",
+      "aliases": ["宽扎节", "七烛台", "kwanzaa", "candle holder", "candles"]
+    },
+    "lotus": {
+      "zh": "莲花",
+      "en": "lotus",
+      "aliases": ["荷花", "佛教", "禅", "flower", "buddhism", "water lily", "zen"]
+    },
+    "maple-leaf": {
+      "zh": "枫叶",
+      "en": "maple leaf",
+      "aliases": ["加拿大枫叶", "秋天", "落叶", "maple", "canada", "autumn", "leaf"],
+      "original": "mapel-leaf"
+    },
+    "menorah": {
+      "zh": "犹太烛台",
+      "en": "menorah",
+      "aliases": ["七枝烛台", "光明节烛台", "犹太教", "hanukkah", "jewish", "candelabrum"]
+    },
+    "middle-finger": {
+      "zh": "竖中指",
+      "en": "middle finger",
+      "aliases": ["中指", "手势", "无礼", "rude gesture", "hand gesture"]
+    },
+    "mistletoe": {
+      "zh": "槲寄生",
+      "en": "mistletoe",
+      "aliases": ["圣诞槲寄生", "亲吻", "christmas", "kiss", "plant", "berry"],
+      "original": "mistletow"
+    },
+    "mitten": {
+      "zh": "连指手套",
+      "en": "mitten",
+      "aliases": ["手套", "冬季手套", "圣诞手套", "glove", "winter", "christmas"],
+      "original": "mitt"
+    },
+    "mjolnir": {
+      "zh": "雷神之锤",
+      "en": "mjolnir",
+      "aliases": ["托尔之锤", "北欧神话", "雷神", "thor hammer", "thors hammer", "norse", "viking"]
+    },
+    "om": {
+      "zh": "唵符号",
+      "en": "om",
+      "aliases": ["印度教", "瑜伽", "曼陀罗", "hinduism", "yoga", "mantra", "aum"]
+    },
+    "ornament": {
+      "zh": "圣诞装饰球",
+      "en": "ornament",
+      "aliases": ["圣诞球", "挂饰", "装饰", "christmas ornament", "bauble", "decoration"]
+    },
+    "pentagram": {
+      "zh": "五芒星",
+      "en": "pentagram",
+      "aliases": ["五角星", "异教", "魔法", "pentacle", "star", "pagan", "wicca"]
+    },
+    "pie": {
+      "zh": "派",
+      "en": "pie",
+      "aliases": ["馅饼", "南瓜派", "甜点", "pumpkin pie", "tart", "dessert", "thanksgiving"]
+    },
+    "pilgrim-hat": {
+      "zh": "清教徒帽",
+      "en": "pilgrim hat",
+      "aliases": ["感恩节", "清教徒", "礼帽", "thanksgiving", "pilgrim", "hat", "puritan"],
+      "original": "pilgrim"
+    },
+    "eye-of-providence": {
+      "zh": "全视之眼",
+      "en": "eye of providence",
+      "aliases": ["上帝之眼", "金字塔", "光明会", "all seeing eye", "illuminati", "pyramid"],
+      "original": "providence"
+    },
+    "pumpkin": {
+      "zh": "南瓜",
+      "en": "pumpkin",
+      "aliases": ["万圣节南瓜", "南瓜灯", "halloween", "squash", "gourd"]
+    },
+    "rice": {
+      "zh": "米饭",
+      "en": "rice",
+      "aliases": ["碗", "筷子", "亚洲美食", "bowl", "chopsticks", "asian food", "grain"]
+    },
+    "rub-el-hizb": {
+      "zh": "鲁布·希兹卜",
+      "en": "rub el hizb",
+      "aliases": ["八角星", "伊斯兰符号", "八角形", "eight pointed star", "islamic symbol", "octagram"]
+    },
+    "santa": {
+      "zh": "圣诞老人",
+      "en": "santa",
+      "aliases": ["圣诞老人", "圣诞帽", "圣诞节", "santa claus", "father christmas", "christmas", "xmas"]
+    },
+    "chinese-folk-religion": {
+      "zh": "中国民间信仰",
+      "en": "chinese folk religion",
+      "aliases": ["民间信仰", "神明", "拜神", "shenism", "folk religion", "chinese religion"],
+      "original": "shenism"
+    },
+    "sleigh": {
+      "zh": "雪橇",
+      "en": "sleigh",
+      "aliases": ["圣诞雪橇", "雪车", "sled", "santa sleigh", "christmas", "winter"]
+    },
+    "cake-slice": {
+      "zh": "蛋糕切片",
+      "en": "cake slice",
+      "aliases": ["一块蛋糕", "派切片", "甜点", "slice of cake", "pie slice", "dessert"],
+      "original": "slice"
+    },
+    "snowman": {
+      "zh": "雪人",
+      "en": "snowman",
+      "aliases": ["堆雪人", "圣诞雪人", "snow man", "winter", "christmas"]
+    },
+    "spider": {
+      "zh": "蜘蛛",
+      "en": "spider",
+      "aliases": ["万圣节蜘蛛", "蛛形纲", "halloween", "arachnid", "insect"]
+    },
+    "star-and-crescent": {
+      "zh": "星月",
+      "en": "star and crescent",
+      "aliases": ["星月标志", "伊斯兰教", "星月旗", "crescent", "islam", "moon and star"],
+      "original": "star-crescent"
+    },
+    "star-of-david": {
+      "zh": "大卫之星",
+      "en": "star of david",
+      "aliases": ["六芒星", "犹太教", "六角星", "hexagram", "judaism", "jewish star", "magen david"],
+      "original": "star-david"
+    },
+    "stocking": {
+      "zh": "圣诞袜",
+      "en": "stocking",
+      "aliases": ["袜子", "圣诞礼物", "christmas stocking", "sock", "gift"]
+    },
+    "yin-yang": {
+      "zh": "太极",
+      "en": "yin yang",
+      "aliases": ["太极图", "阴阳", "太极符号", "道教", "yinyang", "yin-yang", "taiji", "taijitu", "daoism", "taoism"],
+      "original": "taijitu"
+    },
+    "tomoe": {
+      "zh": "巴纹",
+      "en": "tomoe",
+      "aliases": ["巴形", "三巴纹", "日本纹样", "japanese", "mitsudomoe", "symbol"]
+    },
+    "torah": {
+      "zh": "妥拉卷轴",
+      "en": "torah",
+      "aliases": ["犹太圣经", "摩西五经", "卷轴", "jewish", "scroll", "bible", "judaism"]
+    },
+    "torii": {
+      "zh": "鸟居",
+      "en": "torii",
+      "aliases": ["日本神社", "神道", "神社门", "japanese gate", "shinto", "shrine"]
+    },
+    "christmas-tree": {
+      "zh": "圣诞树",
+      "en": "christmas tree",
+      "aliases": ["圣诞", "松树", "节日树", "xmas", "pine", "holiday tree", "tree"],
+      "original": "tree"
+    },
+    "triple-goddess": {
+      "zh": "三相女神",
+      "en": "triple goddess",
+      "aliases": ["月相", "女神", "异教", "maiden mother crone", "pagan", "wicca", "moon phases"]
+    },
+    "triquetra": {
+      "zh": "凯尔特三角结",
+      "en": "triquetra",
+      "aliases": ["三角结", "三位一体", "凯尔特结", "trinity knot", "celtic knot", "trinity"]
+    },
+    "triskelion": {
+      "zh": "三曲腿图",
+      "en": "triskelion",
+      "aliases": ["三螺旋", "凯尔特", "三腿", "triskele", "celtic", "spiral", "triple spiral"]
+    },
+    "roast-turkey": {
+      "zh": "烤火鸡",
+      "en": "roast turkey",
+      "aliases": ["感恩节火鸡", "火鸡", "thanksgiving turkey", "roast", "turkey dinner"],
+      "original": "turkey-alt"
+    },
+    "turkey": {
+      "zh": "火鸡",
+      "en": "turkey",
+      "aliases": ["感恩节", "家禽", "thanksgiving", "bird", "poultry"]
+    },
+    "umoja": {
+      "zh": "团结",
+      "en": "umoja",
+      "aliases": ["宽扎节", "团结象征", "kwanzaa", "unity", "symbol"]
+    },
+    "hearts": {
+      "zh": "爱心",
+      "en": "hearts",
+      "aliases": ["心形", "多颗爱心", "情人节", "love", "heart", "valentines", "romance"],
+      "original": "valentine-alt"
+    },
+    "heart": {
+      "zh": "心形",
+      "en": "heart",
+      "aliases": ["爱心", "情人节", "爱", "love", "valentines", "romance"],
+      "original": "valentine"
+    },
+    "peace-sign": {
+      "zh": "剪刀手",
+      "en": "peace sign",
+      "aliases": ["胜利手势", "V字手势", "和平", "victory", "v sign", "peace", "hand gesture"],
+      "original": "victory"
+    },
+    "spider-web": {
+      "zh": "蜘蛛网",
+      "en": "spider web",
+      "aliases": ["蛛网", "万圣节", "cobweb", "halloween", "web", "net"],
+      "original": "web"
+    },
+    "wedding-cake": {
+      "zh": "婚礼蛋糕",
+      "en": "wedding cake",
+      "aliases": ["结婚", "多层蛋糕", "庆典", "marriage", "tiered cake", "celebration"]
+    },
+    "wheat": {
+      "zh": "麦穗",
+      "en": "wheat",
+      "aliases": ["小麦", "丰收", "谷物", "grain", "harvest", "cereal"]
+    },
+    "witch-hat": {
+      "zh": "女巫帽",
+      "en": "witch hat",
+      "aliases": ["万圣节", "巫师帽", "魔法", "halloween", "wizard hat", "magic"],
+      "original": "witch"
+    },
+    "yiguandao": {
+      "zh": "一贯道",
+      "en": "yiguandao",
+      "aliases": ["一贯道标志", "宗教", "i kuan tao", "religion", "symbol"]
+    }
+  }
+}

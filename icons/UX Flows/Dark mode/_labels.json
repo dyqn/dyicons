@@ -1,0 +1,4423 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "name-derived",
+    "model": "scripts/icon-terms.json",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "依据原英文名 + 词表生成的中英文标签，未逐图视觉复核"
+  },
+  "icons": {
+    "animation-camera": {
+      "zh": "动画相机",
+      "en": "animation camera",
+      "aliases": [],
+      "original": "Animationcamera-24px"
+    },
+    "animation-clock": {
+      "zh": "动画时钟",
+      "en": "animation clock",
+      "aliases": [],
+      "original": "Animationclock-24px"
+    },
+    "animation-motion-diagonal-down-left-1": {
+      "zh": "动画运动对角下左1",
+      "en": "animation motion diagonal down left 1",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownleft1-24px"
+    },
+    "animation-motion-diagonal-down-left-2": {
+      "zh": "动画运动对角下左2",
+      "en": "animation motion diagonal down left 2",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownleft2-24px"
+    },
+    "animation-motion-diagonal-down-left-3": {
+      "zh": "动画运动对角下左3",
+      "en": "animation motion diagonal down left 3",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownleft3-24px"
+    },
+    "animation-motion-diagonal-down-left-4": {
+      "zh": "动画运动对角下左4",
+      "en": "animation motion diagonal down left 4",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownleft4-24px"
+    },
+    "animation-motion-diagonal-down-left-5": {
+      "zh": "动画运动对角下左5",
+      "en": "animation motion diagonal down left 5",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownleft5-24px"
+    },
+    "animation-motion-diagonal-down-right-1": {
+      "zh": "动画运动对角下右1",
+      "en": "animation motion diagonal down right 1",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownright1-24px"
+    },
+    "animation-motion-diagonal-down-right-2": {
+      "zh": "动画运动对角下右2",
+      "en": "animation motion diagonal down right 2",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownright2-24px"
+    },
+    "animation-motion-diagonal-down-right-3": {
+      "zh": "动画运动对角下右3",
+      "en": "animation motion diagonal down right 3",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownright3-24px"
+    },
+    "animation-motion-diagonal-down-right-4": {
+      "zh": "动画运动对角下右4",
+      "en": "animation motion diagonal down right 4",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownright4-24px"
+    },
+    "animation-motion-diagonal-down-right-5": {
+      "zh": "动画运动对角下右5",
+      "en": "animation motion diagonal down right 5",
+      "aliases": [],
+      "original": "Animationmotiondiagonaldownright5-24px"
+    },
+    "animation-motion-diagonal-up-left-1": {
+      "zh": "动画运动对角上左1",
+      "en": "animation motion diagonal up left 1",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupleft1-24px"
+    },
+    "animation-motion-diagonal-up-left-2": {
+      "zh": "动画运动对角上左2",
+      "en": "animation motion diagonal up left 2",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupleft2-24px"
+    },
+    "animation-motion-diagonal-up-left-3": {
+      "zh": "动画运动对角上左3",
+      "en": "animation motion diagonal up left 3",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupleft3-24px"
+    },
+    "animation-motion-diagonal-up-left-4": {
+      "zh": "动画运动对角上左4",
+      "en": "animation motion diagonal up left 4",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupleft4-24px"
+    },
+    "animation-motion-diagonal-up-left-5": {
+      "zh": "动画运动对角上左5",
+      "en": "animation motion diagonal up left 5",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupleft5-24px"
+    },
+    "animation-motion-diagonal-up-right-1": {
+      "zh": "动画运动对角上右1",
+      "en": "animation motion diagonal up right 1",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupright1-24px"
+    },
+    "animation-motion-diagonal-up-right-2": {
+      "zh": "动画运动对角上右2",
+      "en": "animation motion diagonal up right 2",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupright2-24px"
+    },
+    "animation-motion-diagonal-up-right-3": {
+      "zh": "动画运动对角上右3",
+      "en": "animation motion diagonal up right 3",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupright3-24px"
+    },
+    "animation-motion-diagonal-up-right-4": {
+      "zh": "动画运动对角上右4",
+      "en": "animation motion diagonal up right 4",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupright4-24px"
+    },
+    "animation-motion-diagonal-up-right-5": {
+      "zh": "动画运动对角上右5",
+      "en": "animation motion diagonal up right 5",
+      "aliases": [],
+      "original": "Animationmotiondiagonalupright5-24px"
+    },
+    "animation-motion-down-1": {
+      "zh": "动画运动下1",
+      "en": "animation motion down 1",
+      "aliases": [],
+      "original": "Animationmotiondown1-24px"
+    },
+    "animation-motion-down-2": {
+      "zh": "动画运动下2",
+      "en": "animation motion down 2",
+      "aliases": [],
+      "original": "Animationmotiondown2-24px"
+    },
+    "animation-motion-down-3": {
+      "zh": "动画运动下3",
+      "en": "animation motion down 3",
+      "aliases": [],
+      "original": "Animationmotiondown3-24px"
+    },
+    "animation-motion-down-4": {
+      "zh": "动画运动下4",
+      "en": "animation motion down 4",
+      "aliases": [],
+      "original": "Animationmotiondown4-24px"
+    },
+    "animation-motion-down-5": {
+      "zh": "动画运动下5",
+      "en": "animation motion down 5",
+      "aliases": [],
+      "original": "Animationmotiondown5-24px"
+    },
+    "animation-motion-left": {
+      "zh": "动画运动左",
+      "en": "animation motion left",
+      "aliases": [],
+      "original": "Animationmotionleft-24px"
+    },
+    "animation-motion-left-1": {
+      "zh": "动画运动左1",
+      "en": "animation motion left 1",
+      "aliases": [],
+      "original": "Animationmotionleft1-24px"
+    },
+    "animation-motion-left-2": {
+      "zh": "动画运动左2",
+      "en": "animation motion left 2",
+      "aliases": [],
+      "original": "Animationmotionleft2-24px"
+    },
+    "animation-motion-left-3": {
+      "zh": "动画运动左3",
+      "en": "animation motion left 3",
+      "aliases": [],
+      "original": "Animationmotionleft3-24px"
+    },
+    "animation-motion-left-4": {
+      "zh": "动画运动左4",
+      "en": "animation motion left 4",
+      "aliases": [],
+      "original": "Animationmotionleft4-24px"
+    },
+    "animation-motion-left-5": {
+      "zh": "动画运动左5",
+      "en": "animation motion left 5",
+      "aliases": [],
+      "original": "Animationmotionleft5-24px"
+    },
+    "animation-motion-right": {
+      "zh": "动画运动右",
+      "en": "animation motion right",
+      "aliases": [],
+      "original": "Animationmotionright-24px"
+    },
+    "animation-motion-right-1": {
+      "zh": "动画运动右1",
+      "en": "animation motion right 1",
+      "aliases": [],
+      "original": "Animationmotionright1-24px"
+    },
+    "animation-motion-right-2": {
+      "zh": "动画运动右2",
+      "en": "animation motion right 2",
+      "aliases": [],
+      "original": "Animationmotionright2-24px"
+    },
+    "animation-motion-right-3": {
+      "zh": "动画运动右3",
+      "en": "animation motion right 3",
+      "aliases": [],
+      "original": "Animationmotionright3-24px"
+    },
+    "animation-motion-right-4": {
+      "zh": "动画运动右4",
+      "en": "animation motion right 4",
+      "aliases": [],
+      "original": "Animationmotionright4-24px"
+    },
+    "animation-motion-right-5": {
+      "zh": "动画运动右5",
+      "en": "animation motion right 5",
+      "aliases": [],
+      "original": "Animationmotionright5-24px"
+    },
+    "animation-motion-up-1": {
+      "zh": "动画运动上1",
+      "en": "animation motion up 1",
+      "aliases": [],
+      "original": "Animationmotionup1-24px"
+    },
+    "animation-motion-up-2": {
+      "zh": "动画运动上2",
+      "en": "animation motion up 2",
+      "aliases": [],
+      "original": "Animationmotionup2-24px"
+    },
+    "animation-motion-up-3": {
+      "zh": "动画运动上3",
+      "en": "animation motion up 3",
+      "aliases": [],
+      "original": "Animationmotionup3-24px"
+    },
+    "animation-motion-up-4": {
+      "zh": "动画运动上4",
+      "en": "animation motion up 4",
+      "aliases": [],
+      "original": "Animationmotionup4-24px"
+    },
+    "animation-motion-up-5": {
+      "zh": "动画运动上5",
+      "en": "animation motion up 5",
+      "aliases": [],
+      "original": "Animationmotionup5-24px"
+    },
+    "animation-play": {
+      "zh": "动画播放",
+      "en": "animation play",
+      "aliases": [],
+      "original": "Animationplay-24px"
+    },
+    "animation-ray-1": {
+      "zh": "动画光线1",
+      "en": "animation ray 1",
+      "aliases": [],
+      "original": "Animationray1-24px"
+    },
+    "animation-ray-2": {
+      "zh": "动画光线2",
+      "en": "animation ray 2",
+      "aliases": [],
+      "original": "Animationray2-24px"
+    },
+    "animation-stopwatch": {
+      "zh": "动画秒表",
+      "en": "animation stopwatch",
+      "aliases": [],
+      "original": "Animationstopwatch-24px"
+    },
+    "arrow-3-down": {
+      "zh": "箭头3下",
+      "en": "arrow 3 down",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrow3down-24px"
+    },
+    "arrow-3-left": {
+      "zh": "箭头3左",
+      "en": "arrow 3 left",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrow3left-24px"
+    },
+    "arrow-3-right": {
+      "zh": "箭头3右",
+      "en": "arrow 3 right",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrow3right-24px"
+    },
+    "arrow-3-up": {
+      "zh": "箭头3上",
+      "en": "arrow 3 up",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrow3up-24px"
+    },
+    "arrow-bottom-left": {
+      "zh": "箭头底部左",
+      "en": "arrow bottom left",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowbottomleft-24px"
+    },
+    "arrow-bottom-left-2": {
+      "zh": "箭头底部左2",
+      "en": "arrow bottom left 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowbottomleft2-24px"
+    },
+    "arrow-bottom-right": {
+      "zh": "箭头底部右",
+      "en": "arrow bottom right",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowbottomright-24px"
+    },
+    "arrow-bottom-right-2": {
+      "zh": "箭头底部右2",
+      "en": "arrow bottom right 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowbottomright2-24px"
+    },
+    "arrow-collapse-diagonal-1": {
+      "zh": "箭头折叠对角1",
+      "en": "arrow collapse diagonal 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowcollapsediagonal1-24px"
+    },
+    "arrow-collapse-diagonal-2": {
+      "zh": "箭头折叠对角2",
+      "en": "arrow collapse diagonal 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowcollapsediagonal2-24px"
+    },
+    "arrow-collapse-height-1": {
+      "zh": "箭头折叠高度1",
+      "en": "arrow collapse height 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowcollapseheight1-24px"
+    },
+    "arrow-collapse-height-2": {
+      "zh": "箭头折叠高度2",
+      "en": "arrow collapse height 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowcollapseheight2-24px"
+    },
+    "arrow-collapse-height-3": {
+      "zh": "箭头折叠高度3",
+      "en": "arrow collapse height 3",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowcollapseheight3-24px"
+    },
+    "arrow-collapse-width-1": {
+      "zh": "箭头折叠宽度1",
+      "en": "arrow collapse width 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowcollapsewidth1-24px"
+    },
+    "arrow-collapse-width-2": {
+      "zh": "箭头折叠宽度2",
+      "en": "arrow collapse width 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowcollapsewidth2-24px"
+    },
+    "arrow-collapse-width-3-1": {
+      "zh": "箭头折叠宽度31",
+      "en": "arrow collapse width 3 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowcollapsewidth3-24px.1"
+    },
+    "arrow-down": {
+      "zh": "箭头下",
+      "en": "arrow down",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowdown-24px"
+    },
+    "arrow-down-2": {
+      "zh": "箭头下2",
+      "en": "arrow down 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowdown2-24px"
+    },
+    "arrow-expand-diagonal-1": {
+      "zh": "箭头展开对角1",
+      "en": "arrow expand diagonal 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowexpanddiagonal1-24px"
+    },
+    "arrow-expand-diagonal-2": {
+      "zh": "箭头展开对角2",
+      "en": "arrow expand diagonal 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowexpanddiagonal2-24px"
+    },
+    "arrow-expand-height-1": {
+      "zh": "箭头展开高度1",
+      "en": "arrow expand height 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowexpandheight1-24px"
+    },
+    "arrow-expand-height-2": {
+      "zh": "箭头展开高度2",
+      "en": "arrow expand height 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowexpandheight2-24px"
+    },
+    "arrow-expand-height-3": {
+      "zh": "箭头展开高度3",
+      "en": "arrow expand height 3",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowexpandheight3-24px"
+    },
+    "arrow-expand-width-1": {
+      "zh": "箭头展开宽度1",
+      "en": "arrow expand width 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowexpandwidth1-24px"
+    },
+    "arrow-expand-width-2": {
+      "zh": "箭头展开宽度2",
+      "en": "arrow expand width 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowexpandwidth2-24px"
+    },
+    "arrow-expand-width-3": {
+      "zh": "箭头展开宽度3",
+      "en": "arrow expand width 3",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowexpandwidth3-24px"
+    },
+    "arrow-left": {
+      "zh": "箭头左",
+      "en": "arrow left",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowleft-24px"
+    },
+    "arrow-left-2": {
+      "zh": "箭头左2",
+      "en": "arrow left 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowleft2-24px"
+    },
+    "arrow-move-1": {
+      "zh": "箭头移动1",
+      "en": "arrow move 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmove1-24px"
+    },
+    "arrow-move-2": {
+      "zh": "箭头移动2",
+      "en": "arrow move 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmove2-24px"
+    },
+    "arrow-move-3": {
+      "zh": "箭头移动3",
+      "en": "arrow move 3",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmove3-24px"
+    },
+    "arrow-move-4": {
+      "zh": "箭头移动4",
+      "en": "arrow move 4",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmove4-24px"
+    },
+    "arrow-move-5": {
+      "zh": "箭头移动5",
+      "en": "arrow move 5",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmove5-24px"
+    },
+    "arrow-move-6": {
+      "zh": "箭头移动6",
+      "en": "arrow move 6",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmove6-24px"
+    },
+    "arrow-move-diagonal-1": {
+      "zh": "箭头移动对角1",
+      "en": "arrow move diagonal 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmovediagonal1-24px"
+    },
+    "arrow-move-diagonal-2": {
+      "zh": "箭头移动对角2",
+      "en": "arrow move diagonal 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmovediagonal2-24px"
+    },
+    "arrow-move-diagonal-3": {
+      "zh": "箭头移动对角3",
+      "en": "arrow move diagonal 3",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmovediagonal3-24px"
+    },
+    "arrow-move-diagonal-4": {
+      "zh": "箭头移动对角4",
+      "en": "arrow move diagonal 4",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmovediagonal4-24px"
+    },
+    "arrow-move-down": {
+      "zh": "箭头移动下",
+      "en": "arrow move down",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmovedown-24px"
+    },
+    "arrow-move-left": {
+      "zh": "箭头移动左",
+      "en": "arrow move left",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmoveleft-24px"
+    },
+    "arrow-move-right": {
+      "zh": "箭头移动右",
+      "en": "arrow move right",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmoveright-24px"
+    },
+    "arrow-move-up": {
+      "zh": "箭头移动上",
+      "en": "arrow move up",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowmoveup-24px"
+    },
+    "arrow-refresh-1": {
+      "zh": "箭头刷新1",
+      "en": "arrow refresh 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowrefresh1-24px"
+    },
+    "arrow-refresh-2": {
+      "zh": "箭头刷新2",
+      "en": "arrow refresh 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowrefresh2-24px"
+    },
+    "arrow-refresh-3": {
+      "zh": "箭头刷新3",
+      "en": "arrow refresh 3",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowrefresh3-24px"
+    },
+    "arrow-refresh-4": {
+      "zh": "箭头刷新4",
+      "en": "arrow refresh 4",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowrefresh4-24px"
+    },
+    "arrow-refresh-5": {
+      "zh": "箭头刷新5",
+      "en": "arrow refresh 5",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowrefresh5-24px"
+    },
+    "arrow-refresh-6": {
+      "zh": "箭头刷新6",
+      "en": "arrow refresh 6",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowrefresh6-24px"
+    },
+    "arrow-refresh-7": {
+      "zh": "箭头刷新7",
+      "en": "arrow refresh 7",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowrefresh7-24px"
+    },
+    "arrow-refresh-8": {
+      "zh": "箭头刷新8",
+      "en": "arrow refresh 8",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowrefresh8-24px"
+    },
+    "arrow-reset-down-1": {
+      "zh": "箭头重置下1",
+      "en": "arrow reset down 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowresetdown1-24px"
+    },
+    "arrow-reset-down-2": {
+      "zh": "箭头重置下2",
+      "en": "arrow reset down 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowresetdown2-24px"
+    },
+    "arrow-reset-left-1": {
+      "zh": "箭头重置左1",
+      "en": "arrow reset left 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowresetleft1-24px"
+    },
+    "arrow-reset-left-2": {
+      "zh": "箭头重置左2",
+      "en": "arrow reset left 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowresetleft2-24px"
+    },
+    "arrow-reset-right-1": {
+      "zh": "箭头重置右1",
+      "en": "arrow reset right 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowresetright1-24px"
+    },
+    "arrow-reset-right-2": {
+      "zh": "箭头重置右2",
+      "en": "arrow reset right 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowresetright2-24px"
+    },
+    "arrow-reset-up-1": {
+      "zh": "箭头重置上1",
+      "en": "arrow reset up 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowresetup1-24px"
+    },
+    "arrow-reset-up-2": {
+      "zh": "箭头重置上2",
+      "en": "arrow reset up 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowresetup2-24px"
+    },
+    "arrow-right": {
+      "zh": "箭头右",
+      "en": "arrow right",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowright-24px"
+    },
+    "arrow-right-2": {
+      "zh": "箭头右2",
+      "en": "arrow right 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowright2-24px"
+    },
+    "arrow-size-diagonal-1": {
+      "zh": "箭头尺寸对角1",
+      "en": "arrow size diagonal 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowsizediagonal1-24px"
+    },
+    "arrow-size-diagonal-2": {
+      "zh": "箭头尺寸对角2",
+      "en": "arrow size diagonal 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowsizediagonal2-24px"
+    },
+    "arrow-size-height": {
+      "zh": "箭头尺寸高度",
+      "en": "arrow size height",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowsizeheight-24px"
+    },
+    "arrow-size-width": {
+      "zh": "箭头尺寸宽度",
+      "en": "arrow size width",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowsizewidth-24px"
+    },
+    "arrow-top-left": {
+      "zh": "箭头顶部左",
+      "en": "arrow top left",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowtopleft-24px"
+    },
+    "arrow-top-left-2": {
+      "zh": "箭头顶部左2",
+      "en": "arrow top left 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowtopleft2-24px"
+    },
+    "arrow-top-right": {
+      "zh": "箭头顶部右",
+      "en": "arrow top right",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowtopright-24px"
+    },
+    "arrow-top-right-2": {
+      "zh": "箭头顶部右2",
+      "en": "arrow top right 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowtopright2-24px"
+    },
+    "arrow-turn-down-1": {
+      "zh": "箭头转弯下1",
+      "en": "arrow turn down 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowturndown1-24px"
+    },
+    "arrow-turn-down-2": {
+      "zh": "箭头转弯下2",
+      "en": "arrow turn down 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowturndown2-24px"
+    },
+    "arrow-turn-left-1": {
+      "zh": "箭头转弯左1",
+      "en": "arrow turn left 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowturnleft1-24px"
+    },
+    "arrow-turn-left-2": {
+      "zh": "箭头转弯左2",
+      "en": "arrow turn left 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowturnleft2-24px"
+    },
+    "arrow-turn-right-1": {
+      "zh": "箭头转弯右1",
+      "en": "arrow turn right 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowturnright1-24px"
+    },
+    "arrow-turn-right-2": {
+      "zh": "箭头转弯右2",
+      "en": "arrow turn right 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowturnright2-24px"
+    },
+    "arrow-turn-up-1": {
+      "zh": "箭头转弯上1",
+      "en": "arrow turn up 1",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowturnup1-24px"
+    },
+    "arrow-turn-up-2": {
+      "zh": "箭头转弯上2",
+      "en": "arrow turn up 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowturnup2-24px"
+    },
+    "arrow-up": {
+      "zh": "箭头上",
+      "en": "arrow up",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowup-24px"
+    },
+    "arrow-up-2": {
+      "zh": "箭头上2",
+      "en": "arrow up 2",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Arrowup2-24px"
+    },
+    "chevron-collapse-diagonal-1": {
+      "zh": "折角折叠对角1",
+      "en": "chevron collapse diagonal 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevroncollapsediagonal1-24px"
+    },
+    "chevron-collapse-diagonal-2": {
+      "zh": "折角折叠对角2",
+      "en": "chevron collapse diagonal 2",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevroncollapsediagonal2-24px"
+    },
+    "chevron-collapse-height": {
+      "zh": "折角折叠高度",
+      "en": "chevron collapse height",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevroncollapseheight-24px"
+    },
+    "chevron-collapse-width": {
+      "zh": "折角折叠宽度",
+      "en": "chevron collapse width",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevroncollapsewidth-24px"
+    },
+    "chevron-collapse-diagonal-special": {
+      "zh": "折角折叠对角特殊",
+      "en": "chevron collapse diagonal special",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevroncollpasediagonalspecial-24px"
+    },
+    "chevron-collapse-special": {
+      "zh": "折角折叠特殊",
+      "en": "chevron collapse special",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevroncollpasespecial-24px"
+    },
+    "chevron-diagonal-1-1": {
+      "zh": "折角对角11",
+      "en": "chevron diagonal 1 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonal1-24px-1"
+    },
+    "chevron-diagonal-1": {
+      "zh": "折角对角1",
+      "en": "chevron diagonal 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonal1-24px"
+    },
+    "chevron-diagonal-3": {
+      "zh": "折角对角3",
+      "en": "chevron diagonal 3",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonal3-24px"
+    },
+    "chevron-diagonal-4": {
+      "zh": "折角对角4",
+      "en": "chevron diagonal 4",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonal4-24px"
+    },
+    "chevron-diagonal-double-1": {
+      "zh": "折角对角双1",
+      "en": "chevron diagonal double 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonaldouble1-24px"
+    },
+    "chevron-diagonal-double-2": {
+      "zh": "折角对角双2",
+      "en": "chevron diagonal double 2",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonaldouble2-24px"
+    },
+    "chevron-diagonal-double-3": {
+      "zh": "折角对角双3",
+      "en": "chevron diagonal double 3",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonaldouble3-24px"
+    },
+    "chevron-diagonal-double-4": {
+      "zh": "折角对角双4",
+      "en": "chevron diagonal double 4",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonaldouble4-24px"
+    },
+    "chevron-diagonal-double-5": {
+      "zh": "折角对角双5",
+      "en": "chevron diagonal double 5",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonaldouble5-24px"
+    },
+    "chevron-diagonal-double-6": {
+      "zh": "折角对角双6",
+      "en": "chevron diagonal double 6",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonaldouble6-24px"
+    },
+    "chevron-diagonal-double-7": {
+      "zh": "折角对角双7",
+      "en": "chevron diagonal double 7",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonaldouble7-24px"
+    },
+    "chevron-diagonal-double-8": {
+      "zh": "折角对角双8",
+      "en": "chevron diagonal double 8",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondiagonaldouble8-24px"
+    },
+    "chevron-down": {
+      "zh": "折角下",
+      "en": "chevron down",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondown-24px"
+    },
+    "chevron-down-double-1": {
+      "zh": "折角下双1",
+      "en": "chevron down double 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondowndouble1-24px"
+    },
+    "chevron-down-double-2": {
+      "zh": "折角下双2",
+      "en": "chevron down double 2",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevrondowndouble2-24px"
+    },
+    "chevron-expand-diagonal-1": {
+      "zh": "折角展开对角1",
+      "en": "chevron expand diagonal 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronexpanddiagonal1-24px"
+    },
+    "chevron-expand-diagonal-2": {
+      "zh": "折角展开对角2",
+      "en": "chevron expand diagonal 2",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronexpanddiagonal2-24px"
+    },
+    "chevron-expand-diagonal-special": {
+      "zh": "折角展开对角特殊",
+      "en": "chevron expand diagonal special",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronexpanddiagonalspecial-24px"
+    },
+    "chevron-expand-height": {
+      "zh": "折角展开高度",
+      "en": "chevron expand height",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronexpandheight-24px"
+    },
+    "chevron-expand-special": {
+      "zh": "折角展开特殊",
+      "en": "chevron expand special",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronexpandspecial-24px"
+    },
+    "chevron-expand-width": {
+      "zh": "折角展开宽度",
+      "en": "chevron expand width",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronexpandwidth-24px"
+    },
+    "chevron-left": {
+      "zh": "折角左",
+      "en": "chevron left",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronleft-24px"
+    },
+    "chevron-left-double-1": {
+      "zh": "折角左双1",
+      "en": "chevron left double 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronleftdouble1-24px"
+    },
+    "chevron-left-double-2": {
+      "zh": "折角左双2",
+      "en": "chevron left double 2",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronleftdouble2-24px"
+    },
+    "chevron-right": {
+      "zh": "折角右",
+      "en": "chevron right",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronright-24px"
+    },
+    "chevron-right-double-1": {
+      "zh": "折角右双1",
+      "en": "chevron right double 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronrightdouble1-24px"
+    },
+    "chevron-right-double-2": {
+      "zh": "折角右双2",
+      "en": "chevron right double 2",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronrightdouble2-24px"
+    },
+    "chevron-up": {
+      "zh": "折角上",
+      "en": "chevron up",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronup-24px"
+    },
+    "chevron-up-double-1": {
+      "zh": "折角上双1",
+      "en": "chevron up double 1",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronupdouble1-24px"
+    },
+    "chevron-up-double-2": {
+      "zh": "折角上双2",
+      "en": "chevron up double 2",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Chevronupdouble2-24px"
+    },
+    "connector-down-1": {
+      "zh": "连接线下1",
+      "en": "connector down 1",
+      "aliases": [],
+      "original": "Connectordown1-24px"
+    },
+    "connector-down-2": {
+      "zh": "连接线下2",
+      "en": "connector down 2",
+      "aliases": [],
+      "original": "Connectordown2-24px"
+    },
+    "connector-down-3": {
+      "zh": "连接线下3",
+      "en": "connector down 3",
+      "aliases": [],
+      "original": "Connectordown3-24px"
+    },
+    "connector-down-4": {
+      "zh": "连接线下4",
+      "en": "connector down 4",
+      "aliases": [],
+      "original": "Connectordown4-24px"
+    },
+    "connector-down-6": {
+      "zh": "连接线下6",
+      "en": "connector down 6",
+      "aliases": [],
+      "original": "Connectordown6-24px"
+    },
+    "connector-down-7": {
+      "zh": "连接线下7",
+      "en": "connector down 7",
+      "aliases": [],
+      "original": "Connectordown7-24px"
+    },
+    "connector-down-8": {
+      "zh": "连接线下8",
+      "en": "connector down 8",
+      "aliases": [],
+      "original": "Connectordown8-24px"
+    },
+    "connector-left-1": {
+      "zh": "连接线左1",
+      "en": "connector left 1",
+      "aliases": [],
+      "original": "Connectorleft1-24px"
+    },
+    "connector-left-2": {
+      "zh": "连接线左2",
+      "en": "connector left 2",
+      "aliases": [],
+      "original": "Connectorleft2-24px"
+    },
+    "connector-left-3": {
+      "zh": "连接线左3",
+      "en": "connector left 3",
+      "aliases": [],
+      "original": "Connectorleft3-24px"
+    },
+    "connector-left-4": {
+      "zh": "连接线左4",
+      "en": "connector left 4",
+      "aliases": [],
+      "original": "Connectorleft4-24px"
+    },
+    "connector-left-5": {
+      "zh": "连接线左5",
+      "en": "connector left 5",
+      "aliases": [],
+      "original": "Connectorleft5-24px"
+    },
+    "connector-left-6": {
+      "zh": "连接线左6",
+      "en": "connector left 6",
+      "aliases": [],
+      "original": "Connectorleft6-24px"
+    },
+    "connector-left-7": {
+      "zh": "连接线左7",
+      "en": "connector left 7",
+      "aliases": [],
+      "original": "Connectorleft7-24px"
+    },
+    "connector-left-8": {
+      "zh": "连接线左8",
+      "en": "connector left 8",
+      "aliases": [],
+      "original": "Connectorleft8-24px"
+    },
+    "connector-right-1": {
+      "zh": "连接线右1",
+      "en": "connector right 1",
+      "aliases": [],
+      "original": "Connectorright1-24px"
+    },
+    "connector-right-2": {
+      "zh": "连接线右2",
+      "en": "connector right 2",
+      "aliases": [],
+      "original": "Connectorright2-24px"
+    },
+    "connector-right-3": {
+      "zh": "连接线右3",
+      "en": "connector right 3",
+      "aliases": [],
+      "original": "Connectorright3-24px"
+    },
+    "connector-right-4": {
+      "zh": "连接线右4",
+      "en": "connector right 4",
+      "aliases": [],
+      "original": "Connectorright4-24px"
+    },
+    "connector-right-5": {
+      "zh": "连接线右5",
+      "en": "connector right 5",
+      "aliases": [],
+      "original": "Connectorright5-24px"
+    },
+    "connector-right-6": {
+      "zh": "连接线右6",
+      "en": "connector right 6",
+      "aliases": [],
+      "original": "Connectorright6-24px"
+    },
+    "connector-right-7": {
+      "zh": "连接线右7",
+      "en": "connector right 7",
+      "aliases": [],
+      "original": "Connectorright7-24px"
+    },
+    "connector-right-8": {
+      "zh": "连接线右8",
+      "en": "connector right 8",
+      "aliases": [],
+      "original": "Connectorright8-24px"
+    },
+    "connector-split-down-1": {
+      "zh": "连接线分叉下1",
+      "en": "connector split down 1",
+      "aliases": [],
+      "original": "Connectorsplitdown1-24px"
+    },
+    "connector-split-down-10": {
+      "zh": "连接线分叉下10",
+      "en": "connector split down 10",
+      "aliases": [],
+      "original": "Connectorsplitdown10-24px"
+    },
+    "connector-split-down-11": {
+      "zh": "连接线分叉下11",
+      "en": "connector split down 11",
+      "aliases": [],
+      "original": "Connectorsplitdown11-24px"
+    },
+    "connector-split-down-12": {
+      "zh": "连接线分叉下12",
+      "en": "connector split down 12",
+      "aliases": [],
+      "original": "Connectorsplitdown12-24px"
+    },
+    "connector-split-down-13": {
+      "zh": "连接线分叉下13",
+      "en": "connector split down 13",
+      "aliases": [],
+      "original": "Connectorsplitdown13-24px"
+    },
+    "connector-split-down-14": {
+      "zh": "连接线分叉下14",
+      "en": "connector split down 14",
+      "aliases": [],
+      "original": "Connectorsplitdown14-24px"
+    },
+    "connector-split-down-15": {
+      "zh": "连接线分叉下15",
+      "en": "connector split down 15",
+      "aliases": [],
+      "original": "Connectorsplitdown15-24px"
+    },
+    "connector-split-down-16": {
+      "zh": "连接线分叉下16",
+      "en": "connector split down 16",
+      "aliases": [],
+      "original": "Connectorsplitdown16-24px"
+    },
+    "connector-split-down-2": {
+      "zh": "连接线分叉下2",
+      "en": "connector split down 2",
+      "aliases": [],
+      "original": "Connectorsplitdown2-24px"
+    },
+    "connector-split-down-3": {
+      "zh": "连接线分叉下3",
+      "en": "connector split down 3",
+      "aliases": [],
+      "original": "Connectorsplitdown3-24px"
+    },
+    "connector-split-down-4": {
+      "zh": "连接线分叉下4",
+      "en": "connector split down 4",
+      "aliases": [],
+      "original": "Connectorsplitdown4-24px"
+    },
+    "connector-split-down-5": {
+      "zh": "连接线分叉下5",
+      "en": "connector split down 5",
+      "aliases": [],
+      "original": "Connectorsplitdown5-24px"
+    },
+    "connector-split-down-6": {
+      "zh": "连接线分叉下6",
+      "en": "connector split down 6",
+      "aliases": [],
+      "original": "Connectorsplitdown6-24px"
+    },
+    "connector-split-down-7": {
+      "zh": "连接线分叉下7",
+      "en": "connector split down 7",
+      "aliases": [],
+      "original": "Connectorsplitdown7-24px"
+    },
+    "connector-split-down-8": {
+      "zh": "连接线分叉下8",
+      "en": "connector split down 8",
+      "aliases": [],
+      "original": "Connectorsplitdown8-24px"
+    },
+    "connector-split-down-9": {
+      "zh": "连接线分叉下9",
+      "en": "connector split down 9",
+      "aliases": [],
+      "original": "Connectorsplitdown9-24px"
+    },
+    "connector-split-left-1": {
+      "zh": "连接线分叉左1",
+      "en": "connector split left 1",
+      "aliases": [],
+      "original": "Connectorsplitleft1-24px"
+    },
+    "connector-split-left-10": {
+      "zh": "连接线分叉左10",
+      "en": "connector split left 10",
+      "aliases": [],
+      "original": "Connectorsplitleft10-24px"
+    },
+    "connector-split-left-11": {
+      "zh": "连接线分叉左11",
+      "en": "connector split left 11",
+      "aliases": [],
+      "original": "Connectorsplitleft11-24px"
+    },
+    "connector-split-left-12": {
+      "zh": "连接线分叉左12",
+      "en": "connector split left 12",
+      "aliases": [],
+      "original": "Connectorsplitleft12-24px"
+    },
+    "connector-split-left-13": {
+      "zh": "连接线分叉左13",
+      "en": "connector split left 13",
+      "aliases": [],
+      "original": "Connectorsplitleft13-24px"
+    },
+    "connector-split-left-14": {
+      "zh": "连接线分叉左14",
+      "en": "connector split left 14",
+      "aliases": [],
+      "original": "Connectorsplitleft14-24px"
+    },
+    "connector-split-left-15": {
+      "zh": "连接线分叉左15",
+      "en": "connector split left 15",
+      "aliases": [],
+      "original": "Connectorsplitleft15-24px"
+    },
+    "connector-split-left-16": {
+      "zh": "连接线分叉左16",
+      "en": "connector split left 16",
+      "aliases": [],
+      "original": "Connectorsplitleft16-24px"
+    },
+    "connector-split-left-2": {
+      "zh": "连接线分叉左2",
+      "en": "connector split left 2",
+      "aliases": [],
+      "original": "Connectorsplitleft2-24px"
+    },
+    "connector-split-left-3": {
+      "zh": "连接线分叉左3",
+      "en": "connector split left 3",
+      "aliases": [],
+      "original": "Connectorsplitleft3-24px"
+    },
+    "connector-split-left-4": {
+      "zh": "连接线分叉左4",
+      "en": "connector split left 4",
+      "aliases": [],
+      "original": "Connectorsplitleft4-24px"
+    },
+    "connector-split-left-5": {
+      "zh": "连接线分叉左5",
+      "en": "connector split left 5",
+      "aliases": [],
+      "original": "Connectorsplitleft5-24px"
+    },
+    "connector-split-left-6": {
+      "zh": "连接线分叉左6",
+      "en": "connector split left 6",
+      "aliases": [],
+      "original": "Connectorsplitleft6-24px"
+    },
+    "connector-split-left-7": {
+      "zh": "连接线分叉左7",
+      "en": "connector split left 7",
+      "aliases": [],
+      "original": "Connectorsplitleft7-24px"
+    },
+    "connector-split-left-8": {
+      "zh": "连接线分叉左8",
+      "en": "connector split left 8",
+      "aliases": [],
+      "original": "Connectorsplitleft8-24px"
+    },
+    "connector-split-left-9": {
+      "zh": "连接线分叉左9",
+      "en": "connector split left 9",
+      "aliases": [],
+      "original": "Connectorsplitleft9-24px"
+    },
+    "connector-split-right-1": {
+      "zh": "连接线分叉右1",
+      "en": "connector split right 1",
+      "aliases": [],
+      "original": "Connectorsplitright1-24px"
+    },
+    "connector-split-right-10": {
+      "zh": "连接线分叉右10",
+      "en": "connector split right 10",
+      "aliases": [],
+      "original": "Connectorsplitright10-24px"
+    },
+    "connector-split-right-11": {
+      "zh": "连接线分叉右11",
+      "en": "connector split right 11",
+      "aliases": [],
+      "original": "Connectorsplitright11-24px"
+    },
+    "connector-split-right-12": {
+      "zh": "连接线分叉右12",
+      "en": "connector split right 12",
+      "aliases": [],
+      "original": "Connectorsplitright12-24px"
+    },
+    "connector-split-right-13": {
+      "zh": "连接线分叉右13",
+      "en": "connector split right 13",
+      "aliases": [],
+      "original": "Connectorsplitright13-24px"
+    },
+    "connector-split-right-14": {
+      "zh": "连接线分叉右14",
+      "en": "connector split right 14",
+      "aliases": [],
+      "original": "Connectorsplitright14-24px"
+    },
+    "connector-split-right-15": {
+      "zh": "连接线分叉右15",
+      "en": "connector split right 15",
+      "aliases": [],
+      "original": "Connectorsplitright15-24px"
+    },
+    "connector-split-right-16": {
+      "zh": "连接线分叉右16",
+      "en": "connector split right 16",
+      "aliases": [],
+      "original": "Connectorsplitright16-24px"
+    },
+    "connector-split-right-2": {
+      "zh": "连接线分叉右2",
+      "en": "connector split right 2",
+      "aliases": [],
+      "original": "Connectorsplitright2-24px"
+    },
+    "connector-split-right-3": {
+      "zh": "连接线分叉右3",
+      "en": "connector split right 3",
+      "aliases": [],
+      "original": "Connectorsplitright3-24px"
+    },
+    "connector-split-right-4": {
+      "zh": "连接线分叉右4",
+      "en": "connector split right 4",
+      "aliases": [],
+      "original": "Connectorsplitright4-24px"
+    },
+    "connector-split-right-5": {
+      "zh": "连接线分叉右5",
+      "en": "connector split right 5",
+      "aliases": [],
+      "original": "Connectorsplitright5-24px"
+    },
+    "connector-split-right-6": {
+      "zh": "连接线分叉右6",
+      "en": "connector split right 6",
+      "aliases": [],
+      "original": "Connectorsplitright6-24px"
+    },
+    "connector-split-right-7": {
+      "zh": "连接线分叉右7",
+      "en": "connector split right 7",
+      "aliases": [],
+      "original": "Connectorsplitright7-24px"
+    },
+    "connector-split-right-8": {
+      "zh": "连接线分叉右8",
+      "en": "connector split right 8",
+      "aliases": [],
+      "original": "Connectorsplitright8-24px"
+    },
+    "connector-split-right-9": {
+      "zh": "连接线分叉右9",
+      "en": "connector split right 9",
+      "aliases": [],
+      "original": "Connectorsplitright9-24px"
+    },
+    "connector-split-up-1": {
+      "zh": "连接线分叉上1",
+      "en": "connector split up 1",
+      "aliases": [],
+      "original": "Connectorsplitup1-24px"
+    },
+    "connector-split-up-10": {
+      "zh": "连接线分叉上10",
+      "en": "connector split up 10",
+      "aliases": [],
+      "original": "Connectorsplitup10-24px"
+    },
+    "connector-split-up-11": {
+      "zh": "连接线分叉上11",
+      "en": "connector split up 11",
+      "aliases": [],
+      "original": "Connectorsplitup11-24px"
+    },
+    "connector-split-up-12": {
+      "zh": "连接线分叉上12",
+      "en": "connector split up 12",
+      "aliases": [],
+      "original": "Connectorsplitup12-24px"
+    },
+    "connector-split-up-13": {
+      "zh": "连接线分叉上13",
+      "en": "connector split up 13",
+      "aliases": [],
+      "original": "Connectorsplitup13-24px"
+    },
+    "connector-split-up-14": {
+      "zh": "连接线分叉上14",
+      "en": "connector split up 14",
+      "aliases": [],
+      "original": "Connectorsplitup14-24px"
+    },
+    "connector-split-up-15": {
+      "zh": "连接线分叉上15",
+      "en": "connector split up 15",
+      "aliases": [],
+      "original": "Connectorsplitup15-24px"
+    },
+    "connector-split-up-16": {
+      "zh": "连接线分叉上16",
+      "en": "connector split up 16",
+      "aliases": [],
+      "original": "Connectorsplitup16-24px"
+    },
+    "connector-split-up-2": {
+      "zh": "连接线分叉上2",
+      "en": "connector split up 2",
+      "aliases": [],
+      "original": "Connectorsplitup2-24px"
+    },
+    "connector-split-up-3": {
+      "zh": "连接线分叉上3",
+      "en": "connector split up 3",
+      "aliases": [],
+      "original": "Connectorsplitup3-24px"
+    },
+    "connector-split-up-4": {
+      "zh": "连接线分叉上4",
+      "en": "connector split up 4",
+      "aliases": [],
+      "original": "Connectorsplitup4-24px"
+    },
+    "connector-split-up-5": {
+      "zh": "连接线分叉上5",
+      "en": "connector split up 5",
+      "aliases": [],
+      "original": "Connectorsplitup5-24px"
+    },
+    "connector-split-up-6": {
+      "zh": "连接线分叉上6",
+      "en": "connector split up 6",
+      "aliases": [],
+      "original": "Connectorsplitup6-24px"
+    },
+    "connector-split-up-7": {
+      "zh": "连接线分叉上7",
+      "en": "connector split up 7",
+      "aliases": [],
+      "original": "Connectorsplitup7-24px"
+    },
+    "connector-split-up-8": {
+      "zh": "连接线分叉上8",
+      "en": "connector split up 8",
+      "aliases": [],
+      "original": "Connectorsplitup8-24px"
+    },
+    "connector-split-up-9": {
+      "zh": "连接线分叉上9",
+      "en": "connector split up 9",
+      "aliases": [],
+      "original": "Connectorsplitup9-24px"
+    },
+    "connector-up-1": {
+      "zh": "连接线上1",
+      "en": "connector up 1",
+      "aliases": [],
+      "original": "Connectorup1-24px"
+    },
+    "connector-up-2": {
+      "zh": "连接线上2",
+      "en": "connector up 2",
+      "aliases": [],
+      "original": "Connectorup2-24px"
+    },
+    "connector-up-3": {
+      "zh": "连接线上3",
+      "en": "connector up 3",
+      "aliases": [],
+      "original": "Connectorup3-24px"
+    },
+    "connector-up-4": {
+      "zh": "连接线上4",
+      "en": "connector up 4",
+      "aliases": [],
+      "original": "Connectorup4-24px"
+    },
+    "connector-up-5-1": {
+      "zh": "连接线上51",
+      "en": "connector up 5 1",
+      "aliases": [],
+      "original": "Connectorup5-24px-1"
+    },
+    "connector-up-5": {
+      "zh": "连接线上5",
+      "en": "connector up 5",
+      "aliases": [],
+      "original": "Connectorup5-24px"
+    },
+    "connector-up-6": {
+      "zh": "连接线上6",
+      "en": "connector up 6",
+      "aliases": [],
+      "original": "Connectorup6-24px"
+    },
+    "connector-up-7": {
+      "zh": "连接线上7",
+      "en": "connector up 7",
+      "aliases": [],
+      "original": "Connectorup7-24px"
+    },
+    "connector-up-8": {
+      "zh": "连接线上8",
+      "en": "connector up 8",
+      "aliases": [],
+      "original": "Connectorup8-24px"
+    },
+    "connector-uturn-down-1": {
+      "zh": "连接线U 形转弯下1",
+      "en": "connector uturn down 1",
+      "aliases": [],
+      "original": "ConnectorUturndown1-24px"
+    },
+    "connector-uturn-down-2": {
+      "zh": "连接线U 形转弯下2",
+      "en": "connector uturn down 2",
+      "aliases": [],
+      "original": "ConnectorUturndown2-24px"
+    },
+    "connector-uturn-down-3-1": {
+      "zh": "连接线U 形转弯下31",
+      "en": "connector uturn down 3 1",
+      "aliases": [],
+      "original": "ConnectorUturndown3-24px-1"
+    },
+    "connector-uturn-down-3": {
+      "zh": "连接线U 形转弯下3",
+      "en": "connector uturn down 3",
+      "aliases": [],
+      "original": "ConnectorUturndown3-24px"
+    },
+    "connector-uturn-down-4-1": {
+      "zh": "连接线U 形转弯下41",
+      "en": "connector uturn down 4 1",
+      "aliases": [],
+      "original": "ConnectorUturndown4-24px-1"
+    },
+    "connector-uturn-down-4": {
+      "zh": "连接线U 形转弯下4",
+      "en": "connector uturn down 4",
+      "aliases": [],
+      "original": "ConnectorUturndown4-24px"
+    },
+    "connector-uturn-down-5": {
+      "zh": "连接线U 形转弯下5",
+      "en": "connector uturn down 5",
+      "aliases": [],
+      "original": "ConnectorUturndown5-24px"
+    },
+    "connector-uturn-down-6": {
+      "zh": "连接线U 形转弯下6",
+      "en": "connector uturn down 6",
+      "aliases": [],
+      "original": "ConnectorUturndown6-24px"
+    },
+    "connector-uturn-left-1": {
+      "zh": "连接线U 形转弯左1",
+      "en": "connector uturn left 1",
+      "aliases": [],
+      "original": "ConnectorUturnleft1-24px"
+    },
+    "connector-uturn-left-2": {
+      "zh": "连接线U 形转弯左2",
+      "en": "connector uturn left 2",
+      "aliases": [],
+      "original": "ConnectorUturnleft2-24px"
+    },
+    "connector-uturn-left-3-1": {
+      "zh": "连接线U 形转弯左31",
+      "en": "connector uturn left 3 1",
+      "aliases": [],
+      "original": "ConnectorUturnleft3-24px-1"
+    },
+    "connector-uturn-left-3": {
+      "zh": "连接线U 形转弯左3",
+      "en": "connector uturn left 3",
+      "aliases": [],
+      "original": "ConnectorUturnleft3-24px"
+    },
+    "connector-uturn-left-4-1": {
+      "zh": "连接线U 形转弯左41",
+      "en": "connector uturn left 4 1",
+      "aliases": [],
+      "original": "ConnectorUturnleft4-24px-1"
+    },
+    "connector-uturn-left-4": {
+      "zh": "连接线U 形转弯左4",
+      "en": "connector uturn left 4",
+      "aliases": [],
+      "original": "ConnectorUturnleft4-24px"
+    },
+    "connector-uturn-left-5": {
+      "zh": "连接线U 形转弯左5",
+      "en": "connector uturn left 5",
+      "aliases": [],
+      "original": "ConnectorUturnleft5-24px"
+    },
+    "connector-uturn-left-6": {
+      "zh": "连接线U 形转弯左6",
+      "en": "connector uturn left 6",
+      "aliases": [],
+      "original": "ConnectorUturnleft6-24px"
+    },
+    "connector-uturn-right-1": {
+      "zh": "连接线U 形转弯右1",
+      "en": "connector uturn right 1",
+      "aliases": [],
+      "original": "ConnectorUturnright1-24px"
+    },
+    "connector-uturn-right-2": {
+      "zh": "连接线U 形转弯右2",
+      "en": "connector uturn right 2",
+      "aliases": [],
+      "original": "ConnectorUturnright2-24px"
+    },
+    "connector-uturn-right-3-1": {
+      "zh": "连接线U 形转弯右31",
+      "en": "connector uturn right 3 1",
+      "aliases": [],
+      "original": "ConnectorUturnright3-24px-1"
+    },
+    "connector-uturn-right-3": {
+      "zh": "连接线U 形转弯右3",
+      "en": "connector uturn right 3",
+      "aliases": [],
+      "original": "ConnectorUturnright3-24px"
+    },
+    "connector-uturn-right-4-1": {
+      "zh": "连接线U 形转弯右41",
+      "en": "connector uturn right 4 1",
+      "aliases": [],
+      "original": "ConnectorUturnright4-24px-1"
+    },
+    "connector-uturn-right-4": {
+      "zh": "连接线U 形转弯右4",
+      "en": "connector uturn right 4",
+      "aliases": [],
+      "original": "ConnectorUturnright4-24px"
+    },
+    "connector-uturn-right-5": {
+      "zh": "连接线U 形转弯右5",
+      "en": "connector uturn right 5",
+      "aliases": [],
+      "original": "ConnectorUturnright5-24px"
+    },
+    "connector-uturn-right-6": {
+      "zh": "连接线U 形转弯右6",
+      "en": "connector uturn right 6",
+      "aliases": [],
+      "original": "ConnectorUturnright6-24px"
+    },
+    "connector-uturn-up-1": {
+      "zh": "连接线U 形转弯上1",
+      "en": "connector uturn up 1",
+      "aliases": [],
+      "original": "ConnectorUturnup1-24px"
+    },
+    "connector-uturn-up-2": {
+      "zh": "连接线U 形转弯上2",
+      "en": "connector uturn up 2",
+      "aliases": [],
+      "original": "ConnectorUturnup2-24px"
+    },
+    "connector-uturn-up-3-1": {
+      "zh": "连接线U 形转弯上31",
+      "en": "connector uturn up 3 1",
+      "aliases": [],
+      "original": "ConnectorUturnup3-24px-1"
+    },
+    "connector-uturn-up-3": {
+      "zh": "连接线U 形转弯上3",
+      "en": "connector uturn up 3",
+      "aliases": [],
+      "original": "ConnectorUturnup3-24px"
+    },
+    "connector-uturn-up-4-1": {
+      "zh": "连接线U 形转弯上41",
+      "en": "connector uturn up 4 1",
+      "aliases": [],
+      "original": "ConnectorUturnup4-24px-1"
+    },
+    "connector-uturn-up-4": {
+      "zh": "连接线U 形转弯上4",
+      "en": "connector uturn up 4",
+      "aliases": [],
+      "original": "ConnectorUturnup4-24px"
+    },
+    "connector-uturn-up-5": {
+      "zh": "连接线U 形转弯上5",
+      "en": "connector uturn up 5",
+      "aliases": [],
+      "original": "ConnectorUturnup5-24px"
+    },
+    "connector-uturn-up-6": {
+      "zh": "连接线U 形转弯上6",
+      "en": "connector uturn up 6",
+      "aliases": [],
+      "original": "ConnectorUturnup6-24px"
+    },
+    "connect-sturn-down-1": {
+      "zh": "连接S 形转弯下1",
+      "en": "connect sturn down 1",
+      "aliases": [],
+      "original": "ConnectSturndown1-24px"
+    },
+    "connect-sturn-down-2": {
+      "zh": "连接S 形转弯下2",
+      "en": "connect sturn down 2",
+      "aliases": [],
+      "original": "ConnectSturndown2-24px"
+    },
+    "connect-sturn-down-3": {
+      "zh": "连接S 形转弯下3",
+      "en": "connect sturn down 3",
+      "aliases": [],
+      "original": "ConnectSturndown3-24px"
+    },
+    "connect-sturn-down-4": {
+      "zh": "连接S 形转弯下4",
+      "en": "connect sturn down 4",
+      "aliases": [],
+      "original": "ConnectSturndown4-24px"
+    },
+    "connect-sturn-left-1": {
+      "zh": "连接S 形转弯左1",
+      "en": "connect sturn left 1",
+      "aliases": [],
+      "original": "ConnectSturnleft1-24px"
+    },
+    "connect-sturn-left-2": {
+      "zh": "连接S 形转弯左2",
+      "en": "connect sturn left 2",
+      "aliases": [],
+      "original": "ConnectSturnleft2-24px"
+    },
+    "connect-sturn-left-3": {
+      "zh": "连接S 形转弯左3",
+      "en": "connect sturn left 3",
+      "aliases": [],
+      "original": "ConnectSturnleft3-24px"
+    },
+    "connect-sturn-left-4": {
+      "zh": "连接S 形转弯左4",
+      "en": "connect sturn left 4",
+      "aliases": [],
+      "original": "ConnectSturnleft4-24px"
+    },
+    "connect-sturn-right-1": {
+      "zh": "连接S 形转弯右1",
+      "en": "connect sturn right 1",
+      "aliases": [],
+      "original": "ConnectSturnright1-24px"
+    },
+    "connect-sturn-right-2": {
+      "zh": "连接S 形转弯右2",
+      "en": "connect sturn right 2",
+      "aliases": [],
+      "original": "ConnectSturnright2-24px"
+    },
+    "connect-sturn-right-3": {
+      "zh": "连接S 形转弯右3",
+      "en": "connect sturn right 3",
+      "aliases": [],
+      "original": "ConnectSturnright3-24px"
+    },
+    "connect-sturn-right-4": {
+      "zh": "连接S 形转弯右4",
+      "en": "connect sturn right 4",
+      "aliases": [],
+      "original": "ConnectSturnright4-24px"
+    },
+    "connect-sturn-up-1": {
+      "zh": "连接S 形转弯上1",
+      "en": "connect sturn up 1",
+      "aliases": [],
+      "original": "ConnectSturnup1-24px"
+    },
+    "connect-sturn-up-2": {
+      "zh": "连接S 形转弯上2",
+      "en": "connect sturn up 2",
+      "aliases": [],
+      "original": "ConnectSturnup2-24px"
+    },
+    "connect-sturn-up-3": {
+      "zh": "连接S 形转弯上3",
+      "en": "connect sturn up 3",
+      "aliases": [],
+      "original": "ConnectSturnup3-24px"
+    },
+    "connect-sturn-up-4": {
+      "zh": "连接S 形转弯上4",
+      "en": "connect sturn up 4",
+      "aliases": [],
+      "original": "ConnectSturnup4-24px"
+    },
+    "control-add-1": {
+      "zh": "控件添加1",
+      "en": "control add 1",
+      "aliases": [
+        "新增",
+        "加号"
+      ],
+      "original": "Controladd1-24px"
+    },
+    "control-add-2": {
+      "zh": "控件添加2",
+      "en": "control add 2",
+      "aliases": [
+        "新增",
+        "加号"
+      ],
+      "original": "Controladd2-24px"
+    },
+    "control-alert-1": {
+      "zh": "控件提醒1",
+      "en": "control alert 1",
+      "aliases": [
+        "警报"
+      ],
+      "original": "Controlalert1-24px"
+    },
+    "control-alert-2": {
+      "zh": "控件提醒2",
+      "en": "control alert 2",
+      "aliases": [
+        "警报"
+      ],
+      "original": "Controlalert2-24px"
+    },
+    "control-arrow-down": {
+      "zh": "控件箭头下",
+      "en": "control arrow down",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Controlarrowdown-24px"
+    },
+    "control-arrow-left": {
+      "zh": "控件箭头左",
+      "en": "control arrow left",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Controlarrowleft-24px"
+    },
+    "control-arrow-right": {
+      "zh": "控件箭头右",
+      "en": "control arrow right",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Controlarrowright-24px"
+    },
+    "control-arrow-up": {
+      "zh": "控件箭头上",
+      "en": "control arrow up",
+      "aliases": [
+        "方向"
+      ],
+      "original": "Controlarrowup-24px"
+    },
+    "control-bookmark": {
+      "zh": "控件书签",
+      "en": "control bookmark",
+      "aliases": [],
+      "original": "Controlbookmark-24px"
+    },
+    "control-chevron-down": {
+      "zh": "控件折角下",
+      "en": "control chevron down",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Controlchevrondown-24px"
+    },
+    "control-chevron-left": {
+      "zh": "控件折角左",
+      "en": "control chevron left",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Controlchevronleft-24px"
+    },
+    "control-chevron-right": {
+      "zh": "控件折角右",
+      "en": "control chevron right",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Controlchevronright-24px"
+    },
+    "control-chevron-up": {
+      "zh": "控件折角上",
+      "en": "control chevron up",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "Controlchevronup-24px"
+    },
+    "control-close-1": {
+      "zh": "控件关闭1",
+      "en": "control close 1",
+      "aliases": [
+        "叉号",
+        "取消"
+      ],
+      "original": "Controlclose1-24px"
+    },
+    "control-close-2": {
+      "zh": "控件关闭2",
+      "en": "control close 2",
+      "aliases": [
+        "叉号",
+        "取消"
+      ],
+      "original": "Controlclose2-24px"
+    },
+    "control-download": {
+      "zh": "控件下载",
+      "en": "control download",
+      "aliases": [],
+      "original": "Controldownload-24px"
+    },
+    "control-filter-1": {
+      "zh": "控件筛选1",
+      "en": "control filter 1",
+      "aliases": [
+        "过滤"
+      ],
+      "original": "Controlfilter1-24px"
+    },
+    "control-filter-2": {
+      "zh": "控件筛选2",
+      "en": "control filter 2",
+      "aliases": [
+        "过滤"
+      ],
+      "original": "Controlfilter2-24px"
+    },
+    "control-filter-3": {
+      "zh": "控件筛选3",
+      "en": "control filter 3",
+      "aliases": [
+        "过滤"
+      ],
+      "original": "Controlfilter3-24px"
+    },
+    "control-filter-4": {
+      "zh": "控件筛选4",
+      "en": "control filter 4",
+      "aliases": [
+        "过滤"
+      ],
+      "original": "Controlfilter4-24px"
+    },
+    "control-help-1": {
+      "zh": "控件帮助1",
+      "en": "control help 1",
+      "aliases": [],
+      "original": "Controlhelp1-24px"
+    },
+    "control-help-2": {
+      "zh": "控件帮助2",
+      "en": "control help 2",
+      "aliases": [],
+      "original": "Controlhelp2-24px"
+    },
+    "control-info-1": {
+      "zh": "控件信息1",
+      "en": "control info 1",
+      "aliases": [],
+      "original": "Controlinfo1-24px"
+    },
+    "control-info-2": {
+      "zh": "控件信息2",
+      "en": "control info 2",
+      "aliases": [],
+      "original": "Controlinfo2-24px"
+    },
+    "control-login-1": {
+      "zh": "控件登录1",
+      "en": "control login 1",
+      "aliases": [],
+      "original": "Controllogin1-24px"
+    },
+    "control-login-2": {
+      "zh": "控件登录2",
+      "en": "control login 2",
+      "aliases": [],
+      "original": "Controllogin2-24px"
+    },
+    "control-logout-1": {
+      "zh": "控件退出登录1",
+      "en": "control logout 1",
+      "aliases": [],
+      "original": "Controllogout1-24px"
+    },
+    "control-logout-2": {
+      "zh": "控件退出登录2",
+      "en": "control logout 2",
+      "aliases": [],
+      "original": "Controllogout2-24px"
+    },
+    "control-remove-1": {
+      "zh": "控件移除1",
+      "en": "control remove 1",
+      "aliases": [],
+      "original": "Controlremove1-24px"
+    },
+    "control-remove-2": {
+      "zh": "控件移除2",
+      "en": "control remove 2",
+      "aliases": [],
+      "original": "Controlremove2-24px"
+    },
+    "control-search-bar-1": {
+      "zh": "控件搜索柱1",
+      "en": "control search bar 1",
+      "aliases": [
+        "查找",
+        "放大镜"
+      ],
+      "original": "Controlsearchbar1-24px"
+    },
+    "control-search-bar-2": {
+      "zh": "控件搜索柱2",
+      "en": "control search bar 2",
+      "aliases": [
+        "查找",
+        "放大镜"
+      ],
+      "original": "Controlsearchbar2-24px"
+    },
+    "control-setting-1": {
+      "zh": "控件设置1",
+      "en": "control setting 1",
+      "aliases": [],
+      "original": "Controlsetting1-24px"
+    },
+    "control-setting-2": {
+      "zh": "控件设置2",
+      "en": "control setting 2",
+      "aliases": [],
+      "original": "Controlsetting2-24px"
+    },
+    "control-setting-3": {
+      "zh": "控件设置3",
+      "en": "control setting 3",
+      "aliases": [],
+      "original": "Controlsetting3-24px"
+    },
+    "control-setting-4": {
+      "zh": "控件设置4",
+      "en": "control setting 4",
+      "aliases": [],
+      "original": "Controlsetting4-24px"
+    },
+    "control-settings-4": {
+      "zh": "控件设置4",
+      "en": "control settings 4",
+      "aliases": [],
+      "original": "Controlsettings4-24px"
+    },
+    "control-share": {
+      "zh": "控件分享",
+      "en": "control share",
+      "aliases": [],
+      "original": "Controlshare-24px"
+    },
+    "control-switch-off-1": {
+      "zh": "控件切换关闭1",
+      "en": "control switch off 1",
+      "aliases": [],
+      "original": "Controlswitchoff1-24px"
+    },
+    "control-switch-off-2": {
+      "zh": "控件切换关闭2",
+      "en": "control switch off 2",
+      "aliases": [],
+      "original": "Controlswitchoff2-24px"
+    },
+    "control-switch-on-1": {
+      "zh": "控件切换开启1",
+      "en": "control switch on 1",
+      "aliases": [],
+      "original": "Controlswitchon1-24px"
+    },
+    "control-switch-on-2": {
+      "zh": "控件切换开启2",
+      "en": "control switch on 2",
+      "aliases": [],
+      "original": "Controlswitchon2-24px"
+    },
+    "control-task-1": {
+      "zh": "控件任务1",
+      "en": "control task 1",
+      "aliases": [],
+      "original": "Controltask1-24px"
+    },
+    "control-task-2": {
+      "zh": "控件任务2",
+      "en": "control task 2",
+      "aliases": [],
+      "original": "Controltask2-24px"
+    },
+    "cursor-diagonal-1": {
+      "zh": "光标对角1",
+      "en": "cursor diagonal 1",
+      "aliases": [],
+      "original": "Cursordiagonal1-24px"
+    },
+    "cursor-diagonal-2": {
+      "zh": "光标对角2",
+      "en": "cursor diagonal 2",
+      "aliases": [],
+      "original": "Cursordiagonal2-24px"
+    },
+    "cursor-diagonal-3": {
+      "zh": "光标对角3",
+      "en": "cursor diagonal 3",
+      "aliases": [],
+      "original": "Cursordiagonal3-24px"
+    },
+    "cursor-diagonal-4": {
+      "zh": "光标对角4",
+      "en": "cursor diagonal 4",
+      "aliases": [],
+      "original": "Cursordiagonal4-24px"
+    },
+    "cursor-diagonal-5": {
+      "zh": "光标对角5",
+      "en": "cursor diagonal 5",
+      "aliases": [],
+      "original": "Cursordiagonal5-24px"
+    },
+    "cursor-diagonal-6": {
+      "zh": "光标对角6",
+      "en": "cursor diagonal 6",
+      "aliases": [],
+      "original": "Cursordiagonal6-24px"
+    },
+    "cursor-diagonal-7-1": {
+      "zh": "光标对角71",
+      "en": "cursor diagonal 7 1",
+      "aliases": [],
+      "original": "Cursordiagonal7-24px-1"
+    },
+    "cursor-diagonal-7": {
+      "zh": "光标对角7",
+      "en": "cursor diagonal 7",
+      "aliases": [],
+      "original": "Cursordiagonal7-24px"
+    },
+    "cursor-down-1": {
+      "zh": "光标下1",
+      "en": "cursor down 1",
+      "aliases": [],
+      "original": "Cursordown1-24px"
+    },
+    "cursor-down-2": {
+      "zh": "光标下2",
+      "en": "cursor down 2",
+      "aliases": [],
+      "original": "Cursordown2-24px"
+    },
+    "cursor-left-1": {
+      "zh": "光标左1",
+      "en": "cursor left 1",
+      "aliases": [],
+      "original": "Cursorleft1-24px"
+    },
+    "cursor-left-2": {
+      "zh": "光标左2",
+      "en": "cursor left 2",
+      "aliases": [],
+      "original": "Cursorleft2-24px"
+    },
+    "cursor-right-1": {
+      "zh": "光标右1",
+      "en": "cursor right 1",
+      "aliases": [],
+      "original": "Cursorright1-24px"
+    },
+    "cursor-right-2": {
+      "zh": "光标右2",
+      "en": "cursor right 2",
+      "aliases": [],
+      "original": "Cursorright2-24px"
+    },
+    "cursor-up-1": {
+      "zh": "光标上1",
+      "en": "cursor up 1",
+      "aliases": [],
+      "original": "Cursorup1-24px"
+    },
+    "cursor-up-2": {
+      "zh": "光标上2",
+      "en": "cursor up 2",
+      "aliases": [],
+      "original": "Cursorup2-24px"
+    },
+    "device-battery-0-percent": {
+      "zh": "设备电池0百分比",
+      "en": "device battery 0 percent",
+      "aliases": [
+        "电量",
+        "%"
+      ],
+      "original": "Devicebattery0%-24px"
+    },
+    "device-battery-100-percent": {
+      "zh": "设备电池100百分比",
+      "en": "device battery 100 percent",
+      "aliases": [
+        "电量",
+        "%"
+      ],
+      "original": "Devicebattery100%-24px"
+    },
+    "device-battery-25-percent": {
+      "zh": "设备电池25百分比",
+      "en": "device battery 25 percent",
+      "aliases": [
+        "电量",
+        "%"
+      ],
+      "original": "Devicebattery25%-24px"
+    },
+    "device-battery-50-percent": {
+      "zh": "设备电池50百分比",
+      "en": "device battery 50 percent",
+      "aliases": [
+        "电量",
+        "%"
+      ],
+      "original": "Devicebattery50%-24px"
+    },
+    "device-battery-75-percent": {
+      "zh": "设备电池75百分比",
+      "en": "device battery 75 percent",
+      "aliases": [
+        "电量",
+        "%"
+      ],
+      "original": "Devicebattery75%-24px"
+    },
+    "device-battery-charging": {
+      "zh": "设备电池充电",
+      "en": "device battery charging",
+      "aliases": [
+        "电量"
+      ],
+      "original": "Devicebatterycharging-24px"
+    },
+    "device-keyboard": {
+      "zh": "设备键盘",
+      "en": "device keyboard",
+      "aliases": [],
+      "original": "Devicekeyboard-24pz"
+    },
+    "device-laptop": {
+      "zh": "设备笔记本电脑",
+      "en": "device laptop",
+      "aliases": [],
+      "original": "Devicelaptop-24px"
+    },
+    "device-monitor": {
+      "zh": "设备显示器",
+      "en": "device monitor",
+      "aliases": [],
+      "original": "Devicemonitor-24px"
+    },
+    "device-mouse-1": {
+      "zh": "设备鼠标1",
+      "en": "device mouse 1",
+      "aliases": [],
+      "original": "Devicemouse1-24px"
+    },
+    "device-mouse-2": {
+      "zh": "设备鼠标2",
+      "en": "device mouse 2",
+      "aliases": [],
+      "original": "Devicemouse2-24px"
+    },
+    "device-phone-1": {
+      "zh": "设备电话1",
+      "en": "device phone 1",
+      "aliases": [],
+      "original": "Devicephone1-24px"
+    },
+    "device-phone-2": {
+      "zh": "设备电话2",
+      "en": "device phone 2",
+      "aliases": [],
+      "original": "Devicephone2-24px"
+    },
+    "device-phone-3": {
+      "zh": "设备电话3",
+      "en": "device phone 3",
+      "aliases": [],
+      "original": "Devicephone3-24px"
+    },
+    "device-phone-rotate": {
+      "zh": "设备电话旋转",
+      "en": "device phone rotate",
+      "aliases": [],
+      "original": "Devicephonerotate-24px"
+    },
+    "device-phone-send": {
+      "zh": "设备电话发送",
+      "en": "device phone send",
+      "aliases": [],
+      "original": "Devicephonesend-24px"
+    },
+    "device-screen": {
+      "zh": "设备屏幕",
+      "en": "device screen",
+      "aliases": [],
+      "original": "Devicescreen-24px"
+    },
+    "device-tablet-1": {
+      "zh": "设备平板1",
+      "en": "device tablet 1",
+      "aliases": [],
+      "original": "Devicetablet1-24px"
+    },
+    "device-tablet-2": {
+      "zh": "设备平板2",
+      "en": "device tablet 2",
+      "aliases": [],
+      "original": "Devicetablet2-24px"
+    },
+    "device-tv": {
+      "zh": "设备电视",
+      "en": "device tv",
+      "aliases": [],
+      "original": "Devicetv-24px"
+    },
+    "device-vr-set-1": {
+      "zh": "设备VR设置项1",
+      "en": "device vr set 1",
+      "aliases": [],
+      "original": "DeviceVRset1-24px"
+    },
+    "device-vr-set-2": {
+      "zh": "设备VR设置项2",
+      "en": "device vr set 2",
+      "aliases": [],
+      "original": "DeviceVRset2-24px"
+    },
+    "device-watch-1": {
+      "zh": "设备手表1",
+      "en": "device watch 1",
+      "aliases": [],
+      "original": "Devicewatch1-24px"
+    },
+    "device-watch-2": {
+      "zh": "设备手表2",
+      "en": "device watch 2",
+      "aliases": [],
+      "original": "Devicewatch2-24px"
+    },
+    "general-404": {
+      "zh": "通用404",
+      "en": "general 404",
+      "aliases": [],
+      "original": "General404-24px"
+    },
+    "general-account": {
+      "zh": "通用账户",
+      "en": "general account",
+      "aliases": [],
+      "original": "Generalaccount-24px"
+    },
+    "general-browser": {
+      "zh": "通用浏览器",
+      "en": "general browser",
+      "aliases": [],
+      "original": "Generalbrowser-24px"
+    },
+    "general-bug": {
+      "zh": "通用缺陷",
+      "en": "general bug",
+      "aliases": [
+        "漏洞"
+      ],
+      "original": "Generalbug-24px"
+    },
+    "general-calendar-1": {
+      "zh": "通用日历1",
+      "en": "general calendar 1",
+      "aliases": [],
+      "original": "Generalcalendar1-24px"
+    },
+    "general-calendar-2": {
+      "zh": "通用日历2",
+      "en": "general calendar 2",
+      "aliases": [],
+      "original": "Generalcalendar2-24px"
+    },
+    "general-connect-1": {
+      "zh": "通用连接1",
+      "en": "general connect 1",
+      "aliases": [],
+      "original": "Generalconnect1-24px"
+    },
+    "general-connect-2": {
+      "zh": "通用连接2",
+      "en": "general connect 2",
+      "aliases": [],
+      "original": "Generalconnect2-24px"
+    },
+    "general-cube": {
+      "zh": "通用立方体",
+      "en": "general cube",
+      "aliases": [],
+      "original": "Generalcube-24px"
+    },
+    "general-dashboard": {
+      "zh": "通用仪表盘",
+      "en": "general dashboard",
+      "aliases": [],
+      "original": "Generaldashboard-24px"
+    },
+    "general-dots-1": {
+      "zh": "通用点阵1",
+      "en": "general dots 1",
+      "aliases": [],
+      "original": "Generaldots1-24px"
+    },
+    "general-dots-2": {
+      "zh": "通用点阵2",
+      "en": "general dots 2",
+      "aliases": [],
+      "original": "Generaldots2-24px"
+    },
+    "general-dots-3": {
+      "zh": "通用点阵3",
+      "en": "general dots 3",
+      "aliases": [],
+      "original": "Generaldots3-24px"
+    },
+    "general-download": {
+      "zh": "通用下载",
+      "en": "general download",
+      "aliases": [],
+      "original": "Generaldownload-24px"
+    },
+    "general-heart": {
+      "zh": "通用爱心",
+      "en": "general heart",
+      "aliases": [
+        "喜欢"
+      ],
+      "original": "Generalheart-24px"
+    },
+    "general-layers": {
+      "zh": "通用图层",
+      "en": "general layers",
+      "aliases": [],
+      "original": "Generallayers-24px"
+    },
+    "general-link-1": {
+      "zh": "通用链接1",
+      "en": "general link 1",
+      "aliases": [],
+      "original": "Generallink1-24px"
+    },
+    "general-link-2": {
+      "zh": "通用链接2",
+      "en": "general link 2",
+      "aliases": [],
+      "original": "Generallink2-24px"
+    },
+    "general-link-3": {
+      "zh": "通用链接3",
+      "en": "general link 3",
+      "aliases": [],
+      "original": "Generallink3-24px"
+    },
+    "general-location-1": {
+      "zh": "通用定位1",
+      "en": "general location 1",
+      "aliases": [],
+      "original": "Generallocation1-24px"
+    },
+    "general-location-2": {
+      "zh": "通用定位2",
+      "en": "general location 2",
+      "aliases": [],
+      "original": "Generallocation2-24px"
+    },
+    "general-location-3": {
+      "zh": "通用定位3",
+      "en": "general location 3",
+      "aliases": [],
+      "original": "Generallocation3-24px"
+    },
+    "general-moon": {
+      "zh": "通用月亮",
+      "en": "general moon",
+      "aliases": [],
+      "original": "Generalmoon-24px"
+    },
+    "general-picture": {
+      "zh": "通用图片",
+      "en": "general picture",
+      "aliases": [],
+      "original": "Generalpicture-24px"
+    },
+    "general-send-1": {
+      "zh": "通用发送1",
+      "en": "general send 1",
+      "aliases": [],
+      "original": "Generalsend1-24px"
+    },
+    "general-send-2": {
+      "zh": "通用发送2",
+      "en": "general send 2",
+      "aliases": [],
+      "original": "Generalsend2-24px"
+    },
+    "general-server": {
+      "zh": "通用服务器",
+      "en": "general server",
+      "aliases": [],
+      "original": "Generalserver-24px"
+    },
+    "general-star": {
+      "zh": "通用星标",
+      "en": "general star",
+      "aliases": [
+        "星星"
+      ],
+      "original": "Generalstar-24px"
+    },
+    "general-sun": {
+      "zh": "通用太阳",
+      "en": "general sun",
+      "aliases": [],
+      "original": "Generalsun-24px"
+    },
+    "general-target-1": {
+      "zh": "通用目标1",
+      "en": "general target 1",
+      "aliases": [],
+      "original": "Generaltarget1-24px"
+    },
+    "general-target-2": {
+      "zh": "通用目标2",
+      "en": "general target 2",
+      "aliases": [],
+      "original": "Generaltarget2-24px"
+    },
+    "general-upload": {
+      "zh": "通用上传",
+      "en": "general upload",
+      "aliases": [],
+      "original": "Generalupload-24px"
+    },
+    "general-video": {
+      "zh": "通用视频",
+      "en": "general video",
+      "aliases": [],
+      "original": "Generalvideo-24px"
+    },
+    "general-wand": {
+      "zh": "通用魔杖",
+      "en": "general wand",
+      "aliases": [],
+      "original": "Generalwand-24px"
+    },
+    "gesture-finger-right": {
+      "zh": "手势手指右",
+      "en": "gesture finger right",
+      "aliases": [],
+      "original": "Gestirefingerright-24px"
+    },
+    "gesture-doubletap-1": {
+      "zh": "手势双击1",
+      "en": "gesture doubletap 1",
+      "aliases": [],
+      "original": "Gesturedoubletap1-24px"
+    },
+    "gesture-doubletap-2": {
+      "zh": "手势双击2",
+      "en": "gesture doubletap 2",
+      "aliases": [],
+      "original": "Gesturedoubletap2-24px"
+    },
+    "gesture-finger-diagonal-1": {
+      "zh": "手势手指对角1",
+      "en": "gesture finger diagonal 1",
+      "aliases": [],
+      "original": "Gesturefingerdiagonal1-24px"
+    },
+    "gesture-finger-diagonal-2": {
+      "zh": "手势手指对角2",
+      "en": "gesture finger diagonal 2",
+      "aliases": [],
+      "original": "Gesturefingerdiagonal2-24px"
+    },
+    "gesture-finger-diagonal-3": {
+      "zh": "手势手指对角3",
+      "en": "gesture finger diagonal 3",
+      "aliases": [],
+      "original": "Gesturefingerdiagonal3-24px"
+    },
+    "gesture-finger-diagonal-4": {
+      "zh": "手势手指对角4",
+      "en": "gesture finger diagonal 4",
+      "aliases": [],
+      "original": "Gesturefingerdiagonal4-24px"
+    },
+    "gesture-finger-down": {
+      "zh": "手势手指下",
+      "en": "gesture finger down",
+      "aliases": [],
+      "original": "Gesturefingerdown-24px"
+    },
+    "gesture-finger-down-2": {
+      "zh": "手势手指下2",
+      "en": "gesture finger down 2",
+      "aliases": [],
+      "original": "Gesturefingerdown2-24px"
+    },
+    "gesture-finger-left": {
+      "zh": "手势手指左",
+      "en": "gesture finger left",
+      "aliases": [],
+      "original": "Gesturefingerleft-24px"
+    },
+    "gesture-finger-up-1": {
+      "zh": "手势手指上1",
+      "en": "gesture finger up 1",
+      "aliases": [],
+      "original": "Gesturefingerup1-24px"
+    },
+    "gesture-finger-up-2": {
+      "zh": "手势手指上2",
+      "en": "gesture finger up 2",
+      "aliases": [],
+      "original": "Gesturefingerup2-24px"
+    },
+    "gesture-pinch-diagonal-1": {
+      "zh": "手势捏合对角1",
+      "en": "gesture pinch diagonal 1",
+      "aliases": [],
+      "original": "Gesturepinchdiagonal1-24px"
+    },
+    "gesture-pinch-diagonal-2": {
+      "zh": "手势捏合对角2",
+      "en": "gesture pinch diagonal 2",
+      "aliases": [],
+      "original": "Gesturepinchdiagonal2-24px"
+    },
+    "gesture-pinch-horizontal-1": {
+      "zh": "手势捏合水平1",
+      "en": "gesture pinch horizontal 1",
+      "aliases": [],
+      "original": "Gesturepinchhorizontal1-24px"
+    },
+    "gesture-pinch-horizontal-2": {
+      "zh": "手势捏合水平2",
+      "en": "gesture pinch horizontal 2",
+      "aliases": [],
+      "original": "Gesturepinchhorizontal2-24px"
+    },
+    "gesture-pinch-vertical-1": {
+      "zh": "手势捏合垂直1",
+      "en": "gesture pinch vertical 1",
+      "aliases": [],
+      "original": "Gesturepinchvertical1-24px"
+    },
+    "gesture-pinch-vertical-2": {
+      "zh": "手势捏合垂直2",
+      "en": "gesture pinch vertical 2",
+      "aliases": [],
+      "original": "Gesturepinchvertical2-24px"
+    },
+    "gesture-swipe-left-1": {
+      "zh": "手势滑动左1",
+      "en": "gesture swipe left 1",
+      "aliases": [],
+      "original": "Gestureswipeleft1-24px"
+    },
+    "gesture-swipe-left-2": {
+      "zh": "手势滑动左2",
+      "en": "gesture swipe left 2",
+      "aliases": [],
+      "original": "Gestureswipeleft2-24px"
+    },
+    "gesture-swipe-right-1": {
+      "zh": "手势滑动右1",
+      "en": "gesture swipe right 1",
+      "aliases": [],
+      "original": "Gestureswiperight1-24px"
+    },
+    "gesture-swipe-right-2": {
+      "zh": "手势滑动右2",
+      "en": "gesture swipe right 2",
+      "aliases": [],
+      "original": "Gestureswiperight2-24px"
+    },
+    "gesture-tap-1": {
+      "zh": "手势点按1",
+      "en": "gesture tap 1",
+      "aliases": [],
+      "original": "Gesturetap1-24px"
+    },
+    "gesture-tap-2": {
+      "zh": "手势点按2",
+      "en": "gesture tap 2",
+      "aliases": [],
+      "original": "Gesturetap2-24px"
+    },
+    "gesture-tap-3": {
+      "zh": "手势点按3",
+      "en": "gesture tap 3",
+      "aliases": [],
+      "original": "Gesturetap3-24px"
+    },
+    "gesture-tap-4": {
+      "zh": "手势点按4",
+      "en": "gesture tap 4",
+      "aliases": [],
+      "original": "Gesturetap4-24px"
+    },
+    "gesture-twofingers-tap-1": {
+      "zh": "手势双指点按1",
+      "en": "gesture twofingers tap 1",
+      "aliases": [],
+      "original": "Gesturetwofingerstap1-24px"
+    },
+    "gesture-twofingers-tap-2": {
+      "zh": "手势双指点按2",
+      "en": "gesture twofingers tap 2",
+      "aliases": [],
+      "original": "Gesturetwofingerstap2-24px"
+    },
+    "gesture-twofingers-up-1": {
+      "zh": "手势双指上1",
+      "en": "gesture twofingers up 1",
+      "aliases": [],
+      "original": "Gesturetwofingersup1-24px"
+    },
+    "gesture-twofingers-up-2": {
+      "zh": "手势双指上2",
+      "en": "gesture twofingers up 2",
+      "aliases": [],
+      "original": "Gesturetwofingersup2-24px"
+    },
+    "layout-2-col": {
+      "zh": "布局2列",
+      "en": "layout 2 col",
+      "aliases": [],
+      "original": "Layout2col-24px"
+    },
+    "layout-2-row": {
+      "zh": "布局2行",
+      "en": "layout 2 row",
+      "aliases": [],
+      "original": "Layout2row-24px"
+    },
+    "layout-3-col": {
+      "zh": "布局3列",
+      "en": "layout 3 col",
+      "aliases": [],
+      "original": "Layout3col-24px"
+    },
+    "layout-3-row": {
+      "zh": "布局3行",
+      "en": "layout 3 row",
+      "aliases": [],
+      "original": "Layout3row-24px"
+    },
+    "layout-carousel-bottom": {
+      "zh": "布局轮播底部",
+      "en": "layout carousel bottom",
+      "aliases": [],
+      "original": "Layoutcarouselbottom-24px"
+    },
+    "layout-carousel-left": {
+      "zh": "布局轮播左",
+      "en": "layout carousel left",
+      "aliases": [],
+      "original": "Layoutcarouselleft-24px"
+    },
+    "layout-carousel-right": {
+      "zh": "布局轮播右",
+      "en": "layout carousel right",
+      "aliases": [],
+      "original": "Layoutcarouselright-24px"
+    },
+    "layout-carousel-top": {
+      "zh": "布局轮播顶部",
+      "en": "layout carousel top",
+      "aliases": [],
+      "original": "Layoutcarouseltop-24px"
+    },
+    "layout-featured-bottom": {
+      "zh": "布局精选底部",
+      "en": "layout featured bottom",
+      "aliases": [],
+      "original": "Layoutfeaturedbottom-24px"
+    },
+    "layout-featured-left": {
+      "zh": "布局精选左",
+      "en": "layout featured left",
+      "aliases": [],
+      "original": "Layoutfeaturedleft-24px"
+    },
+    "layout-featured-right": {
+      "zh": "布局精选右",
+      "en": "layout featured right",
+      "aliases": [],
+      "original": "Layoutfeaturedright-24px"
+    },
+    "layout-featured-top": {
+      "zh": "布局精选顶部",
+      "en": "layout featured top",
+      "aliases": [],
+      "original": "Layoutfeaturedtop-24px"
+    },
+    "layout-fixed-left": {
+      "zh": "布局固定左",
+      "en": "layout fixed left",
+      "aliases": [],
+      "original": "Layoutfixedleft-24px"
+    },
+    "layout-fixed-right": {
+      "zh": "布局固定右",
+      "en": "layout fixed right",
+      "aliases": [],
+      "original": "Layoutfixedright-24px"
+    },
+    "layout-grid": {
+      "zh": "布局网格",
+      "en": "layout grid",
+      "aliases": [],
+      "original": "Layoutgrid-24px"
+    },
+    "layout-masonry": {
+      "zh": "布局瀑布流",
+      "en": "layout masonry",
+      "aliases": [],
+      "original": "Layoutmasonry-24px"
+    },
+    "layout-nav-bottom": {
+      "zh": "布局导航底部",
+      "en": "layout nav bottom",
+      "aliases": [],
+      "original": "Layoutnavbottom-24px"
+    },
+    "layout-nav-top": {
+      "zh": "布局导航顶部",
+      "en": "layout nav top",
+      "aliases": [],
+      "original": "Layoutnavtop-24px"
+    },
+    "layout-profile-left": {
+      "zh": "布局个人资料左",
+      "en": "layout profile left",
+      "aliases": [
+        "头像"
+      ],
+      "original": "Layoutprofileleft-24px"
+    },
+    "layout-profile-right": {
+      "zh": "布局个人资料右",
+      "en": "layout profile right",
+      "aliases": [
+        "头像"
+      ],
+      "original": "Layoutprofileright-24px"
+    },
+    "layout-sidebar-left": {
+      "zh": "布局侧边栏左",
+      "en": "layout sidebar left",
+      "aliases": [],
+      "original": "Layoutsidebarleft-24px"
+    },
+    "layout-sidebar-right": {
+      "zh": "布局侧边栏右",
+      "en": "layout sidebar right",
+      "aliases": [],
+      "original": "Layoutsidebarright-24px"
+    },
+    "layout-special-1": {
+      "zh": "布局特殊1",
+      "en": "layout special 1",
+      "aliases": [],
+      "original": "Layoutspecial1-24px"
+    },
+    "layout-special-2": {
+      "zh": "布局特殊2",
+      "en": "layout special 2",
+      "aliases": [],
+      "original": "Layoutspecial2-24px"
+    },
+    "layout-special-3": {
+      "zh": "布局特殊3",
+      "en": "layout special 3",
+      "aliases": [],
+      "original": "Layoutspecial3-24px"
+    },
+    "layout-special-4": {
+      "zh": "布局特殊4",
+      "en": "layout special 4",
+      "aliases": [],
+      "original": "Layoutspecial4-24px"
+    },
+    "layout-special-5": {
+      "zh": "布局特殊5",
+      "en": "layout special 5",
+      "aliases": [],
+      "original": "Layoutspecial5-24px"
+    },
+    "layout-special-6": {
+      "zh": "布局特殊6",
+      "en": "layout special 6",
+      "aliases": [],
+      "original": "Layoutspecial6-24px"
+    },
+    "layout-special-7": {
+      "zh": "布局特殊7",
+      "en": "layout special 7",
+      "aliases": [],
+      "original": "Layoutspecial7-24px"
+    },
+    "layout-special-8": {
+      "zh": "布局特殊8",
+      "en": "layout special 8",
+      "aliases": [],
+      "original": "Layoutspecial8-24px"
+    },
+    "number-circle-0": {
+      "zh": "数字圆形0",
+      "en": "number circle 0",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle0-24px"
+    },
+    "number-circle-1": {
+      "zh": "数字圆形1",
+      "en": "number circle 1",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle1-24px"
+    },
+    "number-circle-2": {
+      "zh": "数字圆形2",
+      "en": "number circle 2",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle2-24px"
+    },
+    "number-circle-3": {
+      "zh": "数字圆形3",
+      "en": "number circle 3",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle3-24px"
+    },
+    "number-circle-4": {
+      "zh": "数字圆形4",
+      "en": "number circle 4",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle4-24px"
+    },
+    "number-circle-5": {
+      "zh": "数字圆形5",
+      "en": "number circle 5",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle5-24px"
+    },
+    "number-circle-6": {
+      "zh": "数字圆形6",
+      "en": "number circle 6",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle6-24px"
+    },
+    "number-circle-7": {
+      "zh": "数字圆形7",
+      "en": "number circle 7",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle7-24px"
+    },
+    "number-circle-8": {
+      "zh": "数字圆形8",
+      "en": "number circle 8",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle8-24px"
+    },
+    "number-circle-9": {
+      "zh": "数字圆形9",
+      "en": "number circle 9",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbercircle9-24px"
+    },
+    "number-diamond-0": {
+      "zh": "数字菱形0",
+      "en": "number diamond 0",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond0-24px"
+    },
+    "number-diamond-1": {
+      "zh": "数字菱形1",
+      "en": "number diamond 1",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond1-24px"
+    },
+    "number-diamond-2": {
+      "zh": "数字菱形2",
+      "en": "number diamond 2",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond2-24px"
+    },
+    "number-diamond-3": {
+      "zh": "数字菱形3",
+      "en": "number diamond 3",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond3-24px"
+    },
+    "number-diamond-4": {
+      "zh": "数字菱形4",
+      "en": "number diamond 4",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond4-24px"
+    },
+    "number-diamond-5": {
+      "zh": "数字菱形5",
+      "en": "number diamond 5",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond5-24px"
+    },
+    "number-diamond-6": {
+      "zh": "数字菱形6",
+      "en": "number diamond 6",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond6-24px"
+    },
+    "number-diamond-7": {
+      "zh": "数字菱形7",
+      "en": "number diamond 7",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond7-24px"
+    },
+    "number-diamond-8": {
+      "zh": "数字菱形8",
+      "en": "number diamond 8",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond8-24px"
+    },
+    "number-diamond-9": {
+      "zh": "数字菱形9",
+      "en": "number diamond 9",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numberdiamond9-24px"
+    },
+    "number-square-0": {
+      "zh": "数字方形0",
+      "en": "number square 0",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare0-24px"
+    },
+    "number-square-1": {
+      "zh": "数字方形1",
+      "en": "number square 1",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare1-24px"
+    },
+    "number-square-2": {
+      "zh": "数字方形2",
+      "en": "number square 2",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare2-24px"
+    },
+    "number-square-3": {
+      "zh": "数字方形3",
+      "en": "number square 3",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare3-24px"
+    },
+    "number-square-4": {
+      "zh": "数字方形4",
+      "en": "number square 4",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare4-24px"
+    },
+    "number-square-5": {
+      "zh": "数字方形5",
+      "en": "number square 5",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare5-24px"
+    },
+    "number-square-6": {
+      "zh": "数字方形6",
+      "en": "number square 6",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare6-24px"
+    },
+    "number-square-7": {
+      "zh": "数字方形7",
+      "en": "number square 7",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare7-24px"
+    },
+    "number-square-8": {
+      "zh": "数字方形8",
+      "en": "number square 8",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare8-24px"
+    },
+    "number-square-9": {
+      "zh": "数字方形9",
+      "en": "number square 9",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "Numbersquare9-24px"
+    },
+    "shape-circle": {
+      "zh": "形状圆形",
+      "en": "shape circle",
+      "aliases": [],
+      "original": "Shapecircle-24px"
+    },
+    "shape-diamond": {
+      "zh": "形状菱形",
+      "en": "shape diamond",
+      "aliases": [],
+      "original": "Shapediamond-24px"
+    },
+    "shape-drop-1": {
+      "zh": "形状水滴1",
+      "en": "shape drop 1",
+      "aliases": [],
+      "original": "Shapedrop1-24px"
+    },
+    "shape-drop-2": {
+      "zh": "形状水滴2",
+      "en": "shape drop 2",
+      "aliases": [],
+      "original": "Shapedrop2-24px"
+    },
+    "shape-drop-3": {
+      "zh": "形状水滴3",
+      "en": "shape drop 3",
+      "aliases": [],
+      "original": "Shapedrop3-24px"
+    },
+    "shape-drop-4": {
+      "zh": "形状水滴4",
+      "en": "shape drop 4",
+      "aliases": [],
+      "original": "Shapedrop4-24px"
+    },
+    "shape-half-pill-down": {
+      "zh": "形状半胶囊形下",
+      "en": "shape half pill down",
+      "aliases": [],
+      "original": "Shapehalfpilldown-24px"
+    },
+    "shape-half-pill-left": {
+      "zh": "形状半胶囊形左",
+      "en": "shape half pill left",
+      "aliases": [],
+      "original": "Shapehalfpillleft-24px"
+    },
+    "shape-half-pill-right": {
+      "zh": "形状半胶囊形右",
+      "en": "shape half pill right",
+      "aliases": [],
+      "original": "Shapehalfpillright-24px"
+    },
+    "shape-half-pill-up": {
+      "zh": "形状半胶囊形上",
+      "en": "shape half pill up",
+      "aliases": [],
+      "original": "Shapehalfpillup-24px"
+    },
+    "shape-parallelogram-1": {
+      "zh": "形状平行四边形1",
+      "en": "shape parallelogram 1",
+      "aliases": [],
+      "original": "Shapeparallelogram1-24px"
+    },
+    "shape-parallelogram-2": {
+      "zh": "形状平行四边形2",
+      "en": "shape parallelogram 2",
+      "aliases": [],
+      "original": "Shapeparallelogram2-24px"
+    },
+    "shape-pill-horizontal": {
+      "zh": "形状胶囊形水平",
+      "en": "shape pill horizontal",
+      "aliases": [],
+      "original": "Shapepillhorizontal-24px"
+    },
+    "shape-pill-vertical": {
+      "zh": "形状胶囊形垂直",
+      "en": "shape pill vertical",
+      "aliases": [],
+      "original": "Shapepillvertical-24px"
+    },
+    "shape-polygon-1": {
+      "zh": "形状多边形1",
+      "en": "shape polygon 1",
+      "aliases": [],
+      "original": "Shapepolygon1-24px"
+    },
+    "shape-polygon-2": {
+      "zh": "形状多边形2",
+      "en": "shape polygon 2",
+      "aliases": [],
+      "original": "Shapepolygon2-24px"
+    },
+    "shape-rectangle-1": {
+      "zh": "形状矩形1",
+      "en": "shape rectangle 1",
+      "aliases": [],
+      "original": "Shaperectangle1-24px"
+    },
+    "shape-rectangle-2": {
+      "zh": "形状矩形2",
+      "en": "shape rectangle 2",
+      "aliases": [],
+      "original": "Shaperectangle2-24px"
+    },
+    "shape-square": {
+      "zh": "形状方形",
+      "en": "shape square",
+      "aliases": [],
+      "original": "Shapesquare-24px"
+    },
+    "shape-tag-down": {
+      "zh": "形状标签下",
+      "en": "shape tag down",
+      "aliases": [],
+      "original": "Shapetagdown-24px"
+    },
+    "shape-tag-right-1": {
+      "zh": "形状标签右1",
+      "en": "shape tag right 1",
+      "aliases": [],
+      "original": "Shapetagright-24px-1"
+    },
+    "shape-tag-right": {
+      "zh": "形状标签右",
+      "en": "shape tag right",
+      "aliases": [],
+      "original": "Shapetagright-24px"
+    },
+    "shape-tag-up": {
+      "zh": "形状标签上",
+      "en": "shape tag up",
+      "aliases": [],
+      "original": "Shapetagup-24px"
+    },
+    "shape-target": {
+      "zh": "形状目标",
+      "en": "shape target",
+      "aliases": [],
+      "original": "Shapetarget-24px"
+    },
+    "shape-trapezoid-1": {
+      "zh": "形状梯形1",
+      "en": "shape trapezoid 1",
+      "aliases": [],
+      "original": "Shapetrapezoid1-24px"
+    },
+    "shape-trapezoid-2": {
+      "zh": "形状梯形2",
+      "en": "shape trapezoid 2",
+      "aliases": [],
+      "original": "Shapetrapezoid2-24px"
+    },
+    "shape-triangle-down": {
+      "zh": "形状三角形下",
+      "en": "shape triangle down",
+      "aliases": [],
+      "original": "Shapetriangledown-24px"
+    },
+    "shape-triangle-left": {
+      "zh": "形状三角形左",
+      "en": "shape triangle left",
+      "aliases": [],
+      "original": "Shapetriangleleft-24px"
+    },
+    "shape-triangle-right": {
+      "zh": "形状三角形右",
+      "en": "shape triangle right",
+      "aliases": [],
+      "original": "Shapetriangleright-24px"
+    },
+    "shape-triangle-up": {
+      "zh": "形状三角形上",
+      "en": "shape triangle up",
+      "aliases": [],
+      "original": "Shapetriangleup-24px"
+    },
+    "shape-workflow-1-1": {
+      "zh": "形状工作流11",
+      "en": "shape workflow 1 1",
+      "aliases": [],
+      "original": "Shapeworkflow1-24px-1"
+    },
+    "shape-workflow-1": {
+      "zh": "形状工作流1",
+      "en": "shape workflow 1",
+      "aliases": [],
+      "original": "Shapeworkflow1-24px"
+    },
+    "flow-collapse-down": {
+      "zh": "流程折叠下",
+      "en": "flow collapse down",
+      "aliases": [],
+      "original": "UXFlowcollapsedown-24px"
+    },
+    "flow-collapse-down-duotone": {
+      "zh": "流程折叠下双色",
+      "en": "flow collapse down duotone",
+      "aliases": [],
+      "original": "UXFlowcollapsedownduotone-24px"
+    },
+    "flow-collapse-left": {
+      "zh": "流程折叠左",
+      "en": "flow collapse left",
+      "aliases": [],
+      "original": "UXFlowcollapseleft-24px"
+    },
+    "flow-collapse-left-duotone": {
+      "zh": "流程折叠左双色",
+      "en": "flow collapse left duotone",
+      "aliases": [],
+      "original": "UXFlowcollapseleftduotone-24px"
+    },
+    "flow-collapse-right": {
+      "zh": "流程折叠右",
+      "en": "flow collapse right",
+      "aliases": [],
+      "original": "UXFlowcollapseright-24px"
+    },
+    "flow-collapse-right-duotone": {
+      "zh": "流程折叠右双色",
+      "en": "flow collapse right duotone",
+      "aliases": [],
+      "original": "UXFlowcollapserightduotone-24px"
+    },
+    "flow-collapse-up": {
+      "zh": "流程折叠上",
+      "en": "flow collapse up",
+      "aliases": [],
+      "original": "UXFlowcollapseup-24px"
+    },
+    "flow-collapse-up-duotone": {
+      "zh": "流程折叠上双色",
+      "en": "flow collapse up duotone",
+      "aliases": [],
+      "original": "UXFlowcollapseupduotone-24px"
+    },
+    "flow-collapse-1": {
+      "zh": "流程折叠1",
+      "en": "flow collapse 1",
+      "aliases": [],
+      "original": "UXFlowcollpase1-24px"
+    },
+    "flow-collapse-2": {
+      "zh": "流程折叠2",
+      "en": "flow collapse 2",
+      "aliases": [],
+      "original": "UXFlowcollpase2-24px"
+    },
+    "flow-collapse-duotone-1": {
+      "zh": "流程折叠双色1",
+      "en": "flow collapse duotone 1",
+      "aliases": [],
+      "original": "UXFlowcollpaseduotone1-24px"
+    },
+    "flow-collapse-duotone-2": {
+      "zh": "流程折叠双色2",
+      "en": "flow collapse duotone 2",
+      "aliases": [],
+      "original": "UXFlowcollpaseduotone2-24px"
+    },
+    "flow-expand-1": {
+      "zh": "流程展开1",
+      "en": "flow expand 1",
+      "aliases": [],
+      "original": "UXFlowexpand1-24px"
+    },
+    "flow-expand-2": {
+      "zh": "流程展开2",
+      "en": "flow expand 2",
+      "aliases": [],
+      "original": "UXFlowexpand2-24px"
+    },
+    "flow-expand-down": {
+      "zh": "流程展开下",
+      "en": "flow expand down",
+      "aliases": [],
+      "original": "UXFlowexpanddown-24px"
+    },
+    "flow-expand-down-duotone": {
+      "zh": "流程展开下双色",
+      "en": "flow expand down duotone",
+      "aliases": [],
+      "original": "UXFlowexpanddownduotone-24px"
+    },
+    "flow-expand-duotone-1": {
+      "zh": "流程展开双色1",
+      "en": "flow expand duotone 1",
+      "aliases": [],
+      "original": "UXFlowexpandduotone1-24px"
+    },
+    "flow-expand-duotone-2": {
+      "zh": "流程展开双色2",
+      "en": "flow expand duotone 2",
+      "aliases": [],
+      "original": "UXFlowexpandduotone2-24px"
+    },
+    "flow-expand-left": {
+      "zh": "流程展开左",
+      "en": "flow expand left",
+      "aliases": [],
+      "original": "UXFlowexpandleft-24px"
+    },
+    "flow-expand-left-duotone": {
+      "zh": "流程展开左双色",
+      "en": "flow expand left duotone",
+      "aliases": [],
+      "original": "UXFlowexpandleftduotone-24px"
+    },
+    "flow-expand-right": {
+      "zh": "流程展开右",
+      "en": "flow expand right",
+      "aliases": [],
+      "original": "UXFlowexpandright-24px"
+    },
+    "flow-expand-right-duotone": {
+      "zh": "流程展开右双色",
+      "en": "flow expand right duotone",
+      "aliases": [],
+      "original": "UXFlowexpandrightduotone-24px"
+    },
+    "flow-expand-up": {
+      "zh": "流程展开上",
+      "en": "flow expand up",
+      "aliases": [],
+      "original": "UXFlowexpandup-24px"
+    },
+    "flow-expand-up-duotone": {
+      "zh": "流程展开上双色",
+      "en": "flow expand up duotone",
+      "aliases": [],
+      "original": "UXFlowexpandupduotone-24px"
+    },
+    "flow-in-diagonal-1": {
+      "zh": "流程输入对角1",
+      "en": "flow in diagonal 1",
+      "aliases": [],
+      "original": "UXFlowindiagonal1-24px"
+    },
+    "flow-in-diagonal-10": {
+      "zh": "流程输入对角10",
+      "en": "flow in diagonal 10",
+      "aliases": [],
+      "original": "UXFlowindiagonal10-24px"
+    },
+    "flow-in-diagonal-11": {
+      "zh": "流程输入对角11",
+      "en": "flow in diagonal 11",
+      "aliases": [],
+      "original": "UXFlowindiagonal11-24px"
+    },
+    "flow-in-diagonal-12": {
+      "zh": "流程输入对角12",
+      "en": "flow in diagonal 12",
+      "aliases": [],
+      "original": "UXFlowindiagonal12-24px"
+    },
+    "flow-in-diagonal-2": {
+      "zh": "流程输入对角2",
+      "en": "flow in diagonal 2",
+      "aliases": [],
+      "original": "UXFlowindiagonal2-24px"
+    },
+    "flow-in-diagonal-3": {
+      "zh": "流程输入对角3",
+      "en": "flow in diagonal 3",
+      "aliases": [],
+      "original": "UXFlowindiagonal3-24px"
+    },
+    "flow-in-diagonal-4": {
+      "zh": "流程输入对角4",
+      "en": "flow in diagonal 4",
+      "aliases": [],
+      "original": "UXFlowindiagonal4-24px"
+    },
+    "flow-in-diagonal-5": {
+      "zh": "流程输入对角5",
+      "en": "flow in diagonal 5",
+      "aliases": [],
+      "original": "UXFlowindiagonal5-24px"
+    },
+    "flow-in-diagonal-6": {
+      "zh": "流程输入对角6",
+      "en": "flow in diagonal 6",
+      "aliases": [],
+      "original": "UXFlowindiagonal6-24px"
+    },
+    "flow-in-diagonal-7": {
+      "zh": "流程输入对角7",
+      "en": "flow in diagonal 7",
+      "aliases": [],
+      "original": "UXFlowindiagonal7-24px"
+    },
+    "flow-in-diagonal-8": {
+      "zh": "流程输入对角8",
+      "en": "flow in diagonal 8",
+      "aliases": [],
+      "original": "UXFlowindiagonal8-24px"
+    },
+    "flow-in-diagonal-9": {
+      "zh": "流程输入对角9",
+      "en": "flow in diagonal 9",
+      "aliases": [],
+      "original": "UXFlowindiagonal9-24px"
+    },
+    "flow-in-diagonal-duotone-1": {
+      "zh": "流程输入对角双色1",
+      "en": "flow in diagonal duotone 1",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone1-24px"
+    },
+    "flow-in-diagonal-duotone-10": {
+      "zh": "流程输入对角双色10",
+      "en": "flow in diagonal duotone 10",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone10-24px"
+    },
+    "flow-in-diagonal-duotone-11": {
+      "zh": "流程输入对角双色11",
+      "en": "flow in diagonal duotone 11",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone11-24px"
+    },
+    "flow-in-diagonal-duotone-12": {
+      "zh": "流程输入对角双色12",
+      "en": "flow in diagonal duotone 12",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone12-24px"
+    },
+    "flow-in-diagonal-duotone-2": {
+      "zh": "流程输入对角双色2",
+      "en": "flow in diagonal duotone 2",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone2-24px"
+    },
+    "flow-in-diagonal-duotone-3": {
+      "zh": "流程输入对角双色3",
+      "en": "flow in diagonal duotone 3",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone3-24px"
+    },
+    "flow-in-diagonal-duotone-4": {
+      "zh": "流程输入对角双色4",
+      "en": "flow in diagonal duotone 4",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone4-24px"
+    },
+    "flow-in-diagonal-duotone-5": {
+      "zh": "流程输入对角双色5",
+      "en": "flow in diagonal duotone 5",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone5-24px"
+    },
+    "flow-in-diagonal-duotone-6": {
+      "zh": "流程输入对角双色6",
+      "en": "flow in diagonal duotone 6",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone6-24px"
+    },
+    "flow-in-diagonal-duotone-7": {
+      "zh": "流程输入对角双色7",
+      "en": "flow in diagonal duotone 7",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone7-24px"
+    },
+    "flow-in-diagonal-duotone-8": {
+      "zh": "流程输入对角双色8",
+      "en": "flow in diagonal duotone 8",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone8-24px"
+    },
+    "flow-in-diagonal-duotone-9": {
+      "zh": "流程输入对角双色9",
+      "en": "flow in diagonal duotone 9",
+      "aliases": [],
+      "original": "UXFlowindiagonalduotone9-24px"
+    },
+    "flow-in-down": {
+      "zh": "流程输入下",
+      "en": "flow in down",
+      "aliases": [],
+      "original": "UXFlowindown-24px"
+    },
+    "flow-in-down-duotone": {
+      "zh": "流程输入下双色",
+      "en": "flow in down duotone",
+      "aliases": [],
+      "original": "UXFlowindownduotone-24px"
+    },
+    "flow-in-left": {
+      "zh": "流程输入左",
+      "en": "flow in left",
+      "aliases": [],
+      "original": "UXFlowinleft-24px"
+    },
+    "flow-in-left-duotone": {
+      "zh": "流程输入左双色",
+      "en": "flow in left duotone",
+      "aliases": [],
+      "original": "UXFlowinleftduotone-24px"
+    },
+    "flow-in-right": {
+      "zh": "流程输入右",
+      "en": "flow in right",
+      "aliases": [],
+      "original": "UXFlowinright-24px"
+    },
+    "flow-in-right-duotone": {
+      "zh": "流程输入右双色",
+      "en": "flow in right duotone",
+      "aliases": [],
+      "original": "UXFlowinrightduotone-24px"
+    },
+    "flow-in-top-duotone": {
+      "zh": "流程输入顶部双色",
+      "en": "flow in top duotone",
+      "aliases": [],
+      "original": "UXFlowintopduotone-24px"
+    },
+    "flow-in-up": {
+      "zh": "流程输入上",
+      "en": "flow in up",
+      "aliases": [],
+      "original": "UXFlowinup-24px"
+    },
+    "flow-move-down-1": {
+      "zh": "流程移动下1",
+      "en": "flow move down 1",
+      "aliases": [],
+      "original": "UXFlowmovedown1-24px"
+    },
+    "flow-move-down-2": {
+      "zh": "流程移动下2",
+      "en": "flow move down 2",
+      "aliases": [],
+      "original": "UXFlowmovedown2-24px"
+    },
+    "flow-move-down-duotone-1": {
+      "zh": "流程移动下双色1",
+      "en": "flow move down duotone 1",
+      "aliases": [],
+      "original": "UXFlowmovedownduotone1-24px"
+    },
+    "flow-move-down-duotone-2": {
+      "zh": "流程移动下双色2",
+      "en": "flow move down duotone 2",
+      "aliases": [],
+      "original": "UXFlowmovedownduotone2-24px"
+    },
+    "flow-move-down-left": {
+      "zh": "流程移动下左",
+      "en": "flow move down left",
+      "aliases": [],
+      "original": "UXFlowmovedownleft-24px"
+    },
+    "flow-move-down-left-duotone": {
+      "zh": "流程移动下左双色",
+      "en": "flow move down left duotone",
+      "aliases": [],
+      "original": "UXFlowmovedownleftduotone-24px"
+    },
+    "flow-move-down-right": {
+      "zh": "流程移动下右",
+      "en": "flow move down right",
+      "aliases": [],
+      "original": "UXFlowmovedownright-24px"
+    },
+    "flow-move-down-right-duotone": {
+      "zh": "流程移动下右双色",
+      "en": "flow move down right duotone",
+      "aliases": [],
+      "original": "UXFlowmovedownrightduotone-24px"
+    },
+    "flow-move-left-1": {
+      "zh": "流程移动左1",
+      "en": "flow move left 1",
+      "aliases": [],
+      "original": "UXFlowmoveleft1-24px"
+    },
+    "flow-move-left-2": {
+      "zh": "流程移动左2",
+      "en": "flow move left 2",
+      "aliases": [],
+      "original": "UXFlowmoveleft2-24px"
+    },
+    "flow-move-left-duotone-1": {
+      "zh": "流程移动左双色1",
+      "en": "flow move left duotone 1",
+      "aliases": [],
+      "original": "UXFlowmoveleftduotone1-24px"
+    },
+    "flow-move-left-duotone-2": {
+      "zh": "流程移动左双色2",
+      "en": "flow move left duotone 2",
+      "aliases": [],
+      "original": "UXFlowmoveleftduotone2-24px"
+    },
+    "flow-move-right-1": {
+      "zh": "流程移动右1",
+      "en": "flow move right 1",
+      "aliases": [],
+      "original": "UXFlowmoveright1-24px"
+    },
+    "flow-move-right-2": {
+      "zh": "流程移动右2",
+      "en": "flow move right 2",
+      "aliases": [],
+      "original": "UXFlowmoveright2-24px"
+    },
+    "flow-move-right-duotone-1": {
+      "zh": "流程移动右双色1",
+      "en": "flow move right duotone 1",
+      "aliases": [],
+      "original": "UXFlowmoverightduotone1-24px"
+    },
+    "flow-move-right-duotone-2": {
+      "zh": "流程移动右双色2",
+      "en": "flow move right duotone 2",
+      "aliases": [],
+      "original": "UXFlowmoverightduotone2-24px"
+    },
+    "flow-move-up-1": {
+      "zh": "流程移动上1",
+      "en": "flow move up 1",
+      "aliases": [],
+      "original": "UXFlowmoveup1-24px"
+    },
+    "flow-move-up-2": {
+      "zh": "流程移动上2",
+      "en": "flow move up 2",
+      "aliases": [],
+      "original": "UXFlowmoveup2-24px"
+    },
+    "flow-move-up-duotone-1": {
+      "zh": "流程移动上双色1",
+      "en": "flow move up duotone 1",
+      "aliases": [],
+      "original": "UXFlowmoveupduotone1-24px"
+    },
+    "flow-move-up-duotone-2": {
+      "zh": "流程移动上双色2",
+      "en": "flow move up duotone 2",
+      "aliases": [],
+      "original": "UXFlowmoveupduotone2-24px"
+    },
+    "flow-move-up-left": {
+      "zh": "流程移动上左",
+      "en": "flow move up left",
+      "aliases": [],
+      "original": "UXFlowmoveupleft-24px"
+    },
+    "flow-move-up-left-duotone": {
+      "zh": "流程移动上左双色",
+      "en": "flow move up left duotone",
+      "aliases": [],
+      "original": "UXFlowmoveupleftduotone-24px"
+    },
+    "flow-move-up-right": {
+      "zh": "流程移动上右",
+      "en": "flow move up right",
+      "aliases": [],
+      "original": "UXFlowmoveupright-24px"
+    },
+    "flow-move-up-right-duotone": {
+      "zh": "流程移动上右双色",
+      "en": "flow move up right duotone",
+      "aliases": [],
+      "original": "UXFlowmoveuprightduotone-24px"
+    },
+    "flow-out-diagonal-1": {
+      "zh": "流程输出对角1",
+      "en": "flow out diagonal 1",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal1-24px"
+    },
+    "flow-out-diagonal-10": {
+      "zh": "流程输出对角10",
+      "en": "flow out diagonal 10",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal10-24px"
+    },
+    "flow-out-diagonal-11": {
+      "zh": "流程输出对角11",
+      "en": "flow out diagonal 11",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal11-24px"
+    },
+    "flow-out-diagonal-12": {
+      "zh": "流程输出对角12",
+      "en": "flow out diagonal 12",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal12-24px"
+    },
+    "flow-out-diagonal-2": {
+      "zh": "流程输出对角2",
+      "en": "flow out diagonal 2",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal2-24px"
+    },
+    "flow-out-diagonal-3": {
+      "zh": "流程输出对角3",
+      "en": "flow out diagonal 3",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal3-24px"
+    },
+    "flow-out-diagonal-4": {
+      "zh": "流程输出对角4",
+      "en": "flow out diagonal 4",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal4-24px"
+    },
+    "flow-out-diagonal-5": {
+      "zh": "流程输出对角5",
+      "en": "flow out diagonal 5",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal5-24px"
+    },
+    "flow-out-diagonal-6": {
+      "zh": "流程输出对角6",
+      "en": "flow out diagonal 6",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal6-24px"
+    },
+    "flow-out-diagonal-7-1": {
+      "zh": "流程输出对角71",
+      "en": "flow out diagonal 7 1",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal7-24px-1"
+    },
+    "flow-out-diagonal-7": {
+      "zh": "流程输出对角7",
+      "en": "flow out diagonal 7",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal7-24px"
+    },
+    "flow-out-diagonal-9": {
+      "zh": "流程输出对角9",
+      "en": "flow out diagonal 9",
+      "aliases": [],
+      "original": "UXFlowoutdiagonal9-24px"
+    },
+    "flow-out-diagonal-duotone-1": {
+      "zh": "流程输出对角双色1",
+      "en": "flow out diagonal duotone 1",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone1-24px"
+    },
+    "flow-out-diagonal-duotone-10": {
+      "zh": "流程输出对角双色10",
+      "en": "flow out diagonal duotone 10",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone10-24px"
+    },
+    "flow-out-diagonal-duotone-11": {
+      "zh": "流程输出对角双色11",
+      "en": "flow out diagonal duotone 11",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone11-24px"
+    },
+    "flow-out-diagonal-duotone-12": {
+      "zh": "流程输出对角双色12",
+      "en": "flow out diagonal duotone 12",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone12-24px"
+    },
+    "flow-out-diagonal-duotone-2": {
+      "zh": "流程输出对角双色2",
+      "en": "flow out diagonal duotone 2",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone2-24px"
+    },
+    "flow-out-diagonal-duotone-3": {
+      "zh": "流程输出对角双色3",
+      "en": "flow out diagonal duotone 3",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone3-24px"
+    },
+    "flow-out-diagonal-duotone-4": {
+      "zh": "流程输出对角双色4",
+      "en": "flow out diagonal duotone 4",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone4-24px"
+    },
+    "flow-out-diagonal-duotone-5": {
+      "zh": "流程输出对角双色5",
+      "en": "flow out diagonal duotone 5",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone5-24px"
+    },
+    "flow-out-diagonal-duotone-6": {
+      "zh": "流程输出对角双色6",
+      "en": "flow out diagonal duotone 6",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone6-24px"
+    },
+    "flow-out-diagonal-duotone-7": {
+      "zh": "流程输出对角双色7",
+      "en": "flow out diagonal duotone 7",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone7-24px"
+    },
+    "flow-out-diagonal-duotone-8": {
+      "zh": "流程输出对角双色8",
+      "en": "flow out diagonal duotone 8",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone8-24px"
+    },
+    "flow-out-diagonal-duotone-9": {
+      "zh": "流程输出对角双色9",
+      "en": "flow out diagonal duotone 9",
+      "aliases": [],
+      "original": "UXFlowoutdiagonalduotone9-24px"
+    },
+    "flow-out-down": {
+      "zh": "流程输出下",
+      "en": "flow out down",
+      "aliases": [],
+      "original": "UXFlowoutdown-24px"
+    },
+    "flow-out-left": {
+      "zh": "流程输出左",
+      "en": "flow out left",
+      "aliases": [],
+      "original": "UXFlowoutleft-24px"
+    },
+    "flow-out-left-duotone": {
+      "zh": "流程输出左双色",
+      "en": "flow out left duotone",
+      "aliases": [],
+      "original": "UXFlowoutleftduotone-24px"
+    },
+    "flow-out-right": {
+      "zh": "流程输出右",
+      "en": "flow out right",
+      "aliases": [],
+      "original": "UXFlowoutright-24px"
+    },
+    "flow-out-right-duotone": {
+      "zh": "流程输出右双色",
+      "en": "flow out right duotone",
+      "aliases": [],
+      "original": "UXFlowoutrightduotone-24px"
+    },
+    "flow-out-top-duotone-1": {
+      "zh": "流程输出顶部双色1",
+      "en": "flow out top duotone 1",
+      "aliases": [],
+      "original": "UXFlowouttopduotone-24px-1"
+    },
+    "flow-out-top-duotone": {
+      "zh": "流程输出顶部双色",
+      "en": "flow out top duotone",
+      "aliases": [],
+      "original": "UXFlowouttopduotone-24px"
+    },
+    "flow-out-up": {
+      "zh": "流程输出上",
+      "en": "flow out up",
+      "aliases": [],
+      "original": "UXFlowoutup-24px"
+    },
+    "flow-panel-move-down-duotone-1": {
+      "zh": "流程面板移动下双色1",
+      "en": "flow panel move down duotone 1",
+      "aliases": [],
+      "original": "UXFlowpanelmovedownduotone-24px-1"
+    },
+    "flow-panel-move-down-duotone": {
+      "zh": "流程面板移动下双色",
+      "en": "flow panel move down duotone",
+      "aliases": [],
+      "original": "UXFlowpanelmovedownduotone-24px"
+    },
+    "flow-panel-move-left-duotone-1": {
+      "zh": "流程面板移动左双色1",
+      "en": "flow panel move left duotone 1",
+      "aliases": [],
+      "original": "UXFlowpanelmoveleftduotone-24px-1"
+    },
+    "flow-panel-move-left-duotone": {
+      "zh": "流程面板移动左双色",
+      "en": "flow panel move left duotone",
+      "aliases": [],
+      "original": "UXFlowpanelmoveleftduotone-24px"
+    },
+    "flow-panel-move-right-duotone-1": {
+      "zh": "流程面板移动右双色1",
+      "en": "flow panel move right duotone 1",
+      "aliases": [],
+      "original": "UXFlowpanelmoverightduotone-24px-1"
+    },
+    "flow-panel-move-right-duotone": {
+      "zh": "流程面板移动右双色",
+      "en": "flow panel move right duotone",
+      "aliases": [],
+      "original": "UXFlowpanelmoverightduotone-24px"
+    },
+    "flow-panel-move-up-duotone-1": {
+      "zh": "流程面板移动上双色1",
+      "en": "flow panel move up duotone 1",
+      "aliases": [],
+      "original": "UXFlowpanelmoveupduotone-24px-1"
+    },
+    "flow-panel-move-up-duotone": {
+      "zh": "流程面板移动上双色",
+      "en": "flow panel move up duotone",
+      "aliases": [],
+      "original": "UXFlowpanelmoveupduotone-24px"
+    },
+    "flow-panel-slide-down-duotone": {
+      "zh": "流程面板滑动下双色",
+      "en": "flow panel slide down duotone",
+      "aliases": [],
+      "original": "UXFlowpanelslidedownduotone-24px"
+    },
+    "flow-panel-slide-left-duotone": {
+      "zh": "流程面板滑动左双色",
+      "en": "flow panel slide left duotone",
+      "aliases": [],
+      "original": "UXFlowpanelslideleftduotone-24px"
+    },
+    "flow-panel-slide-right-duotone": {
+      "zh": "流程面板滑动右双色",
+      "en": "flow panel slide right duotone",
+      "aliases": [],
+      "original": "UXFlowpanelsliderightduotone-24px"
+    },
+    "flow-panel-slide-up-duotone": {
+      "zh": "流程面板滑动上双色",
+      "en": "flow panel slide up duotone",
+      "aliases": [],
+      "original": "UXFlowpanelslideupduotone-24px"
+    }
+  }
+}

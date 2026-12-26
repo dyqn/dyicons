@@ -1,0 +1,1412 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "name-derived",
+    "model": "scripts/icon-terms.json",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "依据原英文名 + 词表生成的中英文标签，未逐图视觉复核"
+  },
+  "icons": {
+    "cybery2kpixelsymbolset-01": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-01",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-02": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-02",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-03": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-03",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-04": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-04",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-05": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-05",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-06": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-06",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-07": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-07",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-08": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-08",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-09": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-09",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-10": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-10",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-100": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-100",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-101": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-101",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-102": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-102",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-103": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-103",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-104": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-104",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-105": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-105",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-106": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-106",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-107": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-107",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-108": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-108",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-109": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-109",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-11": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-11",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-110": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-110",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-111": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-111",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-112": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-112",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-113": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-113",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-114": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-114",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-115": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-115",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-116": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-116",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-117": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-117",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-118": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-118",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-119": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-119",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-12": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-12",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-120": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-120",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-121": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-121",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-122": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-122",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-123": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-123",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-124": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-124",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-125": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-125",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-126": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-126",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-127": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-127",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-128": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-128",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-129": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-129",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-13": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-13",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-130": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-130",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-131": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-131",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-132": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-132",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-133": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-133",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-134": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-134",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-135": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-135",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-136": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-136",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-137": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-137",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-138": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-138",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-139": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-139",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-14": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-14",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-140": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-140",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-141": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-141",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-142": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-142",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-143": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-143",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-144": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-144",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-145": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-145",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-146": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-146",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-147": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-147",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-148": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-148",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-149": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-149",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-15": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-15",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-150": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-150",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-151": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-151",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-152": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-152",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-153": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-153",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-154": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-154",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-155": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-155",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-156": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-156",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-157": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-157",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-158": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-158",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-159": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-159",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-16": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-16",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-160": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-160",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-161": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-161",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-162": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-162",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-163": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-163",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-164": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-164",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-165": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-165",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-166": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-166",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-167": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-167",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-168": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-168",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-169": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-169",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-17": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-17",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-170": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-170",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-171": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-171",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-172": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-172",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-173": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-173",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-174": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-174",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-175": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-175",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-176": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-176",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-177": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-177",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-178": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-178",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-179": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-179",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-18": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-18",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-180": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-180",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-181": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-181",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-182": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-182",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-183": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-183",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-184": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-184",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-185": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-185",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-186": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-186",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-187": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-187",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-188": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-188",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-189": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-189",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-19": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-19",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-190": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-190",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-191": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-191",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-192": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-192",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-193": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-193",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-194": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-194",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-195": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-195",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-196": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-196",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-197": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-197",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-198": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-198",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-199": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-199",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-20": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-20",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-200": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-200",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-21": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-21",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-22": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-22",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-23": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-23",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-24": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-24",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-25": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-25",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-26": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-26",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-27": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-27",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-28": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-28",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-29": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-29",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-30": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-30",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-31": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-31",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-32": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-32",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-33": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-33",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-34": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-34",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-35": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-35",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-36": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-36",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-37": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-37",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-38": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-38",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-39": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-39",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-40": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-40",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-41": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-41",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-42": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-42",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-43": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-43",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-44": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-44",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-45": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-45",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-46": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-46",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-47": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-47",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-48": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-48",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-49": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-49",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-50": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-50",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-51": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-51",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-52": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-52",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-53": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-53",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-54": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-54",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-55": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-55",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-56": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-56",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-57": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-57",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-58": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-58",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-59": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-59",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-60": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-60",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-61": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-61",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-62": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-62",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-63": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-63",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-64": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-64",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-65": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-65",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-66": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-66",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-67": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-67",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-68": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-68",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-69": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-69",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-70": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-70",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-71": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-71",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-72": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-72",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-73": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-73",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-74": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-74",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-75": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-75",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-76": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-76",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-77": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-77",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-78": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-78",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-79": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-79",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-80": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-80",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-81": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-81",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-82": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-82",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-83": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-83",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-84": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-84",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-85": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-85",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-86": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-86",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-87": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-87",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-88": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-88",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-89": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-89",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-90": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-90",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-91": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-91",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-92": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-92",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-93": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-93",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-94": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-94",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-95": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-95",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-96": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-96",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-97": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-97",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-98": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-98",
+      "abstract": true
+    },
+    "cybery2kpixelsymbolset-99": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "CyberY2KPixelSymbolSet-99",
+      "abstract": true
+    }
+  }
+}

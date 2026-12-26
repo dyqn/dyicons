@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "name-derived",
+    "model": "scripts/icon-terms.json",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "依据原英文名 + 词表生成的中英文标签，未逐图视觉复核"
+  },
+  "icons": {
+    "geometricmosaica": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicA",
+      "abstract": true
+    },
+    "geometricmosaicb": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicB",
+      "abstract": true
+    },
+    "geometricmosaicc": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicC",
+      "abstract": true
+    },
+    "geometricmosaicd": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicD",
+      "abstract": true
+    },
+    "geometricmosaice": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicE",
+      "abstract": true
+    },
+    "geometricmosaicf": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicF",
+      "abstract": true
+    },
+    "geometricmosaicg": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicG",
+      "abstract": true
+    },
+    "geometricmosaich": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicH",
+      "abstract": true
+    },
+    "geometricmosaici": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicI",
+      "abstract": true
+    },
+    "geometricmosaicj": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicJ",
+      "abstract": true
+    },
+    "geometricmosaick": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicK",
+      "abstract": true
+    },
+    "geometricmosaicl": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicL",
+      "abstract": true
+    },
+    "geometricmosaicm": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicM",
+      "abstract": true
+    },
+    "geometricmosaicn": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicN",
+      "abstract": true
+    },
+    "geometricmosaico": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicO",
+      "abstract": true
+    },
+    "geometricmosaicp": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicP",
+      "abstract": true
+    },
+    "geometricmosaicq": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicQ",
+      "abstract": true
+    },
+    "geometricmosaicr": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicR",
+      "abstract": true
+    },
+    "geometricmosaics": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicS",
+      "abstract": true
+    },
+    "geometricmosaict": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "GeometricMosaicT",
+      "abstract": true
+    }
+  }
+}

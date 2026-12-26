@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "vision-auto",
+    "model": "contact-sheet-review",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "几何 Logo 标记，按可辨识的图形母题命名；纯抽象构图给出形状描述而非具体事物"
+  },
+  "icons": {
+    "three-hexagon-cluster": {
+      "zh": "三六边形组合",
+      "en": "three hexagon cluster",
+      "aliases": ["六边形", "蜂窝", "六角形组合", "hexagon", "hexagons", "honeycomb"],
+      "original": "1"
+    },
+    "hexagon-trefoil": {
+      "zh": "六边形三叶",
+      "en": "hexagon trefoil",
+      "aliases": ["六边形", "三叶", "蜂窝", "hexagon", "trefoil", "honeycomb"],
+      "original": "2"
+    },
+    "solid-hexagon-trio": {
+      "zh": "实心六边形三连",
+      "en": "solid hexagon trio",
+      "aliases": ["六边形", "实心六角", "蜂窝", "hexagon", "hexagons", "honeycomb"],
+      "original": "3"
+    },
+    "isometric-cubes": {
+      "zh": "等距立方体",
+      "en": "isometric cubes",
+      "aliases": ["方块", "积木", "立体方块", "cube", "cubes", "block", "isometric"],
+      "original": "4"
+    },
+    "folded-chevron": {
+      "zh": "折角箭形",
+      "en": "folded chevron",
+      "aliases": ["箭头", "折角", "对勾", "arrow", "chevron", "check"],
+      "original": "5"
+    },
+    "three-point-arrow": {
+      "zh": "三向箭头",
+      "en": "three point arrow",
+      "aliases": ["箭头", "三角箭头", "指北", "arrow", "arrowhead", "pointer"],
+      "original": "6"
+    },
+    "chevron-triangle": {
+      "zh": "折线三角",
+      "en": "chevron triangle",
+      "aliases": ["三角形", "折线", "条纹三角", "triangle", "chevron", "striped triangle"],
+      "original": "7"
+    },
+    "triangle-branch": {
+      "zh": "分枝三角",
+      "en": "triangle with branches",
+      "aliases": ["三角形", "分支", "树枝", "triangle", "branch", "tree"],
+      "original": "8"
+    },
+    "triangle-rays": {
+      "zh": "放射三角",
+      "en": "triangle with rays",
+      "aliases": ["三角形", "放射线", "光芒", "triangle", "rays", "sunburst"],
+      "original": "9"
+    },
+    "diagonal-striped-triangle": {
+      "zh": "斜纹三角",
+      "en": "diagonal striped triangle",
+      "aliases": ["三角形", "斜条纹", "triangle", "striped", "diagonal stripes"],
+      "original": "10"
+    },
+    "maze-triangle": {
+      "zh": "迷宫三角",
+      "en": "maze triangle",
+      "aliases": ["三角形", "迷宫", "迷宫纹", "triangle", "maze", "labyrinth"],
+      "original": "11"
+    },
+    "nested-triangle": {
+      "zh": "嵌套三角",
+      "en": "nested triangle",
+      "aliases": ["三角形", "空心三角", "triangle", "nested", "outline"],
+      "original": "12"
+    },
+    "vertical-striped-triangle": {
+      "zh": "竖纹三角",
+      "en": "vertical striped triangle",
+      "aliases": ["三角形", "竖条纹", "triangle", "stripes", "vertical stripes"],
+      "original": "13"
+    },
+    "starburst-outline": {
+      "zh": "细线星芒",
+      "en": "thin starburst",
+      "aliases": ["星芒", "星星", "光芒", "star", "starburst", "sparkle", "sun"],
+      "original": "14"
+    },
+    "lotus-flower": {
+      "zh": "莲花",
+      "en": "lotus flower",
+      "aliases": ["荷花", "花瓣", "花", "lotus", "flower", "petals", "blossom"],
+      "original": "15"
+    },
+    "sunburst-blocks": {
+      "zh": "块状放射环",
+      "en": "block sunburst ring",
+      "aliases": ["放射", "环形", "太阳", "sunburst", "radial", "ring", "sun"],
+      "original": "16"
+    },
+    "spiked-ring": {
+      "zh": "尖齿环",
+      "en": "spiked ring",
+      "aliases": ["环形", "锯齿", "齿轮", "ring", "spikes", "gear", "cog"],
+      "original": "17"
+    },
+    "dense-sunburst": {
+      "zh": "密集放射",
+      "en": "dense sunburst",
+      "aliases": ["放射", "太阳", "光芒", "sunburst", "radial", "sun rays"],
+      "original": "18"
+    },
+    "pointed-petal-flower": {
+      "zh": "尖瓣花",
+      "en": "pointed petal flower",
+      "aliases": ["花", "花瓣", "菊花", "flower", "petals", "blossom", "daisy"],
+      "original": "19"
+    },
+    "multi-point-star": {
+      "zh": "多角星",
+      "en": "multi point star",
+      "aliases": ["星", "星星", "八角星", "star", "starburst", "sparkle"],
+      "original": "20"
+    },
+    "hexagon-zigzag": {
+      "zh": "折线六边形",
+      "en": "zigzag hexagon",
+      "aliases": ["六边形", "折线", "几何纹", "hexagon", "zigzag", "chevron"],
+      "original": "21"
+    },
+    "pinwheel": {
+      "zh": "风车",
+      "en": "pinwheel",
+      "aliases": ["风车形", "旋转", "涡轮", "pinwheel", "swirl", "windmill", "turbine"],
+      "original": "22"
+    },
+    "globe": {
+      "zh": "地球",
+      "en": "globe",
+      "aliases": ["地球仪", "世界", "球体", "经纬", "earth", "world", "sphere", "planet"],
+      "original": "23"
+    },
+    "hexagon-concentric-chevron": {
+      "zh": "六边形同心箭头",
+      "en": "hexagon concentric chevron",
+      "aliases": ["六边形", "层级箭头", "hexagon", "chevron", "concentric", "layers"],
+      "original": "24"
+    },
+    "hexagon-cube": {
+      "zh": "六边形立方",
+      "en": "hexagon cube",
+      "aliases": ["立方体", "六边形", "立体", "cube", "hexagon", "isometric", "3d"],
+      "original": "25"
+    },
+    "hexagon-segments": {
+      "zh": "六边形放射",
+      "en": "hexagon segments",
+      "aliases": ["六边形", "放射", "分割", "hexagon", "segments", "radial"],
+      "original": "26"
+    },
+    "hexagon-path": {
+      "zh": "六边形回路",
+      "en": "hexagon path",
+      "aliases": ["六边形", "回路", "线条", "hexagon", "path", "circuit"],
+      "original": "27"
+    },
+    "hexagon-cross": {
+      "zh": "六边形交叉",
+      "en": "hexagon cross",
+      "aliases": ["六边形", "交叉", "星形", "hexagon", "cross", "star"],
+      "original": "28"
+    },
+    "segmented-circle": {
+      "zh": "三角分割圆",
+      "en": "segmented circle",
+      "aliases": ["圆形", "三角分割", "几何", "circle", "segments", "triangles"],
+      "original": "29"
+    },
+    "wave-circle": {
+      "zh": "波纹圆",
+      "en": "wavy circle",
+      "aliases": ["波浪", "波纹", "圆形", "waves", "wavy", "circle", "water"],
+      "original": "30"
+    },
+    "concentric-arches": {
+      "zh": "同心拱形",
+      "en": "concentric arches",
+      "aliases": ["拱形", "隧道", "同心", "arches", "tunnel", "concentric"],
+      "original": "31"
+    },
+    "rainbow-arcs": {
+      "zh": "同心弧线",
+      "en": "rainbow arcs",
+      "aliases": ["彩虹", "弧线", "同心圆", "rainbow", "arcs", "concentric"],
+      "original": "32"
+    },
+    "fingerprint": {
+      "zh": "指纹",
+      "en": "fingerprint",
+      "aliases": ["指印", "生物识别", "纹路", "fingerprint", "biometric", "identity"],
+      "original": "33"
+    },
+    "swirl-pinwheel": {
+      "zh": "四叶旋涡",
+      "en": "swirl pinwheel",
+      "aliases": ["旋涡", "风车", "旋转", "swirl", "pinwheel", "vortex", "spiral"],
+      "original": "34"
+    },
+    "cut-square-frame": {
+      "zh": "镂空方框",
+      "en": "cut square frame",
+      "aliases": ["方框", "镂空", "边框", "square", "frame", "cutout"],
+      "original": "35"
+    },
+    "twist-swirl": {
+      "zh": "扭转旋涡",
+      "en": "twist swirl",
+      "aliases": ["旋涡", "扭转", "旋转", "swirl", "twist", "vortex"],
+      "original": "36"
+    },
+    "diagonal-striped-circle": {
+      "zh": "斜纹圆",
+      "en": "diagonal striped circle",
+      "aliases": ["圆形", "斜条纹", "circle", "stripes", "diagonal"],
+      "original": "37"
+    },
+    "sphere": {
+      "zh": "球体",
+      "en": "sphere",
+      "aliases": ["圆球", "立体圆", "球面", "sphere", "ball", "orb"],
+      "original": "38"
+    },
+    "bullseye": {
+      "zh": "同心圆",
+      "en": "bullseye",
+      "aliases": ["靶心", "圆环", "同心圆", "target", "bullseye", "rings", "circle"],
+      "original": "39"
+    },
+    "diamond-square": {
+      "zh": "菱形方块",
+      "en": "diamond square",
+      "aliases": ["菱形", "方块", "diamond", "square", "rhombus"],
+      "original": "40"
+    },
+    "circle-quadrants": {
+      "zh": "圆象限方块",
+      "en": "circle quadrants",
+      "aliases": ["圆形", "象限", "方块", "circle", "quadrants", "square"],
+      "original": "41"
+    },
+    "split-circle-square": {
+      "zh": "半色圆方块",
+      "en": "split circle square",
+      "aliases": ["圆形", "半色", "方块", "circle", "split", "square"],
+      "original": "42"
+    },
+    "circle-in-square": {
+      "zh": "方块内圆",
+      "en": "circle in square",
+      "aliases": ["圆形", "方块", "circle", "square", "inset"],
+      "original": "43"
+    },
+    "octagon-square": {
+      "zh": "方块内八角",
+      "en": "octagon in square",
+      "aliases": ["八边形", "方块", "octagon", "square"],
+      "original": "44"
+    },
+    "two-squares": {
+      "zh": "两方块",
+      "en": "two squares",
+      "aliases": ["方块", "双色块", "square", "squares", "blocks"],
+      "original": "45"
+    },
+    "square-diagonals": {
+      "zh": "对角方块",
+      "en": "square diagonals",
+      "aliases": ["方块", "对角", "四象限", "square", "diagonals", "quadrants"],
+      "original": "46"
+    },
+    "diagonal-band-square": {
+      "zh": "斜带方块",
+      "en": "diagonal band square",
+      "aliases": ["方块", "斜带", "square", "diagonal", "stripe"],
+      "original": "47"
+    },
+    "triangle-split-square": {
+      "zh": "三角分割方块",
+      "en": "triangle split square",
+      "aliases": ["方块", "三角形", "square", "triangle", "split"],
+      "original": "48"
+    },
+    "overlapping-squares": {
+      "zh": "错位方框",
+      "en": "overlapping squares",
+      "aliases": ["方框", "错位", "重叠", "square", "overlap", "frames"],
+      "original": "49"
+    },
+    "l-block": {
+      "zh": "L 形块",
+      "en": "L block",
+      "aliases": ["L形", "直角", "方块", "L shape", "block", "corner"],
+      "original": "50"
+    },
+    "x-square": {
+      "zh": "方块叉",
+      "en": "X in square",
+      "aliases": ["叉号", "十字", "方块", "x", "cross", "square"],
+      "original": "51"
+    },
+    "quarter-circle-windows": {
+      "zh": "四角圆弧窗",
+      "en": "quarter circle windows",
+      "aliases": ["四分之一圆", "窗户", "圆形", "quarter circle", "windows", "arcs"],
+      "original": "52"
+    },
+    "diamond-striped-square": {
+      "zh": "菱形条纹方块",
+      "en": "diamond striped square",
+      "aliases": ["菱形", "条纹", "方块", "diamond", "stripes", "square"],
+      "original": "53"
+    },
+    "striped-square": {
+      "zh": "条纹方块",
+      "en": "striped square",
+      "aliases": ["方块", "条纹", "square", "stripes", "lines"],
+      "original": "54"
+    },
+    "diagonal-cross-square": {
+      "zh": "斜交叉方块",
+      "en": "diagonal cross square",
+      "aliases": ["方块", "交叉", "叉号", "square", "cross", "diagonal"],
+      "original": "55"
+    },
+    "corner-quarter-circles": {
+      "zh": "四角扇形",
+      "en": "corner quarter circles",
+      "aliases": ["扇形", "四角", "圆弧", "quarter circles", "corners", "arcs"],
+      "original": "56"
+    },
+    "square-diamond-frame": {
+      "zh": "菱形叠框",
+      "en": "square diamond frame",
+      "aliases": ["菱形", "方框", "嵌套", "diamond", "frame", "nested"],
+      "original": "57"
+    },
+    "diamond-grid": {
+      "zh": "菱形网格",
+      "en": "diamond grid",
+      "aliases": ["网格", "菱形", "方块阵", "grid", "mesh", "diamond"],
+      "original": "58"
+    },
+    "diamond-labyrinth": {
+      "zh": "菱形迷宫",
+      "en": "diamond labyrinth",
+      "aliases": ["迷宫", "菱形", "回纹", "labyrinth", "maze", "diamond"],
+      "original": "59"
+    },
+    "l-pinwheel": {
+      "zh": "L 形风车",
+      "en": "L pinwheel",
+      "aliases": ["风车", "旋转", "L形", "pinwheel", "swastika", "rotation"],
+      "original": "60"
+    },
+    "square-plus": {
+      "zh": "方块十字",
+      "en": "square plus",
+      "aliases": ["十字", "加号", "方块", "plus", "cross", "squares"],
+      "original": "61"
+    },
+    "diamond-chevrons": {
+      "zh": "菱形折线",
+      "en": "diamond chevrons",
+      "aliases": ["菱形", "折线", "diamond", "chevron", "zigzag"],
+      "original": "62"
+    },
+    "diagonal-bars": {
+      "zh": "斜杠三线",
+      "en": "three diagonal bars",
+      "aliases": ["斜杠", "条纹", "bars", "diagonal", "lines", "stripes"],
+      "original": "63"
+    },
+    "zigzag-bolt": {
+      "zh": "折线闪电",
+      "en": "zigzag bolt",
+      "aliases": ["闪电", "折线", "箭头", "bolt", "lightning", "zigzag"],
+      "original": "64"
+    },
+    "four-petal-diamond": {
+      "zh": "四瓣菱心",
+      "en": "four petals with diamond",
+      "aliases": ["花瓣", "菱形", "花", "petals", "diamond", "flower"],
+      "original": "65"
+    },
+    "four-petal-flower": {
+      "zh": "四瓣花",
+      "en": "four petal flower",
+      "aliases": ["花", "花瓣", "四叶", "flower", "petals", "clover", "blossom"],
+      "original": "66"
+    },
+    "ellipse-in-circle": {
+      "zh": "圆内椭圆",
+      "en": "ellipse in circle",
+      "aliases": ["椭圆", "圆形", "眼睛", "ellipse", "circle", "eye", "oval"],
+      "original": "67"
+    },
+    "droplet": {
+      "zh": "水滴",
+      "en": "droplet",
+      "aliases": ["水珠", "泪滴", "雨滴", "drop", "water drop", "teardrop"],
+      "original": "68"
+    },
+    "blob-flower": {
+      "zh": "圆形花瓣",
+      "en": "blob flower",
+      "aliases": ["花瓣", "圆形", "花", "blob", "petals", "flower"],
+      "original": "69"
+    },
+    "overlapping-circles": {
+      "zh": "双圆相切",
+      "en": "overlapping circles",
+      "aliases": ["圆形", "重叠", "无限", "circles", "overlap", "infinity"],
+      "original": "70"
+    }
+  }
+}

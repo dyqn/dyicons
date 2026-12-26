@@ -1,0 +1,15 @@
+{
+  "name": "Linear Shapes",
+  "category": "Shape",
+  "license": { "title": "unknown" },
+  "samples": [
+    "linear-shape-01",
+    "linear-shape-02",
+    "linear-shape-03",
+    "linear-shape-04",
+    "linear-shape-05",
+    "linear-shape-06",
+    "linear-shape-07",
+    "linear-shape-08"
+  ]
+}

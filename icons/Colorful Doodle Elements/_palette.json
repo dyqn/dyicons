@@ -1,0 +1,24 @@
+{
+  "note": "Colorful Doodle Elements 里原本只有 #f9f9f9 单一填充的图标，按此固定映射改为彩色（可复现，无需随机种子）。色板取自套内主色（#107dfe / #fe6000 / #03b553），粉与黄调深以保证白底可辨认。",
+  "palette": ["#107dfe", "#fe6000", "#03b553", "#e0489f", "#e8a300"],
+  "assign": "按文件名升序，第 i 个取 palette[i % 5]",
+  "map": {
+    "bubble-cluster": "#107dfe",
+    "eye": "#fe6000",
+    "pebble-chain": "#03b553",
+    "scalloped-frame": "#e0489f",
+    "white-blob-flower": "#e8a300",
+    "white-bubbles": "#107dfe",
+    "white-cloud": "#fe6000",
+    "white-curly-line": "#03b553",
+    "white-loop-line": "#e0489f",
+    "white-polygon-frame": "#e8a300",
+    "white-speech-bubble": "#107dfe",
+    "white-spiral": "#fe6000",
+    "white-squiggle": "#03b553",
+    "white-star": "#e0489f",
+    "white-starburst": "#e8a300",
+    "white-waves": "#107dfe",
+    "white-zigzag": "#fe6000"
+  }
+}

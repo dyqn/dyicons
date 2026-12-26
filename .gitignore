@@ -1,0 +1,29 @@
+# 依赖
+node_modules/
+
+# 构建输出：vite build + scripts/prerender.ts 生成，可从 icons/ 完整重建
+dist/
+
+# 构建期数据产物：npm run build:data 由 icons/ 的 SVG 与 _set/_labels.json 生成
+public/data/
+
+# 过程截图与临时产物：本地视觉验收留档，不属于站点资源（站点要用的图在 public/ 下）
+preview/
+screenshots/
+.tmp/
+
+# 编辑器 / 工具本地状态
+.trae/
+.vscode/
+.idea/
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# 本地环境变量
+.env
+.env.*
+*.local

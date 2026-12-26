@@ -1,0 +1,17 @@
+{
+  "name": "80 Dashboard UI Line Icon Set",
+  "category": "UI",
+  "license": {
+    "title": "unknown"
+  },
+  "samples": [
+    "arrow-down",
+    "arrow-down-circle",
+    "external-link",
+    "arrow-left",
+    "arrow-left-circle",
+    "arrow-right",
+    "arrow-right-circle",
+    "arrow-up"
+  ]
+}

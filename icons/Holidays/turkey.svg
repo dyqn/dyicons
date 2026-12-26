@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 53.2 (72643) - https://sketchapp.com -->
+    <g id="icon/turkey" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8.6719,8.6719 C7.1099,10.2339 7.1099,12.7669 8.6719,14.3279 C10.2339,15.8909 12.7669,15.8909 14.3279,14.3279 M11.5,11.5 L12.5,9.5 L12.5,5.5 C12.5,3.843 13.843,2.5 15.5,2.5 C17.157,2.5 18.5,3.843 18.5,5.5 L15.5,5.5 C15.5,7.5 19.5,8.567 19.5,11.5 C19.5,14.433 18.57,15.743 17.157,17.157 C14.032,20.281 8.968,20.281 5.843,17.157 C2.719,14.032 2.719,8.968 5.843,5.843 L11.5,11.5 Z M11.5,19.5 L11.5,21.5 M10.5,21.5 L12.5,21.5" id="lineart" stroke="#000000"></path>
+    </g>
+</svg>

@@ -1,0 +1,852 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "vision-auto",
+    "model": "contact-sheet-review",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "彩色涂鸦元素，按可辨识形状/物件命名；近白色涂鸦已用深色背景复核"
+  },
+  "icons": {
+    "cloud-blob": {
+      "zh": "云朵色块",
+      "en": "cloud blob",
+      "aliases": ["云朵", "色块", "涂抹", "cloud", "blob", "splat"],
+      "original": "Doodle-Elements-01"
+    },
+    "loop-line": {
+      "zh": "环形线条",
+      "en": "loop line",
+      "aliases": ["线圈", "涂鸦线", "手绘线", "loop", "scribble", "line"],
+      "original": "Doodle-Elements-02"
+    },
+    "crown-blob": {
+      "zh": "皇冠色块",
+      "en": "crown blob",
+      "aliases": ["皇冠", "帽子", "色块", "crown", "blob", "hat"],
+      "original": "Doodle-Elements-03"
+    },
+    "sunburst": {
+      "zh": "尖角星芒",
+      "en": "sunburst",
+      "aliases": ["放射", "太阳", "爆炸形", "burst", "starburst", "sun"],
+      "original": "Doodle-Elements-04"
+    },
+    "white-squiggle": {
+      "zh": "白色波浪线",
+      "en": "white squiggle",
+      "aliases": ["波浪线", "曲线", "涂鸦线", "squiggle", "wavy line", "squiggly"],
+      "original": "Doodle-Elements-05"
+    },
+    "thick-wave": {
+      "zh": "粗波浪线",
+      "en": "thick wave",
+      "aliases": ["波浪", "丝带", "曲线", "wave", "ribbon", "stroke"],
+      "original": "Doodle-Elements-06"
+    },
+    "paint-splat": {
+      "zh": "颜料泼溅",
+      "en": "paint splat",
+      "aliases": ["墨迹", "颜料", "斑点", "splat", "ink", "blob", "paint"],
+      "original": "Doodle-Elements-07"
+    },
+    "bubble-cluster": {
+      "zh": "气泡线圈",
+      "en": "bubble cluster",
+      "aliases": ["圆圈堆", "气泡", "线圈", "bubbles", "circles", "cluster"],
+      "original": "Doodle-Elements-08"
+    },
+    "split-flag": {
+      "zh": "双色方块旗",
+      "en": "split flag",
+      "aliases": ["色块", "旗子", "双色", "flag", "banner", "two tone"],
+      "original": "Doodle-Elements-09"
+    },
+    "yellow-flower": {
+      "zh": "黄色四瓣花",
+      "en": "yellow flower",
+      "aliases": ["花", "花瓣", "四叶", "flower", "clover", "petals"],
+      "original": "Doodle-Elements-10"
+    },
+    "ring-outline": {
+      "zh": "椭圆线框",
+      "en": "ellipse outline",
+      "aliases": ["椭圆", "圈", "环", "ellipse", "oval", "ring", "outline"],
+      "original": "Doodle-Elements-11"
+    },
+    "hump-chain": {
+      "zh": "拱形色链",
+      "en": "hump chain",
+      "aliases": ["连拱", "色块链", "云朵", "chain", "humps", "blob"],
+      "original": "Doodle-Elements-12"
+    },
+    "yellow-spiral-loop": {
+      "zh": "黄色螺旋线",
+      "en": "yellow spiral loop",
+      "aliases": ["螺旋", "线圈", "涂鸦", "spiral", "loop", "curl"],
+      "original": "Doodle-Elements-13"
+    },
+    "spiky-star": {
+      "zh": "尖刺星",
+      "en": "spiky star",
+      "aliases": ["星芒", "爆炸形", "尖刺", "star", "burst", "spiky"],
+      "original": "Doodle-Elements-14"
+    },
+    "bubble-stack": {
+      "zh": "气泡串",
+      "en": "bubble stack",
+      "aliases": ["圆点", "气泡", "串联", "bubbles", "dots", "stack"],
+      "original": "Doodle-Elements-15"
+    },
+    "scalloped-frame": {
+      "zh": "花边方框",
+      "en": "scalloped frame",
+      "aliases": ["方框", "边框", "凹边", "frame", "border", "scallop"],
+      "original": "Doodle-Elements-16"
+    },
+    "leaf-lips": {
+      "zh": "叶片唇形",
+      "en": "leaf lips",
+      "aliases": ["叶片", "嘴唇", "椭圆叶", "leaf", "lips", "petal"],
+      "original": "Doodle-Elements-17"
+    },
+    "daisy-flower": {
+      "zh": "雏菊花",
+      "en": "daisy flower",
+      "aliases": ["花", "菊花", "多瓣花", "daisy", "flower", "petals"],
+      "original": "Doodle-Elements-18"
+    },
+    "pink-cloud": {
+      "zh": "粉色云朵",
+      "en": "pink cloud",
+      "aliases": ["云朵", "色块", "涂抹", "cloud", "blob", "puff"],
+      "original": "Doodle-Elements-19"
+    },
+    "blue-splat": {
+      "zh": "蓝色泼溅",
+      "en": "blue splat",
+      "aliases": ["墨迹", "泼溅", "色块", "splat", "ink", "blob"],
+      "original": "Doodle-Elements-20"
+    },
+    "scalloped-hill": {
+      "zh": "波浪小山",
+      "en": "scalloped hill",
+      "aliases": ["小山", "波浪块", "圆丘", "hill", "bumps", "scallop"],
+      "original": "Doodle-Elements-21"
+    },
+    "white-starburst": {
+      "zh": "白色尖星",
+      "en": "white starburst",
+      "aliases": ["爆炸形", "星芒", "尖刺", "burst", "star", "explosion"],
+      "original": "Doodle-Elements-22"
+    },
+    "moustache-line": {
+      "zh": "八字胡线",
+      "en": "moustache line",
+      "aliases": ["胡须", "曲线", "手绘线", "moustache", "curve", "line"],
+      "original": "Doodle-Elements-23"
+    },
+    "kite-shape": {
+      "zh": "风筝四边形",
+      "en": "kite shape",
+      "aliases": ["菱形", "风筝", "四边形", "kite", "diamond", "quad"],
+      "original": "Doodle-Elements-24"
+    },
+    "green-hourglass": {
+      "zh": "绿色沙漏",
+      "en": "green hourglass",
+      "aliases": ["沙漏", "蝴蝶结", "对顶三角", "hourglass", "bowtie", "triangle"],
+      "original": "Doodle-Elements-25"
+    },
+    "black-top-mug": {
+      "zh": "黑口杯",
+      "en": "mug with dark top",
+      "aliases": ["杯子", "马克杯", "咖啡杯", "cup", "mug", "coffee"],
+      "original": "Doodle-Elements-26"
+    },
+    "donut-ring": {
+      "zh": "圆环甜甜圈",
+      "en": "donut ring",
+      "aliases": ["甜甜圈", "圆环", "空心圆", "donut", "ring", "circle"],
+      "original": "Doodle-Elements-27"
+    },
+    "flower-blob": {
+      "zh": "花朵色块",
+      "en": "flower blob",
+      "aliases": ["花", "花瓣", "色块", "flower", "petals", "blob"],
+      "original": "Doodle-Elements-28"
+    },
+    "dragonfly": {
+      "zh": "蜻蜓",
+      "en": "dragonfly",
+      "aliases": ["昆虫", "飞虫", "翅膀", "insect", "bug", "wings"],
+      "original": "Doodle-Elements-29"
+    },
+    "cursive-loop": {
+      "zh": "连笔线圈",
+      "en": "cursive loop",
+      "aliases": ["连笔", "草书", "涂鸦线", "cursive", "scribble", "loop"],
+      "original": "Doodle-Elements-30"
+    },
+    "spiky-flower": {
+      "zh": "尖瓣花",
+      "en": "spiky flower",
+      "aliases": ["花", "太阳花", "尖瓣", "flower", "sun", "petals"],
+      "original": "Doodle-Elements-31"
+    },
+    "blue-starburst": {
+      "zh": "蓝色星芒",
+      "en": "blue starburst",
+      "aliases": ["星芒", "爆炸形", "放射", "burst", "star", "radial"],
+      "original": "Doodle-Elements-32"
+    },
+    "truck": {
+      "zh": "卡车",
+      "en": "truck",
+      "aliases": ["汽车", "货车", "车辆", "car", "vehicle", "van"],
+      "original": "Doodle-Elements-33"
+    },
+    "splat-sun": {
+      "zh": "泼溅太阳",
+      "en": "splat sun",
+      "aliases": ["太阳", "放射", "泼溅", "sun", "burst", "splat"],
+      "original": "Doodle-Elements-34"
+    },
+    "grass-burst": {
+      "zh": "草叶爆裂",
+      "en": "grass burst",
+      "aliases": ["草", "叶片", "放射", "grass", "leaves", "burst"],
+      "original": "Doodle-Elements-35"
+    },
+    "coral-tree": {
+      "zh": "珊瑚树",
+      "en": "coral tree",
+      "aliases": ["珊瑚", "树", "分叉", "coral", "tree", "branch"],
+      "original": "Doodle-Elements-36"
+    },
+    "lightning-zigzag": {
+      "zh": "闪电折线",
+      "en": "lightning zigzag",
+      "aliases": ["闪电", "折线", "锯齿", "lightning", "zigzag", "bolt"],
+      "original": "Doodle-Elements-37"
+    },
+    "white-cloud": {
+      "zh": "白色云块",
+      "en": "white cloud",
+      "aliases": ["云朵", "色块", "涂抹", "cloud", "blob", "puff"],
+      "original": "Doodle-Elements-38"
+    },
+    "lightning-bolt": {
+      "zh": "闪电",
+      "en": "lightning bolt",
+      "aliases": ["闪电", "雷电", "能量", "bolt", "lightning", "power"],
+      "original": "Doodle-Elements-39"
+    },
+    "ribbon-loop": {
+      "zh": "飘带环",
+      "en": "ribbon loop",
+      "aliases": ["丝带", "飘带", "线圈", "ribbon", "loop", "band"],
+      "original": "Doodle-Elements-40"
+    },
+    "leafy-tree": {
+      "zh": "枝叶树",
+      "en": "leafy tree",
+      "aliases": ["树", "枝叶", "植物", "tree", "leaves", "plant"],
+      "original": "Doodle-Elements-41"
+    },
+    "peanut-chain": {
+      "zh": "花生链",
+      "en": "peanut chain",
+      "aliases": ["花生", "串联", "圆块", "peanut", "chain", "beads"],
+      "original": "Doodle-Elements-42"
+    },
+    "double-blob": {
+      "zh": "双色块",
+      "en": "double blob",
+      "aliases": ["色块", "椭圆", "涂抹", "blob", "oval", "splat"],
+      "original": "Doodle-Elements-43"
+    },
+    "double-ribbon-loop": {
+      "zh": "双飘带环",
+      "en": "double ribbon loop",
+      "aliases": ["丝带", "飘带", "双环", "ribbon", "loops", "band"],
+      "original": "Doodle-Elements-44"
+    },
+    "arch-rainbow": {
+      "zh": "拱形彩虹",
+      "en": "arch rainbow",
+      "aliases": ["彩虹", "拱门", "桥", "rainbow", "arch", "bridge"],
+      "original": "Doodle-Elements-45"
+    },
+    "pebble-chain": {
+      "zh": "卵石链",
+      "en": "pebble chain",
+      "aliases": ["卵石", "串联", "圆块", "pebbles", "chain", "stones"],
+      "original": "Doodle-Elements-46"
+    },
+    "arrow": {
+      "zh": "箭头",
+      "en": "arrow",
+      "aliases": ["指向", "方向", "箭头形状", "pointer", "direction", "arrowhead"],
+      "original": "Doodle-Elements-47"
+    },
+    "bone-shape": {
+      "zh": "骨头形",
+      "en": "bone shape",
+      "aliases": ["骨头", "哑铃", "两端圆", "bone", "dumbbell", "bar"],
+      "original": "Doodle-Elements-48"
+    },
+    "cross-splat": {
+      "zh": "十字泼溅",
+      "en": "cross splat",
+      "aliases": ["十字", "泼溅", "色块", "cross", "splat", "blob"],
+      "original": "Doodle-Elements-49"
+    },
+    "arch-block": {
+      "zh": "拱形块",
+      "en": "arch block",
+      "aliases": ["拱门", "U 形", "色块", "arch", "u shape", "block"],
+      "original": "Doodle-Elements-50"
+    },
+    "orange-spring": {
+      "zh": "橙色弹簧",
+      "en": "orange spring",
+      "aliases": ["弹簧", "螺旋", "线圈", "spring", "coil", "spiral"],
+      "original": "Doodle-Elements-51"
+    },
+    "splat-star": {
+      "zh": "泼溅星",
+      "en": "splat star",
+      "aliases": ["星芒", "泼溅", "放射", "star", "splat", "burst"],
+      "original": "Doodle-Elements-52"
+    },
+    "staircase": {
+      "zh": "阶梯",
+      "en": "staircase",
+      "aliases": ["台阶", "楼梯", "上升", "stairs", "steps", "ladder"],
+      "original": "Doodle-Elements-53"
+    },
+    "peak-zigzag": {
+      "zh": "尖峰折线",
+      "en": "peak zigzag",
+      "aliases": ["山峰", "折线", "锯齿", "peaks", "zigzag", "mountains"],
+      "original": "Doodle-Elements-54"
+    },
+    "star-in-polygon": {
+      "zh": "多边形内星",
+      "en": "star in polygon",
+      "aliases": ["星", "多边形", "徽章", "star", "polygon", "badge"],
+      "original": "Doodle-Elements-55"
+    },
+    "grass-tuft": {
+      "zh": "草簇",
+      "en": "grass tuft",
+      "aliases": ["草", "草丛", "叶片", "grass", "tuft", "leaves"],
+      "original": "Doodle-Elements-56"
+    },
+    "polygon-frame": {
+      "zh": "多边形线框",
+      "en": "polygon frame",
+      "aliases": ["多边形", "线框", "边框", "polygon", "frame", "outline"],
+      "original": "Doodle-Elements-57"
+    },
+    "square-cutout": {
+      "zh": "方块镂空",
+      "en": "square cutout",
+      "aliases": ["方块", "镂空", "挖空", "square", "cutout", "hollow"],
+      "original": "Doodle-Elements-58"
+    },
+    "white-loop-line": {
+      "zh": "白色环形线",
+      "en": "white loop line",
+      "aliases": ["线圈", "涂鸦线", "手绘线", "loop", "line", "scribble"],
+      "original": "Doodle-Elements-59"
+    },
+    "yellow-starburst": {
+      "zh": "黄色星芒",
+      "en": "yellow starburst",
+      "aliases": ["星芒", "放射", "爆炸形", "burst", "star", "radial"],
+      "original": "Doodle-Elements-60"
+    },
+    "blue-cloud": {
+      "zh": "蓝色云朵",
+      "en": "blue cloud",
+      "aliases": ["云朵", "色块", "涂抹", "cloud", "puff", "blob"],
+      "original": "Doodle-Elements-61"
+    },
+    "orange-flower": {
+      "zh": "橙色四瓣花",
+      "en": "orange flower",
+      "aliases": ["花", "花瓣", "四叶", "flower", "clover", "petals"],
+      "original": "Doodle-Elements-62"
+    },
+    "diagonal-bars": {
+      "zh": "斜条纹",
+      "en": "diagonal bars",
+      "aliases": ["斜条", "条纹", "平行线", "bars", "stripes", "diagonal"],
+      "original": "Doodle-Elements-63"
+    },
+    "claw-crown": {
+      "zh": "爪形皇冠",
+      "en": "claw crown",
+      "aliases": ["皇冠", "爪", "手指", "crown", "claw", "spikes"],
+      "original": "Doodle-Elements-64"
+    },
+    "rainbow-arcs": {
+      "zh": "彩虹弧",
+      "en": "rainbow arcs",
+      "aliases": ["彩虹", "弧形", "桥梁", "rainbow", "arcs", "arch"],
+      "original": "Doodle-Elements-65"
+    },
+    "white-speech-bubble": {
+      "zh": "白色对话气泡",
+      "en": "white speech bubble",
+      "aliases": ["对话", "气泡", "聊天", "speech bubble", "chat", "balloon"],
+      "original": "Doodle-Elements-66"
+    },
+    "petal-cluster": {
+      "zh": "花瓣簇",
+      "en": "petal cluster",
+      "aliases": ["花瓣", "花", "簇状", "petals", "flower", "cluster"],
+      "original": "Doodle-Elements-67"
+    },
+    "heart": {
+      "zh": "爱心",
+      "en": "heart",
+      "aliases": ["心形", "喜欢", "爱", "love", "like", "shape"],
+      "original": "Doodle-Elements-68"
+    },
+    "white-curly-line": {
+      "zh": "白色卷曲线",
+      "en": "white curly line",
+      "aliases": ["卷曲", "涂鸦线", "手绘", "curly", "line", "scribble"],
+      "original": "Doodle-Elements-69"
+    },
+    "cactus": {
+      "zh": "仙人掌",
+      "en": "cactus",
+      "aliases": ["多肉", "植物", "沙漠", "plant", "succulent", "desert"],
+      "original": "Doodle-Elements-70"
+    },
+    "waving-hand": {
+      "zh": "挥手",
+      "en": "waving hand",
+      "aliases": ["手掌", "打招呼", "手势", "hand", "wave", "palm"],
+      "original": "Doodle-Elements-71"
+    },
+    "horseshoe": {
+      "zh": "马蹄形",
+      "en": "horseshoe",
+      "aliases": ["U 形", "马蹄", "开口", "u shape", "magnet", "arch"],
+      "original": "Doodle-Elements-72"
+    },
+    "eight-blob": {
+      "zh": "8 字色块",
+      "en": "figure eight blob",
+      "aliases": ["数字 8", "花生", "色块", "eight", "peanut", "blob"],
+      "original": "Doodle-Elements-73"
+    },
+    "eye": {
+      "zh": "眼睛",
+      "en": "eye",
+      "aliases": ["眼睛", "瞳孔", "注视", "pupil", "look", "vision"],
+      "original": "Doodle-Elements-74"
+    },
+    "shard-burst": {
+      "zh": "碎片爆裂",
+      "en": "shard burst",
+      "aliases": ["碎片", "爆炸", "闪光", "shards", "burst", "spark"],
+      "original": "Doodle-Elements-75"
+    },
+    "orange-splat": {
+      "zh": "橙色泼溅",
+      "en": "orange splat",
+      "aliases": ["墨迹", "泼溅", "色块", "splat", "ink", "blob"],
+      "original": "Doodle-Elements-76"
+    },
+    "white-star": {
+      "zh": "白色星星",
+      "en": "white star",
+      "aliases": ["星芒", "爆炸形", "星", "star", "burst", "spark"],
+      "original": "Doodle-Elements-77"
+    },
+    "pink-coil": {
+      "zh": "粉色线圈",
+      "en": "pink coil",
+      "aliases": ["弹簧", "螺旋", "线圈", "spring", "coil", "spiral"],
+      "original": "Doodle-Elements-78"
+    },
+    "green-bush": {
+      "zh": "绿色灌木",
+      "en": "green bush",
+      "aliases": ["灌木", "树丛", "云朵", "bush", "shrub", "cloud"],
+      "original": "Doodle-Elements-79"
+    },
+    "zigzag-flag": {
+      "zh": "锯齿旗帜",
+      "en": "zigzag flag",
+      "aliases": ["旗帜", "锯齿", "三角旗", "flag", "banner", "pennant"],
+      "original": "Doodle-Elements-80"
+    },
+    "planet-oval": {
+      "zh": "星球椭圆",
+      "en": "planet oval",
+      "aliases": ["星球", "土星", "行星", "planet", "saturn", "ufo"],
+      "original": "Doodle-Elements-81"
+    },
+    "six-point-star": {
+      "zh": "六角星",
+      "en": "six point star",
+      "aliases": ["星", "六角", "星形", "star", "sparkle", "hexagram"],
+      "original": "Doodle-Elements-82"
+    },
+    "pawn-shape": {
+      "zh": "棋子人形",
+      "en": "pawn shape",
+      "aliases": ["棋子", "人形", "头像", "pawn", "figure", "person"],
+      "original": "Doodle-Elements-83"
+    },
+    "white-polygon-frame": {
+      "zh": "白色多边形框",
+      "en": "white polygon frame",
+      "aliases": ["多边形", "线框", "边框", "polygon", "frame", "outline"],
+      "original": "Doodle-Elements-84"
+    },
+    "yellow-zigzag": {
+      "zh": "黄色曲折线",
+      "en": "yellow zigzag",
+      "aliases": ["折线", "锯齿", "手绘线", "zigzag", "scribble", "line"],
+      "original": "Doodle-Elements-85"
+    },
+    "ray-slashes": {
+      "zh": "放射斜线",
+      "en": "ray slashes",
+      "aliases": ["放射", "斜线", "光芒", "rays", "slashes", "burst"],
+      "original": "Doodle-Elements-86"
+    },
+    "rounded-frame": {
+      "zh": "圆角方框",
+      "en": "rounded frame",
+      "aliases": ["方框", "边框", "圆角", "frame", "border", "rounded"],
+      "original": "Doodle-Elements-87"
+    },
+    "white-blob-flower": {
+      "zh": "白色花朵块",
+      "en": "white blob flower",
+      "aliases": ["花", "花瓣", "色块", "flower", "petals", "blob"],
+      "original": "Doodle-Elements-88"
+    },
+    "blue-mushroom": {
+      "zh": "蓝色蘑菇",
+      "en": "blue mushroom",
+      "aliases": ["蘑菇", "伞形", "丛林", "mushroom", "umbrella", "fungus"],
+      "original": "Doodle-Elements-89"
+    },
+    "green-spiral": {
+      "zh": "绿色螺旋",
+      "en": "green spiral",
+      "aliases": ["螺旋", "线圈", "蚊香", "spiral", "coil", "swirl"],
+      "original": "Doodle-Elements-90"
+    },
+    "little-house": {
+      "zh": "小房子",
+      "en": "little house",
+      "aliases": ["房子", "家", "建筑", "house", "home", "building"],
+      "original": "Doodle-Elements-91"
+    },
+    "pencil": {
+      "zh": "铅笔",
+      "en": "pencil",
+      "aliases": ["笔", "书写", "编辑", "pen", "write", "edit"],
+      "original": "Doodle-Elements-92"
+    },
+    "pink-blob": {
+      "zh": "粉色云团",
+      "en": "pink blob",
+      "aliases": ["色块", "云团", "涂抹", "blob", "cloud", "puff"],
+      "original": "Doodle-Elements-93"
+    },
+    "flame-burst": {
+      "zh": "火焰爆裂",
+      "en": "flame burst",
+      "aliases": ["火焰", "叶片", "爆炸", "flame", "fire", "burst"],
+      "original": "Doodle-Elements-94"
+    },
+    "blue-blob": {
+      "zh": "蓝色色块",
+      "en": "blue blob",
+      "aliases": ["色块", "涂抹", "墨迹", "blob", "splat", "ink"],
+      "original": "Doodle-Elements-95"
+    },
+    "meander-line": {
+      "zh": "迷宫曲线",
+      "en": "meander line",
+      "aliases": ["迷宫", "回形", "折线", "meander", "maze", "line"],
+      "original": "Doodle-Elements-96"
+    },
+    "heptagon-frame": {
+      "zh": "七边形框",
+      "en": "heptagon frame",
+      "aliases": ["七边形", "多边形", "线框", "heptagon", "polygon", "frame"],
+      "original": "Doodle-Elements-97"
+    },
+    "green-bars": {
+      "zh": "绿色竖条",
+      "en": "green bars",
+      "aliases": ["竖条", "柱子", "草", "bars", "stripes", "columns"],
+      "original": "Doodle-Elements-98"
+    },
+    "blue-spiral-ribbon": {
+      "zh": "蓝色螺旋飘带",
+      "en": "blue spiral ribbon",
+      "aliases": ["螺旋", "飘带", "丝带", "spiral", "ribbon", "coil"],
+      "original": "Doodle-Elements-99"
+    },
+    "cross-blob": {
+      "zh": "十字色块",
+      "en": "cross blob",
+      "aliases": ["十字", "四瓣", "色块", "cross", "clover", "blob"],
+      "original": "Doodle-Elements-100"
+    },
+    "spotted-egg": {
+      "zh": "斑点蛋",
+      "en": "spotted egg",
+      "aliases": ["蛋", "斑点", "椭圆", "egg", "dots", "oval"],
+      "original": "Doodle-Elements-101"
+    },
+    "nested-squares": {
+      "zh": "嵌套方块",
+      "en": "nested squares",
+      "aliases": ["方块", "嵌套", "画框", "squares", "nested", "frames"],
+      "original": "Doodle-Elements-102"
+    },
+    "hourglass-block": {
+      "zh": "沙漏方块",
+      "en": "hourglass block",
+      "aliases": ["沙漏", "收腰", "方块", "hourglass", "block", "waist"],
+      "original": "Doodle-Elements-103"
+    },
+    "striped-bowtie": {
+      "zh": "条纹蝴蝶结",
+      "en": "striped bowtie",
+      "aliases": ["蝴蝶结", "条纹", "X 形", "bowtie", "stripes", "x shape"],
+      "original": "Doodle-Elements-104"
+    },
+    "angular-burst": {
+      "zh": "棱角爆裂",
+      "en": "angular burst",
+      "aliases": ["爆炸形", "棱角", "放射", "burst", "spiky", "flash"],
+      "original": "Doodle-Elements-105"
+    },
+    "grass-blades": {
+      "zh": "草叶",
+      "en": "grass blades",
+      "aliases": ["草", "叶片", "植物", "grass", "blades", "leaves"],
+      "original": "Doodle-Elements-106"
+    },
+    "monster-face": {
+      "zh": "怪兽脸",
+      "en": "monster face",
+      "aliases": ["怪物", "脸", "表情", "monster", "face", "creature"],
+      "original": "Doodle-Elements-107"
+    },
+    "tennis-ball": {
+      "zh": "网球",
+      "en": "tennis ball",
+      "aliases": ["球", "运动", "网球", "ball", "sport", "tennis"],
+      "original": "Doodle-Elements-108"
+    },
+    "pink-spring": {
+      "zh": "粉色弹簧线",
+      "en": "pink spring",
+      "aliases": ["弹簧", "螺旋", "线圈", "spring", "coil", "spiral"],
+      "original": "Doodle-Elements-109"
+    },
+    "watermelon-slice": {
+      "zh": "西瓜片",
+      "en": "watermelon slice",
+      "aliases": ["西瓜", "水果", "夏日", "watermelon", "fruit", "summer"],
+      "original": "Doodle-Elements-110"
+    },
+    "cat-face": {
+      "zh": "猫脸",
+      "en": "cat face",
+      "aliases": ["猫", "喵", "宠物", "cat", "kitten", "pet"],
+      "original": "Doodle-Elements-111"
+    },
+    "polygon-blob": {
+      "zh": "多边形色块",
+      "en": "polygon blob",
+      "aliases": ["多边形", "色块", "涂抹", "polygon", "blob", "shape"],
+      "original": "Doodle-Elements-112"
+    },
+    "angular-blob": {
+      "zh": "棱角色块",
+      "en": "angular blob",
+      "aliases": ["棱角", "色块", "几何", "angular", "blob", "geometric"],
+      "original": "Doodle-Elements-113"
+    },
+    "leafy-branch": {
+      "zh": "叶枝",
+      "en": "leafy branch",
+      "aliases": ["枝叶", "叶子", "植物", "leaves", "branch", "plant"],
+      "original": "Doodle-Elements-114"
+    },
+    "zigzag-spikes": {
+      "zh": "锯齿尖刺",
+      "en": "zigzag spikes",
+      "aliases": ["锯齿", "尖刺", "折线", "spikes", "zigzag", "jagged"],
+      "original": "Doodle-Elements-115"
+    },
+    "banana": {
+      "zh": "香蕉",
+      "en": "banana",
+      "aliases": ["水果", "香蕉", "黄色", "fruit", "banana", "yellow"],
+      "original": "Doodle-Elements-116"
+    },
+    "car": {
+      "zh": "汽车",
+      "en": "car",
+      "aliases": ["车", "交通", "驾驶", "vehicle", "auto", "drive"],
+      "original": "Doodle-Elements-117"
+    },
+    "white-bubbles": {
+      "zh": "白色气泡群",
+      "en": "white bubbles",
+      "aliases": ["气泡", "圆圈", "泡沫", "bubbles", "circles", "foam"],
+      "original": "Doodle-Elements-118"
+    },
+    "smiling-hand": {
+      "zh": "笑脸手掌",
+      "en": "smiling hand",
+      "aliases": ["手", "笑脸", "打招呼", "hand", "smile", "wave"],
+      "original": "Doodle-Elements-119"
+    },
+    "scribble-loop": {
+      "zh": "涂鸦线圈",
+      "en": "scribble loop",
+      "aliases": ["涂鸦", "线圈", "手绘", "scribble", "loop", "doodle"],
+      "original": "Doodle-Elements-120"
+    },
+    "envelope": {
+      "zh": "信封",
+      "en": "envelope",
+      "aliases": ["邮件", "信件", "消息", "mail", "letter", "message"],
+      "original": "Doodle-Elements-121"
+    },
+    "smiley-face": {
+      "zh": "笑脸",
+      "en": "smiley face",
+      "aliases": ["表情", "开心", "微笑", "smile", "emoji", "happy"],
+      "original": "Doodle-Elements-122"
+    },
+    "dotted-hill": {
+      "zh": "斑点小山",
+      "en": "dotted hill",
+      "aliases": ["小山", "斑点", "帽子", "hill", "dots", "dome"],
+      "original": "Doodle-Elements-123"
+    },
+    "mug": {
+      "zh": "马克杯",
+      "en": "mug",
+      "aliases": ["杯子", "咖啡", "热饮", "cup", "coffee", "drink"],
+      "original": "Doodle-Elements-124"
+    },
+    "white-waves": {
+      "zh": "白色波浪纹",
+      "en": "white waves",
+      "aliases": ["波浪", "水波", "线条", "waves", "wavy", "lines"],
+      "original": "Doodle-Elements-125"
+    },
+    "asterisk-burst": {
+      "zh": "星号爆裂",
+      "en": "asterisk burst",
+      "aliases": ["星号", "放射", "闪光", "asterisk", "burst", "spark"],
+      "original": "Doodle-Elements-126"
+    },
+    "bowtie-blob": {
+      "zh": "蝴蝶结色块",
+      "en": "bowtie blob",
+      "aliases": ["蝴蝶结", "领结", "色块", "bowtie", "ribbon", "blob"],
+      "original": "Doodle-Elements-127"
+    },
+    "splat-blob": {
+      "zh": "泼溅色块",
+      "en": "splat blob",
+      "aliases": ["泼溅", "墨迹", "色块", "splat", "ink", "blob"],
+      "original": "Doodle-Elements-128"
+    },
+    "tulip-shape": {
+      "zh": "郁金香形",
+      "en": "tulip shape",
+      "aliases": ["郁金香", "花", "杯形", "tulip", "flower", "cup"],
+      "original": "Doodle-Elements-129"
+    },
+    "smear-blob": {
+      "zh": "涂抹色块",
+      "en": "smear blob",
+      "aliases": ["涂抹", "笔刷", "色块", "smear", "brush", "blob"],
+      "original": "Doodle-Elements-130"
+    },
+    "spiky-crown": {
+      "zh": "尖角皇冠",
+      "en": "spiky crown",
+      "aliases": ["皇冠", "尖角", "帽子", "crown", "spikes", "hat"],
+      "original": "Doodle-Elements-131"
+    },
+    "notch-banner": {
+      "zh": "缺口旗帜",
+      "en": "notch banner",
+      "aliases": ["旗帜", "缺口", "横幅", "banner", "flag", "ribbon"],
+      "original": "Doodle-Elements-132"
+    },
+    "white-zigzag": {
+      "zh": "白色锯齿",
+      "en": "white zigzag",
+      "aliases": ["折线", "锯齿", "手绘", "zigzag", "scribble", "jagged"],
+      "original": "Doodle-Elements-133"
+    },
+    "petal-flower": {
+      "zh": "花瓣花",
+      "en": "petal flower",
+      "aliases": ["花", "花瓣", "雏菊", "flower", "petals", "daisy"],
+      "original": "Doodle-Elements-134"
+    },
+    "candy-cane": {
+      "zh": "拐杖糖",
+      "en": "candy cane",
+      "aliases": ["糖果", "圣诞", "拐杖", "candy", "sweet", "christmas"],
+      "original": "Doodle-Elements-135"
+    },
+    "white-spiral": {
+      "zh": "白色螺旋",
+      "en": "white spiral",
+      "aliases": ["螺旋", "蚊香", "旋涡", "spiral", "coil", "swirl"],
+      "original": "Doodle-Elements-136"
+    },
+    "speech-bubble": {
+      "zh": "对话气泡",
+      "en": "speech bubble",
+      "aliases": ["对话", "聊天气泡", "评论", "chat", "comment", "balloon"],
+      "original": "Doodle-Elements-137"
+    },
+    "potted-plant": {
+      "zh": "盆栽",
+      "en": "potted plant",
+      "aliases": ["植物", "花盆", "绿植", "plant", "pot", "flowerpot"],
+      "original": "Doodle-Elements-138"
+    },
+    "striped-oval": {
+      "zh": "条纹椭圆",
+      "en": "striped oval",
+      "aliases": ["椭圆", "条纹", "彩蛋", "oval", "stripes", "egg"],
+      "original": "Doodle-Elements-139"
+    },
+    "wink-smiley": {
+      "zh": "眨眼笑脸",
+      "en": "wink smiley",
+      "aliases": ["表情", "眨眼", "开心", "wink", "emoji", "happy"],
+      "original": "Doodle-Elements-140"
+    }
+  }
+}

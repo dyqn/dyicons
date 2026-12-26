@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "set": "Geometric Mosaic Elements Set",
+  "appliedAt": "2026-12-26T05:02:32.547Z",
+  "count": 20,
+  "map": {
+    "GeometricMosaicA": "geometricmosaica",
+    "GeometricMosaicB": "geometricmosaicb",
+    "GeometricMosaicC": "geometricmosaicc",
+    "GeometricMosaicD": "geometricmosaicd",
+    "GeometricMosaicE": "geometricmosaice",
+    "GeometricMosaicF": "geometricmosaicf",
+    "GeometricMosaicG": "geometricmosaicg",
+    "GeometricMosaicH": "geometricmosaich",
+    "GeometricMosaicI": "geometricmosaici",
+    "GeometricMosaicJ": "geometricmosaicj",
+    "GeometricMosaicK": "geometricmosaick",
+    "GeometricMosaicL": "geometricmosaicl",
+    "GeometricMosaicM": "geometricmosaicm",
+    "GeometricMosaicN": "geometricmosaicn",
+    "GeometricMosaicO": "geometricmosaico",
+    "GeometricMosaicP": "geometricmosaicp",
+    "GeometricMosaicQ": "geometricmosaicq",
+    "GeometricMosaicR": "geometricmosaicr",
+    "GeometricMosaicS": "geometricmosaics",
+    "GeometricMosaicT": "geometricmosaict"
+  }
+}

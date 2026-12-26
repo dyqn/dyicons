@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "vision-auto",
+    "model": "contact-sheet-review",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "家族套三个样式（双色/线形/实心）共用同一份标签，文件名统一改为 kebab-case"
+  },
+  "icons": {
+    "beaker": {
+      "zh": "烧杯",
+      "en": "beaker",
+      "aliases": ["锥形瓶", "实验器皿", "化学", "flask", "laboratory", "chemistry", "science"],
+      "original": "Beaker"
+    },
+    "hand-sanitizer": {
+      "zh": "免洗洗手液",
+      "en": "hand sanitizer",
+      "aliases": ["洗手液", "消毒液", "卫生", "sanitizer", "disinfect", "hygiene", "soap"],
+      "original": "HandSanitizer"
+    },
+    "heart-rate": {
+      "zh": "心率",
+      "en": "heart rate",
+      "aliases": ["心跳", "心电图", "脉搏", "pulse", "heartbeat", "ecg", "cardiogram"],
+      "original": "HeartRate"
+    },
+    "hospital": {
+      "zh": "医院",
+      "en": "hospital",
+      "aliases": ["医院大楼", "诊所", "门诊", "clinic", "medical center", "building"],
+      "original": "HospitalBuilding"
+    },
+    "intravenous-drip": {
+      "zh": "输液",
+      "en": "intravenous drip",
+      "aliases": ["吊瓶", "打点滴", "静脉注射", "iv", "infusion", "drip bag"],
+      "original": "IntravenousTherapy"
+    },
+    "medical-kit": {
+      "zh": "急救箱",
+      "en": "medical kit",
+      "aliases": ["药箱", "急救包", "医疗包", "first aid kit", "medical case", "briefcase"],
+      "original": "MedicalCase"
+    },
+    "medical-chart": {
+      "zh": "病历",
+      "en": "medical chart",
+      "aliases": ["病历夹", "记录板", "诊断记录", "clipboard", "patient record", "chart"],
+      "original": "MedicalChart"
+    },
+    "medical-mask": {
+      "zh": "口罩",
+      "en": "medical mask",
+      "aliases": ["面罩", "防护口罩", "外科口罩", "face mask", "surgical mask", "protection"],
+      "original": "MedicalMask"
+    },
+    "medicine-bottle": {
+      "zh": "药瓶",
+      "en": "medicine bottle",
+      "aliases": ["药罐", "药品", "处方药", "pill bottle", "pharmacy", "drug"],
+      "original": "MedicineBottle"
+    },
+    "patch": {
+      "zh": "创可贴",
+      "en": "adhesive patch",
+      "aliases": ["膏药", "贴片", "绷带", "bandage", "band-aid", "plaster"],
+      "original": "Patch"
+    },
+    "petri-dish": {
+      "zh": "培养皿",
+      "en": "petri dish",
+      "aliases": ["细菌培养", "实验室", "培养", "culture", "lab", "bacteria"],
+      "original": "PetriDish"
+    },
+    "pill": {
+      "zh": "药丸",
+      "en": "pill",
+      "aliases": ["胶囊", "药物", "吃药", "capsule", "medicine", "drug", "tablet"],
+      "original": "Pill"
+    },
+    "stethoscope": {
+      "zh": "听诊器",
+      "en": "stethoscope",
+      "aliases": ["医生", "听诊", "检查", "doctor", "examine", "medical"],
+      "original": "Stethoscope"
+    },
+    "syringe": {
+      "zh": "注射器",
+      "en": "syringe",
+      "aliases": ["针筒", "打针", "注射", "疫苗", "injection", "needle", "vaccine"],
+      "original": "Syringe"
+    },
+    "tablets": {
+      "zh": "药片",
+      "en": "tablets",
+      "aliases": ["圆药片", "服药", "禁止用药", "pills", "medication", "no pills"],
+      "original": "Tablets"
+    },
+    "test-tube": {
+      "zh": "试管",
+      "en": "test tube",
+      "aliases": ["化验", "采血", "实验", "vial", "blood test", "laboratory"],
+      "original": "TestTube"
+    },
+    "thermometer": {
+      "zh": "体温计",
+      "en": "thermometer",
+      "aliases": ["温度计", "量体温", "发烧", "temperature", "fever", "celsius"],
+      "original": "Thermometer"
+    },
+    "toilet-paper": {
+      "zh": "卫生纸",
+      "en": "toilet paper",
+      "aliases": ["卷纸", "纸巾", "厕纸", "tissue", "paper roll", "bathroom"],
+      "original": "ToiletPaper"
+    },
+    "toothbrush": {
+      "zh": "牙刷",
+      "en": "toothbrush",
+      "aliases": ["刷牙", "口腔清洁", "牙齿护理", "dental", "brush", "oral care"],
+      "original": "Toothbrush"
+    },
+    "virus": {
+      "zh": "病毒",
+      "en": "virus",
+      "aliases": ["病菌", "微生物", "传染", "bacteria", "germ", "pathogen"],
+      "original": "Virus"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Colorful Doodle Elements",
+  "category": "Doodle",
+  "license": {
+    "title": "unknown"
+  },
+  "samples": [
+    "cloud-blob",
+    "loop-line",
+    "crown-blob",
+    "sunburst",
+    "white-squiggle",
+    "thick-wave",
+    "paint-splat",
+    "bubble-cluster"
+  ]
+}

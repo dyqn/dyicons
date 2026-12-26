@@ -1,0 +1,432 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "name-derived",
+    "model": "scripts/icon-terms.json",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "依据原英文名 + 词表生成的中英文标签，未逐图视觉复核"
+  },
+  "icons": {
+    "linear-shape-01": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-01",
+      "abstract": true
+    },
+    "linear-shape-02": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-02",
+      "abstract": true
+    },
+    "linear-shape-03": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-03",
+      "abstract": true
+    },
+    "linear-shape-04": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-04",
+      "abstract": true
+    },
+    "linear-shape-05": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-05",
+      "abstract": true
+    },
+    "linear-shape-06": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-06",
+      "abstract": true
+    },
+    "linear-shape-07": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-07",
+      "abstract": true
+    },
+    "linear-shape-08": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-08",
+      "abstract": true
+    },
+    "linear-shape-09": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-09",
+      "abstract": true
+    },
+    "linear-shape-10": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-10",
+      "abstract": true
+    },
+    "linear-shape-11": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-11",
+      "abstract": true
+    },
+    "linear-shape-12": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-12",
+      "abstract": true
+    },
+    "linear-shape-13": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-13",
+      "abstract": true
+    },
+    "linear-shape-14": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-14",
+      "abstract": true
+    },
+    "linear-shape-15": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-15",
+      "abstract": true
+    },
+    "linear-shape-16": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-16",
+      "abstract": true
+    },
+    "linear-shape-17": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-17",
+      "abstract": true
+    },
+    "linear-shape-18": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-18",
+      "abstract": true
+    },
+    "linear-shape-19": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-19",
+      "abstract": true
+    },
+    "linear-shape-20": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-20",
+      "abstract": true
+    },
+    "linear-shape-21": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-21",
+      "abstract": true
+    },
+    "linear-shape-22": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-22",
+      "abstract": true
+    },
+    "linear-shape-23": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-23",
+      "abstract": true
+    },
+    "linear-shape-24": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-24",
+      "abstract": true
+    },
+    "linear-shape-25": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-25",
+      "abstract": true
+    },
+    "linear-shape-26": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-26",
+      "abstract": true
+    },
+    "linear-shape-27": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-27",
+      "abstract": true
+    },
+    "linear-shape-28": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-28",
+      "abstract": true
+    },
+    "linear-shape-29": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-29",
+      "abstract": true
+    },
+    "linear-shape-30": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-30",
+      "abstract": true
+    },
+    "linear-shape-31": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-31",
+      "abstract": true
+    },
+    "linear-shape-32": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-32",
+      "abstract": true
+    },
+    "linear-shape-33": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-33",
+      "abstract": true
+    },
+    "linear-shape-34": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-34",
+      "abstract": true
+    },
+    "linear-shape-35": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-35",
+      "abstract": true
+    },
+    "linear-shape-36": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-36",
+      "abstract": true
+    },
+    "linear-shape-37": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-37",
+      "abstract": true
+    },
+    "linear-shape-38": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-38",
+      "abstract": true
+    },
+    "linear-shape-39": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-39",
+      "abstract": true
+    },
+    "linear-shape-40": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-40",
+      "abstract": true
+    },
+    "linear-shape-41": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-41",
+      "abstract": true
+    },
+    "linear-shape-42": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-42",
+      "abstract": true
+    },
+    "linear-shape-43": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-43",
+      "abstract": true
+    },
+    "linear-shape-44": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-44",
+      "abstract": true
+    },
+    "linear-shape-45": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-45",
+      "abstract": true
+    },
+    "linear-shape-46": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-46",
+      "abstract": true
+    },
+    "linear-shape-47": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-47",
+      "abstract": true
+    },
+    "linear-shape-48": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-48",
+      "abstract": true
+    },
+    "linear-shape-49": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-49",
+      "abstract": true
+    },
+    "linear-shape-50": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-50",
+      "abstract": true
+    },
+    "linear-shape-51": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-51",
+      "abstract": true
+    },
+    "linear-shape-52": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-52",
+      "abstract": true
+    },
+    "linear-shape-53": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-53",
+      "abstract": true
+    },
+    "linear-shape-54": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-54",
+      "abstract": true
+    },
+    "linear-shape-55": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-55",
+      "abstract": true
+    },
+    "linear-shape-56": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-56",
+      "abstract": true
+    },
+    "linear-shape-57": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-57",
+      "abstract": true
+    },
+    "linear-shape-58": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-58",
+      "abstract": true
+    },
+    "linear-shape-59": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-59",
+      "abstract": true
+    },
+    "linear-shape-60": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "linear-shape-60",
+      "abstract": true
+    }
+  }
+}

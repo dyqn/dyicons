@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "set": "Medicine and Health Icon Set/Duotone",
+  "appliedAt": "2026-12-26T04:39:46.562Z",
+  "count": 20,
+  "map": {
+    "Beaker": "beaker",
+    "HandSanitizer": "hand-sanitizer",
+    "HeartRate": "heart-rate",
+    "HospitalBuilding": "hospital",
+    "IntravenousTherapy": "intravenous-drip",
+    "MedicalCase": "medical-kit",
+    "MedicalChart": "medical-chart",
+    "MedicalMask": "medical-mask",
+    "MedicineBottle": "medicine-bottle",
+    "Patch": "patch",
+    "PetriDish": "petri-dish",
+    "Pill": "pill",
+    "Stethoscope": "stethoscope",
+    "Syringe": "syringe",
+    "Tablets": "tablets",
+    "TestTube": "test-tube",
+    "Thermometer": "thermometer",
+    "ToiletPaper": "toilet-paper",
+    "Toothbrush": "toothbrush",
+    "Virus": "virus"
+  }
+}

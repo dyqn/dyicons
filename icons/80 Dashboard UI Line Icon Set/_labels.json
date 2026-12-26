@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "vision-auto",
+    "model": "contact-sheet-review",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "原名已按语义命名，本次去掉 -16px 尺寸后缀、拆分 1/2/3 变体并补中英文标签"
+  },
+  "icons": {
+    "arrow-down": {
+      "zh": "下箭头",
+      "en": "arrow down",
+      "aliases": ["向下", "下降", "下载箭头", "down", "arrow", "descend"],
+      "original": "ArrowDown-16px"
+    },
+    "arrow-down-circle": {
+      "zh": "圆形下箭头",
+      "en": "arrow down circle",
+      "aliases": ["向下", "圆形箭头", "down", "arrow circle", "download"],
+      "original": "ArrowDown2-16px"
+    },
+    "external-link": {
+      "zh": "外链",
+      "en": "external link",
+      "aliases": ["外部链接", "新窗口", "跳转", "external", "open in new", "share link"],
+      "original": "ArrowExternal-16px"
+    },
+    "arrow-left": {
+      "zh": "左箭头",
+      "en": "arrow left",
+      "aliases": ["向左", "返回", "后退", "left", "back", "previous"],
+      "original": "ArrowLeft-16px"
+    },
+    "arrow-left-circle": {
+      "zh": "圆形左箭头",
+      "en": "arrow left circle",
+      "aliases": ["向左", "返回", "圆形箭头", "left", "back", "arrow circle"],
+      "original": "ArrowLeft2-16px"
+    },
+    "arrow-right": {
+      "zh": "右箭头",
+      "en": "arrow right",
+      "aliases": ["向右", "前进", "下一步", "right", "next", "forward"],
+      "original": "ArrowRight-16px"
+    },
+    "arrow-right-circle": {
+      "zh": "圆形右箭头",
+      "en": "arrow right circle",
+      "aliases": ["向右", "下一步", "圆形箭头", "right", "next", "arrow circle"],
+      "original": "ArrowRight2-16px"
+    },
+    "arrow-up": {
+      "zh": "上箭头",
+      "en": "arrow up",
+      "aliases": ["向上", "上升", "up", "arrow", "rise"],
+      "original": "ArrowUp-16px"
+    },
+    "arrow-up-circle": {
+      "zh": "圆形上箭头",
+      "en": "arrow up circle",
+      "aliases": ["向上", "圆形箭头", "up", "arrow circle", "upload"],
+      "original": "ArrowUp2-16px"
+    },
+    "attachment": {
+      "zh": "附件",
+      "en": "attachment",
+      "aliases": ["回形针", "夹子", "上传附件", "paperclip", "clip", "attach"],
+      "original": "Attachment-16px"
+    },
+    "badge-check": {
+      "zh": "认证徽章",
+      "en": "badge check",
+      "aliases": ["徽章", "认证", "已验证", "奖章", "badge", "verified", "award", "seal"],
+      "original": "Badge-16px"
+    },
+    "bookmark": {
+      "zh": "书签",
+      "en": "bookmark",
+      "aliases": ["收藏", "标记", "save", "favorite", "mark"],
+      "original": "Bookmark-16px"
+    },
+    "calendar": {
+      "zh": "日历",
+      "en": "calendar",
+      "aliases": ["日程", "日期", "计划", "schedule", "date", "event"],
+      "original": "Calendar-16px"
+    },
+    "camera": {
+      "zh": "相机",
+      "en": "camera",
+      "aliases": ["拍照", "照片", "摄影", "photo", "picture", "capture"],
+      "original": "Camera-16px"
+    },
+    "check": {
+      "zh": "对勾",
+      "en": "check",
+      "aliases": ["勾选", "确认", "完成", "checkmark", "tick", "done", "confirm"],
+      "original": "Check1-16px"
+    },
+    "check-circle": {
+      "zh": "圆形对勾",
+      "en": "check circle",
+      "aliases": ["勾选", "成功", "通过", "checkmark", "success", "done", "approve"],
+      "original": "Check2-16px"
+    },
+    "chevron-down": {
+      "zh": "下折角",
+      "en": "chevron down",
+      "aliases": ["展开", "下拉", "箭头", "expand", "dropdown", "caret down"],
+      "original": "ChevronDown-16px"
+    },
+    "chevron-left": {
+      "zh": "左折角",
+      "en": "chevron left",
+      "aliases": ["上一页", "返回", "箭头", "previous", "back", "caret left"],
+      "original": "ChevronLeft-16px"
+    },
+    "chevron-right": {
+      "zh": "右折角",
+      "en": "chevron right",
+      "aliases": ["下一页", "前进", "箭头", "next", "forward", "caret right"],
+      "original": "ChevronRight-16px"
+    },
+    "chevron-up": {
+      "zh": "上折角",
+      "en": "chevron up",
+      "aliases": ["收起", "折叠", "箭头", "collapse", "caret up", "fold"],
+      "original": "ChevronUp-16px"
+    },
+    "close": {
+      "zh": "关闭",
+      "en": "close",
+      "aliases": ["叉号", "取消", "删除", "x", "cancel", "dismiss", "cross"],
+      "original": "Close-16px"
+    },
+    "close-circle": {
+      "zh": "圆形关闭",
+      "en": "close circle",
+      "aliases": ["取消", "叉号", "清除", "cancel", "dismiss", "remove"],
+      "original": "Close2-16px"
+    },
+    "conversation": {
+      "zh": "对话",
+      "en": "conversation",
+      "aliases": ["消息", "聊天", "评论", "chat", "message", "comment", "speech bubble"],
+      "original": "Conversation2-16px"
+    },
+    "dashboard": {
+      "zh": "仪表盘",
+      "en": "dashboard",
+      "aliases": ["工作台", "面板", "控件", "panel", "layout", "widgets"],
+      "original": "Dashboard-16px"
+    },
+    "trash": {
+      "zh": "删除",
+      "en": "trash",
+      "aliases": ["垃圾桶", "移除", "清除", "delete", "bin", "remove", "garbage"],
+      "original": "Delete-16px"
+    },
+    "download": {
+      "zh": "下载",
+      "en": "download",
+      "aliases": ["保存本地", "导出", "save", "export", "arrow down"],
+      "original": "Download-16px"
+    },
+    "drag-and-drop": {
+      "zh": "拖拽",
+      "en": "drag and drop",
+      "aliases": ["移动", "拖放", "排列", "drag", "drop", "move", "reorder"],
+      "original": "DragandDrop-16px"
+    },
+    "pencil": {
+      "zh": "编辑",
+      "en": "pencil",
+      "aliases": ["铅笔", "修改", "书写", "edit", "write", "modify"],
+      "original": "Edit-16px"
+    },
+    "more-horizontal": {
+      "zh": "横向更多",
+      "en": "more horizontal",
+      "aliases": ["更多", "省略号", "三点", "more", "ellipsis", "options"],
+      "original": "Ellipsishorizontal1-16px"
+    },
+    "more-vertical": {
+      "zh": "纵向更多",
+      "en": "more vertical",
+      "aliases": ["更多", "省略号", "三点", "more", "ellipsis", "kebab menu"],
+      "original": "Ellipsisvertical1-16px"
+    },
+    "email": {
+      "zh": "邮件",
+      "en": "email",
+      "aliases": ["信封", "消息", "邮箱", "mail", "envelope", "message"],
+      "original": "Email-16px"
+    },
+    "error": {
+      "zh": "错误",
+      "en": "error",
+      "aliases": ["警告", "感叹号", "提示", "alert", "warning", "exclamation"],
+      "original": "Error-16px"
+    },
+    "resize-horizontal": {
+      "zh": "横向调整",
+      "en": "resize horizontal",
+      "aliases": ["左右拉伸", "宽度", "缩放", "resize", "expand", "width", "stretch"],
+      "original": "Extend-16px"
+    },
+    "file": {
+      "zh": "文件",
+      "en": "file",
+      "aliases": ["文档", "纸张", "doc", "document", "page"],
+      "original": "File-16px"
+    },
+    "filter": {
+      "zh": "筛选",
+      "en": "filter",
+      "aliases": ["过滤", "排序条件", "漏斗", "funnel", "sort", "refine"],
+      "original": "Filter-16px"
+    },
+    "grid": {
+      "zh": "网格视图",
+      "en": "grid view",
+      "aliases": ["九宫格", "宫格", "卡片视图", "grid", "tiles", "gallery", "cards"],
+      "original": "Gridview-16px"
+    },
+    "heart": {
+      "zh": "喜欢",
+      "en": "heart",
+      "aliases": ["爱心", "收藏", "点赞", "love", "like", "favorite"],
+      "original": "Heart-16px"
+    },
+    "sign-in": {
+      "zh": "登录",
+      "en": "sign in",
+      "aliases": ["进入", "登录入口", "加入", "login", "enter", "join", "log in"],
+      "original": "Join-16px"
+    },
+    "list": {
+      "zh": "列表",
+      "en": "list",
+      "aliases": ["清单", "条目", "列表视图", "items", "list view", "rows"],
+      "original": "Listview1-16px"
+    },
+    "list-details": {
+      "zh": "详情列表",
+      "en": "list details",
+      "aliases": ["列表", "图文列表", "条目", "list view", "details", "rows"],
+      "original": "Listview2-16px"
+    },
+    "menu": {
+      "zh": "菜单",
+      "en": "menu",
+      "aliases": ["汉堡菜单", "导航", "三横线", "hamburger", "navigation", "bars"],
+      "original": "Listview3-16px"
+    },
+    "loading": {
+      "zh": "加载中",
+      "en": "loading",
+      "aliases": ["等待", "加载", "转圈", "spinner", "wait", "progress"],
+      "original": "Loading-16px"
+    },
+    "lock": {
+      "zh": "锁定",
+      "en": "lock",
+      "aliases": ["挂锁", "加密", "安全", "secure", "padlock", "private"],
+      "original": "Lock-16px"
+    },
+    "log-out": {
+      "zh": "退出登录",
+      "en": "log out",
+      "aliases": ["登出", "离开", "注销", "logout", "exit", "sign out"],
+      "original": "Logout-16px"
+    },
+    "mention": {
+      "zh": "提到",
+      "en": "mention",
+      "aliases": ["艾特", "@", "提醒", "at sign", "notify", "tag"],
+      "original": "Mention-16px"
+    },
+    "image": {
+      "zh": "图片",
+      "en": "image",
+      "aliases": ["照片", "相片", "图片文件", "photo", "picture", "gallery"],
+      "original": "Photo-16px"
+    },
+    "play-circle": {
+      "zh": "圆形播放",
+      "en": "play circle",
+      "aliases": ["播放", "视频", "开始", "play", "video", "start"],
+      "original": "Play-16px"
+    },
+    "plus": {
+      "zh": "添加",
+      "en": "plus",
+      "aliases": ["加号", "新建", "增加", "add", "new", "create"],
+      "original": "Plus-16px"
+    },
+    "printer": {
+      "zh": "打印",
+      "en": "printer",
+      "aliases": ["打印机", "输出", "print", "paper"],
+      "original": "Print-16px"
+    },
+    "profile": {
+      "zh": "个人头像",
+      "en": "profile",
+      "aliases": ["用户", "账号", "头像", "user", "avatar", "account"],
+      "original": "Profile-16px"
+    },
+    "save": {
+      "zh": "保存",
+      "en": "save",
+      "aliases": ["软盘", "存储", "写入", "floppy", "disk", "store"],
+      "original": "Save-16px"
+    },
+    "search": {
+      "zh": "搜索",
+      "en": "search",
+      "aliases": ["放大镜", "查找", "检索", "find", "magnifier", "lookup"],
+      "original": "Search-16px"
+    },
+    "send": {
+      "zh": "发送",
+      "en": "send",
+      "aliases": ["纸飞机", "提交", "分享", "paper plane", "submit", "share"],
+      "original": "Send-16px"
+    },
+    "share": {
+      "zh": "分享",
+      "en": "share",
+      "aliases": ["导出", "上传分享", "转发", "export", "upload", "publish"],
+      "original": "Share-16px"
+    },
+    "sort": {
+      "zh": "排序",
+      "en": "sort",
+      "aliases": ["排列", "升降序", "顺序", "order", "arrange", "ascending"],
+      "original": "Sort-16"
+    },
+    "star": {
+      "zh": "星标",
+      "en": "star",
+      "aliases": ["星星", "收藏", "评分", "favorite", "rating", "bookmark"],
+      "original": "Star-16px"
+    },
+    "status-dot": {
+      "zh": "状态点",
+      "en": "status dot",
+      "aliases": ["圆点", "在线", "状态", "dot", "online", "indicator"],
+      "original": "StatusCircle-16px"
+    },
+    "unlock": {
+      "zh": "解锁",
+      "en": "unlock",
+      "aliases": ["开锁", "公开", "已解锁", "open lock", "public", "unlocked"],
+      "original": "Unlock-16px"
+    },
+    "refresh": {
+      "zh": "刷新",
+      "en": "refresh",
+      "aliases": ["更新", "重新加载", "循环", "reload", "update", "sync", "retry"],
+      "original": "Update-16px"
+    },
+    "upload": {
+      "zh": "上传",
+      "en": "upload",
+      "aliases": ["导出", "提交", "上传文件", "arrow up", "submit", "export"],
+      "original": "Upload-16px"
+    }
+  }
+}

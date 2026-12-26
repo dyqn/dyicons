@@ -1,0 +1,1171 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "name-derived",
+    "model": "scripts/icon-terms.json",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "依据原英文名 + 词表生成的中英文标签，未逐图视觉复核"
+  },
+  "icons": {
+    "bubble-chat": {
+      "zh": "气泡聊天",
+      "en": "bubble chat",
+      "aliases": [
+        "消息"
+      ],
+      "original": "bubble_chat"
+    },
+    "bubble-comment": {
+      "zh": "气泡评论",
+      "en": "bubble comment",
+      "aliases": [],
+      "original": "bubble_comment"
+    },
+    "bubble-dialog": {
+      "zh": "气泡对话框",
+      "en": "bubble dialog",
+      "aliases": [],
+      "original": "bubble_dialog"
+    },
+    "call-speaker": {
+      "zh": "通话扬声器",
+      "en": "call speaker",
+      "aliases": [
+        "电话"
+      ],
+      "original": "call_speaker"
+    },
+    "chat": {
+      "zh": "聊天",
+      "en": "chat",
+      "aliases": [
+        "消息"
+      ],
+      "original": "chat"
+    },
+    "comment": {
+      "zh": "评论",
+      "en": "comment",
+      "aliases": [],
+      "original": "comment"
+    },
+    "contacts": {
+      "zh": "联系人",
+      "en": "contacts",
+      "aliases": [],
+      "original": "contacts"
+    },
+    "decline-call": {
+      "zh": "拒接通话",
+      "en": "decline call",
+      "aliases": [
+        "电话"
+      ],
+      "original": "decline_call"
+    },
+    "dialog": {
+      "zh": "对话框",
+      "en": "dialog",
+      "aliases": [],
+      "original": "dialog"
+    },
+    "envelope": {
+      "zh": "信封",
+      "en": "envelope",
+      "aliases": [],
+      "original": "envelope"
+    },
+    "incoming-call": {
+      "zh": "呼入通话",
+      "en": "incoming call",
+      "aliases": [
+        "电话"
+      ],
+      "original": "incoming_call"
+    },
+    "message": {
+      "zh": "消息",
+      "en": "message",
+      "aliases": [],
+      "original": "message"
+    },
+    "number": {
+      "zh": "数字",
+      "en": "number",
+      "aliases": [
+        "号码",
+        "序号"
+      ],
+      "original": "number"
+    },
+    "outgoing-call": {
+      "zh": "呼出通话",
+      "en": "outgoing call",
+      "aliases": [
+        "电话"
+      ],
+      "original": "outgoing_call"
+    },
+    "person": {
+      "zh": "人物",
+      "en": "person",
+      "aliases": [],
+      "original": "person"
+    },
+    "phone": {
+      "zh": "电话",
+      "en": "phone",
+      "aliases": [],
+      "original": "phone"
+    },
+    "send": {
+      "zh": "发送",
+      "en": "send",
+      "aliases": [],
+      "original": "send"
+    },
+    "user": {
+      "zh": "用户",
+      "en": "user",
+      "aliases": [],
+      "original": "user"
+    },
+    "voice": {
+      "zh": "语音",
+      "en": "voice",
+      "aliases": [],
+      "original": "voice"
+    },
+    "voice-off": {
+      "zh": "语音关闭",
+      "en": "voice off",
+      "aliases": [],
+      "original": "voice_off"
+    },
+    "bluetooth": {
+      "zh": "蓝牙",
+      "en": "bluetooth",
+      "aliases": [],
+      "original": "bluetooth"
+    },
+    "check": {
+      "zh": "勾选",
+      "en": "check",
+      "aliases": [
+        "对勾",
+        "完成"
+      ],
+      "original": "check"
+    },
+    "compact": {
+      "zh": "紧凑",
+      "en": "compact",
+      "aliases": [],
+      "original": "compact"
+    },
+    "double-chevron-left": {
+      "zh": "双折角左",
+      "en": "double chevron left",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "double_chevron_left"
+    },
+    "double-chevron-right": {
+      "zh": "双折角右",
+      "en": "double chevron right",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "double_chevron_right"
+    },
+    "download": {
+      "zh": "下载",
+      "en": "download",
+      "aliases": [],
+      "original": "download"
+    },
+    "down-arrow": {
+      "zh": "下箭头",
+      "en": "down arrow",
+      "aliases": [
+        "方向"
+      ],
+      "original": "down_arrow"
+    },
+    "down-chevron": {
+      "zh": "下折角",
+      "en": "down chevron",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "down_chevron"
+    },
+    "entry": {
+      "zh": "入口",
+      "en": "entry",
+      "aliases": [],
+      "original": "entry"
+    },
+    "exit": {
+      "zh": "退出",
+      "en": "exit",
+      "aliases": [],
+      "original": "exit"
+    },
+    "exit-full-screen": {
+      "zh": "退出满屏幕",
+      "en": "exit full screen",
+      "aliases": [],
+      "original": "exit_full_screen"
+    },
+    "forbidden": {
+      "zh": "禁止",
+      "en": "forbidden",
+      "aliases": [],
+      "original": "forbidden"
+    },
+    "full-screen": {
+      "zh": "满屏幕",
+      "en": "full screen",
+      "aliases": [],
+      "original": "full_screen"
+    },
+    "hotspot": {
+      "zh": "热点",
+      "en": "hotspot",
+      "aliases": [],
+      "original": "hotspot"
+    },
+    "info": {
+      "zh": "信息",
+      "en": "info",
+      "aliases": [],
+      "original": "info"
+    },
+    "large": {
+      "zh": "大",
+      "en": "large",
+      "aliases": [],
+      "original": "large"
+    },
+    "left-arrow": {
+      "zh": "左箭头",
+      "en": "left arrow",
+      "aliases": [
+        "方向"
+      ],
+      "original": "left_arrow"
+    },
+    "left-chevron": {
+      "zh": "左折角",
+      "en": "left chevron",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "left_chevron"
+    },
+    "login": {
+      "zh": "登录",
+      "en": "login",
+      "aliases": [],
+      "original": "login"
+    },
+    "logout": {
+      "zh": "退出登录",
+      "en": "logout",
+      "aliases": [],
+      "original": "logout"
+    },
+    "maximize": {
+      "zh": "最大化",
+      "en": "maximize",
+      "aliases": [],
+      "original": "maximize"
+    },
+    "minimize": {
+      "zh": "最小化",
+      "en": "minimize",
+      "aliases": [],
+      "original": "minimize"
+    },
+    "min-us": {
+      "zh": "最小美国",
+      "en": "min us",
+      "aliases": [],
+      "original": "minus"
+    },
+    "mobile-data": {
+      "zh": "手机数据",
+      "en": "mobile data",
+      "aliases": [],
+      "original": "mobile_data"
+    },
+    "multiply": {
+      "zh": "叉",
+      "en": "multiply",
+      "aliases": [],
+      "original": "multiply"
+    },
+    "no-parking": {
+      "zh": "禁止停车",
+      "en": "no parking",
+      "aliases": [],
+      "original": "no_parking"
+    },
+    "plus": {
+      "zh": "加",
+      "en": "plus",
+      "aliases": [],
+      "original": "plus"
+    },
+    "question": {
+      "zh": "疑问",
+      "en": "question",
+      "aliases": [],
+      "original": "question"
+    },
+    "refresh": {
+      "zh": "刷新",
+      "en": "refresh",
+      "aliases": [],
+      "original": "refresh"
+    },
+    "reset": {
+      "zh": "重置",
+      "en": "reset",
+      "aliases": [],
+      "original": "reset"
+    },
+    "right-arrow": {
+      "zh": "右箭头",
+      "en": "right arrow",
+      "aliases": [
+        "方向"
+      ],
+      "original": "right_arrow"
+    },
+    "right-chevron": {
+      "zh": "右折角",
+      "en": "right chevron",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "right_chevron"
+    },
+    "stop": {
+      "zh": "停止",
+      "en": "stop",
+      "aliases": [],
+      "original": "stop"
+    },
+    "switch-off": {
+      "zh": "切换关闭",
+      "en": "switch off",
+      "aliases": [],
+      "original": "switch_off"
+    },
+    "upload": {
+      "zh": "上传",
+      "en": "upload",
+      "aliases": [],
+      "original": "upload"
+    },
+    "up-arrow": {
+      "zh": "上箭头",
+      "en": "up arrow",
+      "aliases": [
+        "方向"
+      ],
+      "original": "up_arrow"
+    },
+    "up-chevron": {
+      "zh": "上折角",
+      "en": "up chevron",
+      "aliases": [
+        "箭头"
+      ],
+      "original": "up_chevron"
+    },
+    "vibration": {
+      "zh": "振动",
+      "en": "vibration",
+      "aliases": [],
+      "original": "vibration"
+    },
+    "warning": {
+      "zh": "警告",
+      "en": "warning",
+      "aliases": [],
+      "original": "warning"
+    },
+    "wifi": {
+      "zh": "无线网络",
+      "en": "wifi",
+      "aliases": [
+        "Wi-Fi",
+        "wifi"
+      ],
+      "original": "wifi"
+    },
+    "camera": {
+      "zh": "相机",
+      "en": "camera",
+      "aliases": [],
+      "original": "camera"
+    },
+    "headphones": {
+      "zh": "耳机",
+      "en": "headphones",
+      "aliases": [],
+      "original": "headphones"
+    },
+    "joystick": {
+      "zh": "游戏杆",
+      "en": "joystick",
+      "aliases": [],
+      "original": "joystick"
+    },
+    "laptop": {
+      "zh": "笔记本电脑",
+      "en": "laptop",
+      "aliases": [],
+      "original": "laptop"
+    },
+    "monitor": {
+      "zh": "显示器",
+      "en": "monitor",
+      "aliases": [],
+      "original": "monitor"
+    },
+    "mouse": {
+      "zh": "鼠标",
+      "en": "mouse",
+      "aliases": [],
+      "original": "mouse"
+    },
+    "printer": {
+      "zh": "打印机",
+      "en": "printer",
+      "aliases": [],
+      "original": "printer"
+    },
+    "smartphone": {
+      "zh": "智能手机",
+      "en": "smartphone",
+      "aliases": [],
+      "original": "smartphone"
+    },
+    "tablet": {
+      "zh": "平板",
+      "en": "tablet",
+      "aliases": [],
+      "original": "tablet"
+    },
+    "watch": {
+      "zh": "手表",
+      "en": "watch",
+      "aliases": [],
+      "original": "watch"
+    },
+    "bag": {
+      "zh": "包",
+      "en": "bag",
+      "aliases": [
+        "购物袋"
+      ],
+      "original": "bag"
+    },
+    "basket": {
+      "zh": "购物篮",
+      "en": "basket",
+      "aliases": [],
+      "original": "basket"
+    },
+    "bitcoin": {
+      "zh": "比特币",
+      "en": "bitcoin",
+      "aliases": [],
+      "original": "bitcoin"
+    },
+    "box": {
+      "zh": "箱子",
+      "en": "box",
+      "aliases": [],
+      "original": "box"
+    },
+    "calculator": {
+      "zh": "计算器",
+      "en": "calculator",
+      "aliases": [],
+      "original": "calculator"
+    },
+    "card": {
+      "zh": "卡片",
+      "en": "card",
+      "aliases": [],
+      "original": "card"
+    },
+    "cart": {
+      "zh": "购物车",
+      "en": "cart",
+      "aliases": [],
+      "original": "cart"
+    },
+    "delivery": {
+      "zh": "配送",
+      "en": "delivery",
+      "aliases": [],
+      "original": "delivery"
+    },
+    "diamond": {
+      "zh": "菱形",
+      "en": "diamond",
+      "aliases": [],
+      "original": "diamond"
+    },
+    "discount": {
+      "zh": "折扣",
+      "en": "discount",
+      "aliases": [],
+      "original": "discount"
+    },
+    "dollar": {
+      "zh": "美元",
+      "en": "dollar",
+      "aliases": [],
+      "original": "dollar"
+    },
+    "euro": {
+      "zh": "欧元",
+      "en": "euro",
+      "aliases": [],
+      "original": "euro"
+    },
+    "filter-1": {
+      "zh": "筛选1",
+      "en": "filter 1",
+      "aliases": [
+        "过滤"
+      ],
+      "original": "filter_1"
+    },
+    "filter-2": {
+      "zh": "筛选2",
+      "en": "filter 2",
+      "aliases": [
+        "过滤"
+      ],
+      "original": "filter_2"
+    },
+    "filter-3": {
+      "zh": "筛选3",
+      "en": "filter 3",
+      "aliases": [
+        "过滤"
+      ],
+      "original": "filter_3"
+    },
+    "gift": {
+      "zh": "礼物",
+      "en": "gift",
+      "aliases": [],
+      "original": "gift"
+    },
+    "money": {
+      "zh": "金钱",
+      "en": "money",
+      "aliases": [],
+      "original": "money"
+    },
+    "percent": {
+      "zh": "百分比",
+      "en": "percent",
+      "aliases": [
+        "%"
+      ],
+      "original": "percent"
+    },
+    "pound": {
+      "zh": "英镑",
+      "en": "pound",
+      "aliases": [],
+      "original": "pound"
+    },
+    "qr-code": {
+      "zh": "二维码代码",
+      "en": "qr code",
+      "aliases": [],
+      "original": "qr_code"
+    },
+    "rouble": {
+      "zh": "卢布",
+      "en": "rouble",
+      "aliases": [],
+      "original": "rouble"
+    },
+    "sale": {
+      "zh": "促销",
+      "en": "sale",
+      "aliases": [],
+      "original": "sale"
+    },
+    "sort": {
+      "zh": "排序",
+      "en": "sort",
+      "aliases": [],
+      "original": "sort"
+    },
+    "sort-asc": {
+      "zh": "排序升序",
+      "en": "sort asc",
+      "aliases": [],
+      "original": "sort_asc"
+    },
+    "sort-desc": {
+      "zh": "排序降序",
+      "en": "sort desc",
+      "aliases": [],
+      "original": "sort_desc"
+    },
+    "trolley": {
+      "zh": "购物车",
+      "en": "trolley",
+      "aliases": [],
+      "original": "trolley"
+    },
+    "uni-currency": {
+      "zh": "统一货币",
+      "en": "uni currency",
+      "aliases": [],
+      "original": "uni_currency"
+    },
+    "wallet": {
+      "zh": "钱包",
+      "en": "wallet",
+      "aliases": [],
+      "original": "wallet"
+    },
+    "washing": {
+      "zh": "洗涤",
+      "en": "washing",
+      "aliases": [],
+      "original": "washing"
+    },
+    "yen": {
+      "zh": "日元",
+      "en": "yen",
+      "aliases": [],
+      "original": "yen"
+    },
+    "aim": {
+      "zh": "瞄准",
+      "en": "aim",
+      "aliases": [],
+      "original": "aim"
+    },
+    "alarm": {
+      "zh": "闹钟",
+      "en": "alarm",
+      "aliases": [],
+      "original": "alarm"
+    },
+    "battery": {
+      "zh": "电池",
+      "en": "battery",
+      "aliases": [
+        "电量"
+      ],
+      "original": "battery"
+    },
+    "battery-low": {
+      "zh": "电池低",
+      "en": "battery low",
+      "aliases": [
+        "电量"
+      ],
+      "original": "battery_low"
+    },
+    "bell": {
+      "zh": "铃铛",
+      "en": "bell",
+      "aliases": [
+        "通知"
+      ],
+      "original": "bell"
+    },
+    "briefcase": {
+      "zh": "公文包",
+      "en": "briefcase",
+      "aliases": [],
+      "original": "briefcase"
+    },
+    "calendar": {
+      "zh": "日历",
+      "en": "calendar",
+      "aliases": [],
+      "original": "calendar"
+    },
+    "clip": {
+      "zh": "回形针",
+      "en": "clip",
+      "aliases": [],
+      "original": "clip"
+    },
+    "clock": {
+      "zh": "时钟",
+      "en": "clock",
+      "aliases": [],
+      "original": "clock"
+    },
+    "cup": {
+      "zh": "杯子",
+      "en": "cup",
+      "aliases": [],
+      "original": "cup"
+    },
+    "delete": {
+      "zh": "删除",
+      "en": "delete",
+      "aliases": [
+        "垃圾桶"
+      ],
+      "original": "delete"
+    },
+    "edit": {
+      "zh": "编辑",
+      "en": "edit",
+      "aliases": [
+        "修改"
+      ],
+      "original": "edit"
+    },
+    "eye": {
+      "zh": "眼睛",
+      "en": "eye",
+      "aliases": [],
+      "original": "eye"
+    },
+    "favorite": {
+      "zh": "收藏",
+      "en": "favorite",
+      "aliases": [],
+      "original": "favorite"
+    },
+    "file": {
+      "zh": "文件",
+      "en": "file",
+      "aliases": [],
+      "original": "file"
+    },
+    "fingerprint": {
+      "zh": "指纹",
+      "en": "fingerprint",
+      "aliases": [],
+      "original": "fingerprint"
+    },
+    "flash": {
+      "zh": "闪光灯",
+      "en": "flash",
+      "aliases": [],
+      "original": "flash"
+    },
+    "flashlight": {
+      "zh": "手电筒",
+      "en": "flashlight",
+      "aliases": [],
+      "original": "flashlight"
+    },
+    "folder": {
+      "zh": "文件夹",
+      "en": "folder",
+      "aliases": [],
+      "original": "folder"
+    },
+    "key": {
+      "zh": "钥匙",
+      "en": "key",
+      "aliases": [],
+      "original": "key"
+    },
+    "like": {
+      "zh": "喜欢",
+      "en": "like",
+      "aliases": [],
+      "original": "like"
+    },
+    "link": {
+      "zh": "链接",
+      "en": "link",
+      "aliases": [],
+      "original": "link"
+    },
+    "locked": {
+      "zh": "锁定",
+      "en": "locked",
+      "aliases": [],
+      "original": "locked"
+    },
+    "mouse-cursor": {
+      "zh": "鼠标光标",
+      "en": "mouse cursor",
+      "aliases": [],
+      "original": "mouse_cursor"
+    },
+    "move": {
+      "zh": "移动",
+      "en": "move",
+      "aliases": [],
+      "original": "move"
+    },
+    "picture": {
+      "zh": "图片",
+      "en": "picture",
+      "aliases": [],
+      "original": "picture"
+    },
+    "search": {
+      "zh": "搜索",
+      "en": "search",
+      "aliases": [
+        "查找",
+        "放大镜"
+      ],
+      "original": "search"
+    },
+    "send-message": {
+      "zh": "发送消息",
+      "en": "send message",
+      "aliases": [],
+      "original": "send_message"
+    },
+    "settings": {
+      "zh": "设置",
+      "en": "settings",
+      "aliases": [],
+      "original": "settigns"
+    },
+    "share": {
+      "zh": "分享",
+      "en": "share",
+      "aliases": [],
+      "original": "share"
+    },
+    "shield": {
+      "zh": "防护",
+      "en": "shield",
+      "aliases": [
+        "盾牌"
+      ],
+      "original": "shield"
+    },
+    "silent": {
+      "zh": "静音",
+      "en": "silent",
+      "aliases": [],
+      "original": "silent"
+    },
+    "slice": {
+      "zh": "切片",
+      "en": "slice",
+      "aliases": [],
+      "original": "slice"
+    },
+    "smile": {
+      "zh": "微笑",
+      "en": "smile",
+      "aliases": [],
+      "original": "smile"
+    },
+    "star": {
+      "zh": "星标",
+      "en": "star",
+      "aliases": [
+        "星星"
+      ],
+      "original": "star"
+    },
+    "unlink": {
+      "zh": "取消链接",
+      "en": "unlink",
+      "aliases": [],
+      "original": "unlink"
+    },
+    "unlocked": {
+      "zh": "解锁",
+      "en": "unlocked",
+      "aliases": [],
+      "original": "unlocked"
+    },
+    "wrench": {
+      "zh": "扳手",
+      "en": "wrench",
+      "aliases": [],
+      "original": "wrench"
+    },
+    "zoom-in": {
+      "zh": "缩放输入",
+      "en": "zoom in",
+      "aliases": [],
+      "original": "zoom_in"
+    },
+    "zoom-out": {
+      "zh": "缩放输出",
+      "en": "zoom out",
+      "aliases": [],
+      "original": "zoom_out"
+    },
+    "compass": {
+      "zh": "指南针",
+      "en": "compass",
+      "aliases": [],
+      "original": "compass"
+    },
+    "flag": {
+      "zh": "旗帜",
+      "en": "flag",
+      "aliases": [],
+      "original": "flag"
+    },
+    "globe": {
+      "zh": "地球",
+      "en": "globe",
+      "aliases": [
+        "世界"
+      ],
+      "original": "globe"
+    },
+    "gps": {
+      "zh": "GPS",
+      "en": "gps",
+      "aliases": [
+        "定位"
+      ],
+      "original": "gps"
+    },
+    "home": {
+      "zh": "首页",
+      "en": "home",
+      "aliases": [
+        "主页",
+        "家"
+      ],
+      "original": "home"
+    },
+    "location": {
+      "zh": "定位",
+      "en": "location",
+      "aliases": [],
+      "original": "location"
+    },
+    "map": {
+      "zh": "地图",
+      "en": "map",
+      "aliases": [],
+      "original": "map"
+    },
+    "navigator": {
+      "zh": "导航",
+      "en": "navigator",
+      "aliases": [],
+      "original": "navigator"
+    },
+    "pin-1": {
+      "zh": "图钉1",
+      "en": "pin 1",
+      "aliases": [
+        "定位"
+      ],
+      "original": "pin_1"
+    },
+    "pin-2": {
+      "zh": "图钉2",
+      "en": "pin 2",
+      "aliases": [
+        "定位"
+      ],
+      "original": "pin_2"
+    },
+    "equalizer": {
+      "zh": "均衡器",
+      "en": "equalizer",
+      "aliases": [],
+      "original": "equalizer"
+    },
+    "fast-backward": {
+      "zh": "快速后退",
+      "en": "fast backward",
+      "aliases": [],
+      "original": "fast_backward"
+    },
+    "fast-forward": {
+      "zh": "快速前进",
+      "en": "fast forward",
+      "aliases": [],
+      "original": "fast_forward"
+    },
+    "insert": {
+      "zh": "插入",
+      "en": "insert",
+      "aliases": [],
+      "original": "insert"
+    },
+    "melody": {
+      "zh": "旋律",
+      "en": "melody",
+      "aliases": [],
+      "original": "melody"
+    },
+    "music": {
+      "zh": "音乐",
+      "en": "music",
+      "aliases": [],
+      "original": "music"
+    },
+    "next": {
+      "zh": "下一个",
+      "en": "next",
+      "aliases": [],
+      "original": "next"
+    },
+    "photo": {
+      "zh": "照片",
+      "en": "photo",
+      "aliases": [],
+      "original": "photo"
+    },
+    "playlist": {
+      "zh": "播放列表",
+      "en": "playlist",
+      "aliases": [],
+      "original": "playlist"
+    },
+    "previous": {
+      "zh": "上一个",
+      "en": "previous",
+      "aliases": [],
+      "original": "previous"
+    },
+    "repeat": {
+      "zh": "重复",
+      "en": "repeat",
+      "aliases": [],
+      "original": "repeat"
+    },
+    "replay": {
+      "zh": "重播",
+      "en": "replay",
+      "aliases": [],
+      "original": "replay"
+    },
+    "shuffle": {
+      "zh": "随机播放",
+      "en": "shuffle",
+      "aliases": [],
+      "original": "shuffle"
+    },
+    "sound-max": {
+      "zh": "声音最大",
+      "en": "sound max",
+      "aliases": [],
+      "original": "sound_max"
+    },
+    "sound-min": {
+      "zh": "声音最小",
+      "en": "sound min",
+      "aliases": [],
+      "original": "sound_min"
+    },
+    "sound-min-us": {
+      "zh": "声音最小美国",
+      "en": "sound min us",
+      "aliases": [],
+      "original": "sound_minus"
+    },
+    "sound-off": {
+      "zh": "声音关闭",
+      "en": "sound off",
+      "aliases": [],
+      "original": "sound_off"
+    },
+    "sound-plus": {
+      "zh": "声音加",
+      "en": "sound plus",
+      "aliases": [],
+      "original": "sound_plus"
+    },
+    "video": {
+      "zh": "视频",
+      "en": "video",
+      "aliases": [],
+      "original": "video"
+    },
+    "voicemail": {
+      "zh": "语音信箱",
+      "en": "voicemail",
+      "aliases": [],
+      "original": "voicemail"
+    },
+    "cloud": {
+      "zh": "云",
+      "en": "cloud",
+      "aliases": [],
+      "original": "cloud"
+    },
+    "cloudy": {
+      "zh": "多云",
+      "en": "cloudy",
+      "aliases": [],
+      "original": "cloudy"
+    },
+    "moon": {
+      "zh": "月亮",
+      "en": "moon",
+      "aliases": [],
+      "original": "moon"
+    },
+    "rain": {
+      "zh": "雨",
+      "en": "rain",
+      "aliases": [],
+      "original": "rain"
+    },
+    "snow": {
+      "zh": "雪",
+      "en": "snow",
+      "aliases": [],
+      "original": "snow"
+    },
+    "snowflake": {
+      "zh": "雪花",
+      "en": "snowflake",
+      "aliases": [],
+      "original": "snowflake"
+    },
+    "sun": {
+      "zh": "太阳",
+      "en": "sun",
+      "aliases": [],
+      "original": "sun"
+    },
+    "thermometer": {
+      "zh": "温度计",
+      "en": "thermometer",
+      "aliases": [],
+      "original": "thermometer"
+    },
+    "thunder": {
+      "zh": "雷",
+      "en": "thunder",
+      "aliases": [],
+      "original": "thunder"
+    },
+    "umbrella": {
+      "zh": "雨伞",
+      "en": "umbrella",
+      "aliases": [],
+      "original": "umbrella"
+    }
+  }
+}

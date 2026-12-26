@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "vision-auto",
+    "model": "contact-sheet-review",
+    "at": "2026-12-25",
+    "reviewed": false,
+    "note": "自动识别生成初稿，待人工抽检；abstract 类图标使用粗标签"
+  },
+  "icons": {
+    "reading": {
+      "zh": "阅读",
+      "en": "reading",
+      "aliases": ["看书", "读书", "绘本", "book", "read", "reading book", "story"],
+      "original": "a-huiben2"
+    },
+    "dental-care": {
+      "zh": "爱牙护齿",
+      "en": "dental care",
+      "aliases": ["牙齿", "刷牙", "护牙", "口腔", "tooth", "teeth", "toothbrush", "dental", "oral care"],
+      "original": "aihuyachi"
+    },
+    "safety": {
+      "zh": "安全",
+      "en": "safety",
+      "aliases": ["盾牌", "安全盾", "保护", "防护", "shield", "secure", "protection", "safety shield"],
+      "original": "anquan"
+    },
+    "thumbs-up": {
+      "zh": "点赞",
+      "en": "thumbs up",
+      "aliases": ["赞", "棒", "大拇指", "手势", "like", "great", "good", "hand gesture"],
+      "original": "bang"
+    },
+    "potty-training": {
+      "zh": "如厕训练",
+      "en": "potty training",
+      "aliases": ["宝宝马桶", "坐便器", "厕所", "大小便", "potty", "toilet", "toilet training", "baby potty"],
+      "original": "baobaocesuo"
+    },
+    "big-and-small": {
+      "zh": "大小对比",
+      "en": "big and small",
+      "aliases": ["大小", "比较大小", "大和小", "尺寸对比", "size comparison", "compare size", "big small"],
+      "original": "bidaxiao"
+    },
+    "ice-cream": {
+      "zh": "冰淇淋",
+      "en": "ice cream",
+      "aliases": ["冰激凌", "雪糕", "甜筒", "蛋筒", "icecream", "cone", "dessert"],
+      "original": "bingqiling"
+    },
+    "eating": {
+      "zh": "吃饭",
+      "en": "eating",
+      "aliases": ["用餐", "米饭", "饭碗", "餐饮", "meal", "eat", "rice bowl", "dining"],
+      "original": "chifan"
+    },
+    "outfit": {
+      "zh": "穿搭",
+      "en": "outfit",
+      "aliases": ["穿衣", "穿衣服", "服装", "打扮", "dressing", "dressing up", "clothes", "fashion"],
+      "original": "chuanda"
+    },
+    "blowing-bubbles": {
+      "zh": "吹泡泡",
+      "en": "blowing bubbles",
+      "aliases": ["泡泡", "吹泡", "肥皂泡", "bubbles", "bubble", "blow bubbles", "play"],
+      "original": "chuipaopao"
+    },
+    "word-chain": {
+      "zh": "词语接龙",
+      "en": "word chain",
+      "aliases": ["成语接龙", "接龙", "词语", "文字游戏", "idiom chain", "word game", "language game"],
+      "original": "ciyujielong"
+    },
+    "bicycle": {
+      "zh": "自行车",
+      "en": "bicycle",
+      "aliases": ["单车", "脚踏车", "骑行", "bike", "cycle", "cycling"],
+      "original": "danche"
+    },
+    "sweeping": {
+      "zh": "打扫卫生",
+      "en": "sweeping",
+      "aliases": ["扫地", "扫把", "簸箕", "清洁", "大扫除", "broom", "dustpan", "cleaning", "clean up"],
+      "original": "dasaoweisheng"
+    },
+    "animals": {
+      "zh": "动物",
+      "en": "animals",
+      "aliases": ["狮子", "野兽", "动物园", "lion", "animal", "wildlife", "zoo"],
+      "original": "dongwu"
+    },
+    "kids-channel": {
+      "zh": "儿童频道",
+      "en": "kids channel",
+      "aliases": ["少儿频道", "电视", "节目", "电视台", "children channel", "tv", "television", "kids tv"],
+      "original": "ertongpindao"
+    },
+    "antonyms": {
+      "zh": "反义词",
+      "en": "antonyms",
+      "aliases": ["相反", "对立", "反义", "对比", "opposite", "antonym", "opposites", "contrast"],
+      "original": "fanyici"
+    },
+    "kite": {
+      "zh": "风筝",
+      "en": "kite",
+      "aliases": ["放风筝", "纸鸢", "flying kite", "wind kite"],
+      "original": "fengzheng"
+    },
+    "classify": {
+      "zh": "分类",
+      "en": "classify",
+      "aliases": ["归类", "分拣", "整理", "蔬果", "sorting", "categorize", "classification", "sort"],
+      "original": "fenlei"
+    },
+    "height": {
+      "zh": "高低",
+      "en": "height",
+      "aliases": ["高矮", "高度", "比较高矮", "山顶", "tall and short", "tall", "high", "mountain"],
+      "original": "gaodi"
+    },
+    "sea-animals": {
+      "zh": "海洋动物",
+      "en": "sea animals",
+      "aliases": ["海洋生物", "海底动物", "鲸鱼", "章鱼", "海星", "ocean animals", "marine animals", "whale", "octopus"],
+      "original": "haiyangdongwu"
+    },
+    "chinese-characters": {
+      "zh": "汉字",
+      "en": "Chinese characters",
+      "aliases": ["中文", "文字", "识字", "语文", "hanzi", "chinese", "character", "mandarin"],
+      "original": "hanzi"
+    },
+    "drinking-water": {
+      "zh": "喝水",
+      "en": "drinking water",
+      "aliases": ["水杯", "水壶", "补水", "饮水", "water", "drink", "water bottle", "hydration"],
+      "original": "heshui"
+    },
+    "drawing": {
+      "zh": "画画",
+      "en": "drawing",
+      "aliases": ["绘画", "涂鸦", "蜡笔", "画图", "draw", "paint", "crayon", "painting"],
+      "original": "huahua"
+    },
+    "crown": {
+      "zh": "皇冠",
+      "en": "crown",
+      "aliases": ["王冠", "国王", "女王", "加冕", "king", "queen", "royal", "tiara"],
+      "original": "huangguan"
+    },
+    "cats-cradle": {
+      "zh": "翻花绳",
+      "en": "cat's cradle",
+      "aliases": ["挑花绳", "花绳", "绳子游戏", "缠绕", "string game", "string figure", "rope game", "tangled string"],
+      "original": "huasheng"
+    },
+    "slide": {
+      "zh": "滑梯",
+      "en": "slide",
+      "aliases": ["滑滑梯", "游乐场", "攀爬架", "playground", "playground slide", "climbing frame"],
+      "original": "huati"
+    },
+    "picture-book": {
+      "zh": "绘本",
+      "en": "picture book",
+      "aliases": ["图画书", "故事书", "书", "阅读", "book", "storybook", "children book"],
+      "original": "huiben"
+    },
+    "rocket": {
+      "zh": "火箭",
+      "en": "rocket",
+      "aliases": ["航天", "飞船", "发射", "升空", "spaceship", "launch", "spacecraft"],
+      "original": "huojian"
+    },
+    "subtraction": {
+      "zh": "减法",
+      "en": "subtraction",
+      "aliases": ["数学", "减号", "减去", "算术", "minus", "math", "subtract", "arithmetic"],
+      "original": "jianfa"
+    },
+    "watering-flowers": {
+      "zh": "浇花",
+      "en": "watering flowers",
+      "aliases": ["浇水", "喷壶", "花洒", "园艺", "watering can", "water plants", "gardening", "plant"],
+      "original": "jiaohua"
+    },
+    "warning": {
+      "zh": "警告",
+      "en": "warning",
+      "aliases": ["警报", "警灯", "提醒", "注意安全", "alarm", "alert", "siren", "caution"],
+      "original": "jinggao"
+    },
+    "guitar": {
+      "zh": "吉他",
+      "en": "guitar",
+      "aliases": ["乐器", "弹琴", "音乐", "music instrument", "acoustic guitar", "strings"],
+      "original": "jita"
+    },
+    "happy": {
+      "zh": "开心",
+      "en": "happy",
+      "aliases": ["快乐", "笑脸", "大笑", "高兴", "smile", "laughing", "joy", "cheerful"],
+      "original": "kaixin"
+    },
+    "look": {
+      "zh": "看",
+      "en": "look",
+      "aliases": ["眼睛", "观察", "看见", "查看", "eyes", "see", "view", "watch"],
+      "original": "kan"
+    },
+    "dinosaur": {
+      "zh": "恐龙",
+      "en": "dinosaur",
+      "aliases": ["霸王龙", "小恐龙", "侏罗纪", "t-rex", "dino", "trex", "jurassic"],
+      "original": "konglong"
+    },
+    "insects": {
+      "zh": "昆虫类",
+      "en": "insects",
+      "aliases": ["虫子", "昆虫", "瓢虫", "蜜蜂", "毛毛虫", "bug", "ladybug", "bee", "caterpillar"],
+      "original": "kunchonglei"
+    },
+    "hot-and-cold": {
+      "zh": "冷热交替",
+      "en": "hot and cold",
+      "aliases": ["冷热", "温度", "冰火", "温差", "temperature", "hot cold", "ice and sun", "contrast"],
+      "original": "lengrejiaoti"
+    },
+    "chatting": {
+      "zh": "聊天",
+      "en": "chatting",
+      "aliases": ["对话", "交流", "消息", "沟通", "chat", "conversation", "message", "talk"],
+      "original": "liaotian"
+    },
+    "inspiration": {
+      "zh": "灵感",
+      "en": "inspiration",
+      "aliases": ["创意", "点子", "灯泡", "想法", "idea", "lightbulb", "creative", "brainstorm"],
+      "original": "linggan"
+    },
+    "sweet-dreams": {
+      "zh": "美梦",
+      "en": "sweet dreams",
+      "aliases": ["晚安", "睡觉", "月亮", "做梦", "good night", "dream", "moon", "bedtime"],
+      "original": "meimeng"
+    },
+    "pacifier": {
+      "zh": "奶嘴",
+      "en": "pacifier",
+      "aliases": ["安抚奶嘴", "婴儿", "宝宝", "奶瓶", "dummy", "baby", "infant", "soother"],
+      "original": "naizui"
+    },
+    "ball-play": {
+      "zh": "拍皮球",
+      "en": "ball play",
+      "aliases": ["皮球", "拍球", "玩球", "篮球", "bouncing ball", "ball", "play ball", "basketball"],
+      "original": "paipiqiu"
+    },
+    "size-order": {
+      "zh": "排序",
+      "en": "size order",
+      "aliases": ["从小到大", "顺序", "大小排序", "排列", "ordering", "sequence", "sort by size", "ranking"],
+      "original": "paixu"
+    },
+    "running": {
+      "zh": "跑步",
+      "en": "running",
+      "aliases": ["奔跑", "运动", "田径", "run", "jog", "sports", "exercise"],
+      "original": "paobu"
+    },
+    "bumper-car": {
+      "zh": "碰碰车",
+      "en": "bumper car",
+      "aliases": ["游乐场", "开车", "碰碰车", "amusement park", "dodgem", "ride"],
+      "original": "pengpengche"
+    },
+    "jigsaw-puzzle": {
+      "zh": "拼图",
+      "en": "jigsaw puzzle",
+      "aliases": ["拼图游戏", "拼接", "益智", "puzzle", "jigsaw", "pieces", "brain game"],
+      "original": "pintu"
+    },
+    "pinyin": {
+      "zh": "拼音",
+      "en": "pinyin",
+      "aliases": ["注音", "汉语拼音", "声调", "认字", "phonetic", "mandarin", "pronunciation"],
+      "original": "pinyin"
+    },
+    "board-game": {
+      "zh": "棋类",
+      "en": "board game",
+      "aliases": ["下棋", "棋盘", "棋子", "桌游", "chess", "checkers", "table game"],
+      "original": "qilei"
+    },
+    "balloon": {
+      "zh": "气球",
+      "en": "balloons",
+      "aliases": ["彩色气球", "派对", "生日", "balloon", "party", "birthday", "celebration"],
+      "original": "qiqiu"
+    },
+    "video-playback": {
+      "zh": "视频播放",
+      "en": "video playback",
+      "aliases": ["摄像机", "播放", "录像", "视频", "video", "play video", "camera", "movie"],
+      "original": "shipinbofang"
+    },
+    "tidy-toys": {
+      "zh": "收拾玩具",
+      "en": "tidy toys",
+      "aliases": ["整理玩具", "收纳", "玩具箱", "积木", "toy box", "tidy up", "organize toys", "storage"],
+      "original": "shoushiwanju"
+    },
+    "brushing-teeth": {
+      "zh": "刷牙",
+      "en": "brushing teeth",
+      "aliases": ["牙刷", "牙膏", "口腔清洁", "toothbrush", "toothpaste", "brush teeth", "oral hygiene"],
+      "original": "shuaya"
+    },
+    "sleep": {
+      "zh": "睡觉",
+      "en": "sleep",
+      "aliases": ["床", "睡眠", "休息", "晚安", "bed", "sleeping", "bedtime", "rest"],
+      "original": "shuijue"
+    },
+    "numbers": {
+      "zh": "数字",
+      "en": "numbers",
+      "aliases": ["数数", "数学", "数字积木", "123", "number", "counting", "math", "digits"],
+      "original": "shuzi"
+    },
+    "space": {
+      "zh": "太空",
+      "en": "space",
+      "aliases": ["宇宙", "星球", "航天", "火箭", "universe", "cosmos", "planet", "outer space"],
+      "original": "taikong"
+    },
+    "weather": {
+      "zh": "天气",
+      "en": "weather",
+      "aliases": ["晴雨", "天气预报", "彩虹", "下雨", "forecast", "sunny", "rain", "rainbow"],
+      "original": "tianqi"
+    },
+    "listen": {
+      "zh": "听",
+      "en": "listen",
+      "aliases": ["耳朵", "倾听", "听觉", "听见", "ear", "hearing", "hear", "sound"],
+      "original": "ting"
+    },
+    "fairy-tale-book": {
+      "zh": "童话书",
+      "en": "fairy tale book",
+      "aliases": ["童话", "故事书", "城堡", "龙", "fairy tale", "storybook", "castle", "dragon"],
+      "original": "tonghuashu"
+    },
+    "sneakers": {
+      "zh": "童鞋",
+      "en": "sneakers",
+      "aliases": ["运动鞋", "鞋子", "球鞋", "shoes", "trainers", "kids shoes", "footwear"],
+      "original": "tongxie"
+    },
+    "nursery-rhyme": {
+      "zh": "童谣",
+      "en": "nursery rhyme",
+      "aliases": ["儿歌", "唱歌", "音乐", "童年", "children song", "lullaby", "rhyme", "singing"],
+      "original": "tongyao"
+    },
+    "handwashing": {
+      "zh": "洗手",
+      "en": "handwashing",
+      "aliases": ["卫生", "水龙头", "清洁", "讲卫生", "wash hands", "hygiene", "faucet", "clean"],
+      "original": "weisheng"
+    },
+    "shapes": {
+      "zh": "形状",
+      "en": "shapes",
+      "aliases": ["图形", "几何", "圆形", "三角形", "shape", "geometry", "circle", "triangle"],
+      "original": "xingzhuang"
+    },
+    "firework": {
+      "zh": "烟花",
+      "en": "firework",
+      "aliases": ["爆竹", "礼花", "过年", "烟花棒", "fireworks", "firecracker", "celebration", "new year"],
+      "original": "yanhua"
+    },
+    "english": {
+      "zh": "英文",
+      "en": "English",
+      "aliases": ["英语", "外语", "字母B", "english", "letter b", "language"],
+      "original": "yingwen"
+    },
+    "alphabet": {
+      "zh": "英文字母",
+      "en": "alphabet",
+      "aliases": ["字母", "ABCD", "英语字母", "abc", "letters", "alphabet blocks", "english letters"],
+      "original": "yingwenzimu"
+    },
+    "music": {
+      "zh": "音乐",
+      "en": "music",
+      "aliases": ["音符", "吉他", "乐曲", "唱歌", "note", "melody", "song", "guitar"],
+      "original": "yinle"
+    },
+    "music-class": {
+      "zh": "音乐课",
+      "en": "music class",
+      "aliases": ["长笛", "上课", "乐器", "音乐", "flute", "lesson", "class", "instrument"],
+      "original": "yinleke"
+    },
+    "swimming": {
+      "zh": "游泳",
+      "en": "swimming",
+      "aliases": ["泳圈", "玩水", "泳池", "水上运动", "swim", "pool", "swim ring", "water"],
+      "original": "youyong"
+    },
+    "knowledge": {
+      "zh": "知识",
+      "en": "knowledge",
+      "aliases": ["学习", "地球仪", "字母数字", "认知", "learning", "education", "globe", "abc"],
+      "original": "zhishi"
+    }
+  }
+}

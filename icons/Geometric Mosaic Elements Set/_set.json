@@ -1,0 +1,17 @@
+{
+  "name": "Geometric Mosaic Elements Set",
+  "category": "Shape",
+  "license": {
+    "title": "unknown"
+  },
+  "samples": [
+    "geometricmosaica",
+    "geometricmosaicb",
+    "geometricmosaicc",
+    "geometricmosaicd",
+    "geometricmosaice",
+    "geometricmosaicf",
+    "geometricmosaicg",
+    "geometricmosaich"
+  ]
+}

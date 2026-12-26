@@ -1,0 +1,17 @@
+{
+  "name": "various Logo shapes",
+  "category": "Logo",
+  "license": {
+    "title": "unknown"
+  },
+  "samples": [
+    "three-hexagon-cluster",
+    "hexagon-trefoil",
+    "solid-hexagon-trio",
+    "isometric-cubes",
+    "folded-chevron",
+    "three-point-arrow",
+    "chevron-triangle",
+    "triangle-branch"
+  ]
+}

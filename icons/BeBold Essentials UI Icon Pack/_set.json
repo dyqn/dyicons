@@ -1,0 +1,60 @@
+{
+  "name": "BeBold Essentials UI Icon Pack",
+  "category": "UI",
+  "layout": "categories",
+  "license": {
+    "title": "unknown"
+  },
+  "categoryLabels": {
+    "01-General": {
+      "zh": "通用",
+      "en": "General"
+    },
+    "02-Control-Settings": {
+      "zh": "控件设置",
+      "en": "Control Settings"
+    },
+    "03-Menu-interfaces": {
+      "zh": "菜单界面",
+      "en": "Menu Interfaces"
+    },
+    "04-Messaging": {
+      "zh": "消息通讯",
+      "en": "Messaging"
+    },
+    "05-Editorial": {
+      "zh": "编辑排版",
+      "en": "Editorial"
+    },
+    "06-Finance-Security": {
+      "zh": "金融与安全",
+      "en": "Finance & Security"
+    },
+    "07-Document-media": {
+      "zh": "文档与媒体",
+      "en": "Document & Media"
+    },
+    "08-Arrows": {
+      "zh": "箭头",
+      "en": "Arrows"
+    },
+    "09-Social-Connection": {
+      "zh": "社交与连接",
+      "en": "Social & Connection"
+    },
+    "10-Updated": {
+      "zh": "更新",
+      "en": "Updated"
+    }
+  },
+  "samples": [
+    "add",
+    "dashboard",
+    "comment",
+    "analytics",
+    "book",
+    "arrow-down-1",
+    "android",
+    "battery"
+  ]
+}

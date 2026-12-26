@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 27.5.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 180 179.9" enable-background="new 0 0 180 179.9" xml:space="preserve">
+<rect x="0.1" fill="#FD87B9" width="179.9" height="179.9"/>
+<rect x="45" y="44.9" fill="#2A2368" width="90.1" height="90.1"/>
+<g>
+	<polygon fill="#FFBD01" points="180,89.8 180,179.9 89.9,179.9 89.9,135 135,135 135,89.8 	"/>
+	<polygon fill="#FFBD01" points="135,44.9 89.9,89.9 45,44.9 	"/>
+</g>
+<g>
+	<polygon fill="#4E6BBA" points="90.1,135 90.1,179.9 0,179.9 0,89.8 45,89.8 45,135 	"/>
+	<polygon fill="#4E6BBA" points="135,44.9 89.9,89.9 135,135 	"/>
+</g>
+<g>
+	<polygon fill="#FF5017" points="135,135 89.9,89.9 45,135 	"/>
+	<g>
+		<polygon fill="#FF5017" points="179.9,0 179.9,89.8 135,89.8 135,44.9 90.1,44.9 90.1,0 		"/>
+	</g>
+</g>
+</svg>

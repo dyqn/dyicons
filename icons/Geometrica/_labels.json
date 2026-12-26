@@ -1,0 +1,1062 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "name-derived",
+    "model": "scripts/icon-terms.json",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "依据原英文名 + 词表生成的中英文标签，未逐图视觉复核"
+  },
+  "icons": {
+    "shape001": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape001",
+      "abstract": true
+    },
+    "shape002": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape002",
+      "abstract": true
+    },
+    "shape003": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape003",
+      "abstract": true
+    },
+    "shape004": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape004",
+      "abstract": true
+    },
+    "shape005": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape005",
+      "abstract": true
+    },
+    "shape006": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape006",
+      "abstract": true
+    },
+    "shape007": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape007",
+      "abstract": true
+    },
+    "shape008": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape008",
+      "abstract": true
+    },
+    "shape009": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape009",
+      "abstract": true
+    },
+    "shape010": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape010",
+      "abstract": true
+    },
+    "shape011": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape011",
+      "abstract": true
+    },
+    "shape012": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape012",
+      "abstract": true
+    },
+    "shape013": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape013",
+      "abstract": true
+    },
+    "shape014": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape014",
+      "abstract": true
+    },
+    "shape015": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape015",
+      "abstract": true
+    },
+    "shape016": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape016",
+      "abstract": true
+    },
+    "shape017": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape017",
+      "abstract": true
+    },
+    "shape018": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape018",
+      "abstract": true
+    },
+    "shape019": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape019",
+      "abstract": true
+    },
+    "shape020": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape020",
+      "abstract": true
+    },
+    "shape021": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape021",
+      "abstract": true
+    },
+    "shape022": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape022",
+      "abstract": true
+    },
+    "shape023": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape023",
+      "abstract": true
+    },
+    "shape024": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape024",
+      "abstract": true
+    },
+    "shape025": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape025",
+      "abstract": true
+    },
+    "shape026": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape026",
+      "abstract": true
+    },
+    "shape027": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape027",
+      "abstract": true
+    },
+    "shape028": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape028",
+      "abstract": true
+    },
+    "shape029": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape029",
+      "abstract": true
+    },
+    "shape030": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape030",
+      "abstract": true
+    },
+    "shape031": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape031",
+      "abstract": true
+    },
+    "shape032": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape032",
+      "abstract": true
+    },
+    "shape033": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape033",
+      "abstract": true
+    },
+    "shape034": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape034",
+      "abstract": true
+    },
+    "shape035": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape035",
+      "abstract": true
+    },
+    "shape036": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape036",
+      "abstract": true
+    },
+    "shape037": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape037",
+      "abstract": true
+    },
+    "shape038": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape038",
+      "abstract": true
+    },
+    "shape039": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape039",
+      "abstract": true
+    },
+    "shape040": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape040",
+      "abstract": true
+    },
+    "shape041": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape041",
+      "abstract": true
+    },
+    "shape042": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape042",
+      "abstract": true
+    },
+    "shape043": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape043",
+      "abstract": true
+    },
+    "shape044": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape044",
+      "abstract": true
+    },
+    "shape045": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape045",
+      "abstract": true
+    },
+    "shape046": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape046",
+      "abstract": true
+    },
+    "shape047": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape047",
+      "abstract": true
+    },
+    "shape048": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape048",
+      "abstract": true
+    },
+    "shape049": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape049",
+      "abstract": true
+    },
+    "shape050": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape050",
+      "abstract": true
+    },
+    "shape051": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape051",
+      "abstract": true
+    },
+    "shape052": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape052",
+      "abstract": true
+    },
+    "shape053": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape053",
+      "abstract": true
+    },
+    "shape054": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape054",
+      "abstract": true
+    },
+    "shape055": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape055",
+      "abstract": true
+    },
+    "shape056": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape056",
+      "abstract": true
+    },
+    "shape057": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape057",
+      "abstract": true
+    },
+    "shape058": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape058",
+      "abstract": true
+    },
+    "shape059": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape059",
+      "abstract": true
+    },
+    "shape060": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape060",
+      "abstract": true
+    },
+    "shape061": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape061",
+      "abstract": true
+    },
+    "shape062": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape062",
+      "abstract": true
+    },
+    "shape063": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape063",
+      "abstract": true
+    },
+    "shape064": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape064",
+      "abstract": true
+    },
+    "shape065": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape065",
+      "abstract": true
+    },
+    "shape066": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape066",
+      "abstract": true
+    },
+    "shape067": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape067",
+      "abstract": true
+    },
+    "shape068": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape068",
+      "abstract": true
+    },
+    "shape069": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape069",
+      "abstract": true
+    },
+    "shape070": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape070",
+      "abstract": true
+    },
+    "shape071": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape071",
+      "abstract": true
+    },
+    "shape072": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape072",
+      "abstract": true
+    },
+    "shape073": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape073",
+      "abstract": true
+    },
+    "shape074": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape074",
+      "abstract": true
+    },
+    "shape075": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape075",
+      "abstract": true
+    },
+    "shape076": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape076",
+      "abstract": true
+    },
+    "shape077": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape077",
+      "abstract": true
+    },
+    "shape078": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape078",
+      "abstract": true
+    },
+    "shape079": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape079",
+      "abstract": true
+    },
+    "shape080": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape080",
+      "abstract": true
+    },
+    "shape081": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape081",
+      "abstract": true
+    },
+    "shape082": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape082",
+      "abstract": true
+    },
+    "shape083": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape083",
+      "abstract": true
+    },
+    "shape084": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape084",
+      "abstract": true
+    },
+    "shape085": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape085",
+      "abstract": true
+    },
+    "shape086": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape086",
+      "abstract": true
+    },
+    "shape087": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape087",
+      "abstract": true
+    },
+    "shape088": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape088",
+      "abstract": true
+    },
+    "shape089": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape089",
+      "abstract": true
+    },
+    "shape090": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape090",
+      "abstract": true
+    },
+    "shape091": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape091",
+      "abstract": true
+    },
+    "shape092": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape092",
+      "abstract": true
+    },
+    "shape093": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape093",
+      "abstract": true
+    },
+    "shape094": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape094",
+      "abstract": true
+    },
+    "shape095": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape095",
+      "abstract": true
+    },
+    "shape096": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape096",
+      "abstract": true
+    },
+    "shape097": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape097",
+      "abstract": true
+    },
+    "shape098": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape098",
+      "abstract": true
+    },
+    "shape099": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape099",
+      "abstract": true
+    },
+    "shape100": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape100",
+      "abstract": true
+    },
+    "shape101": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape101",
+      "abstract": true
+    },
+    "shape102": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape102",
+      "abstract": true
+    },
+    "shape103": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape103",
+      "abstract": true
+    },
+    "shape104": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape104",
+      "abstract": true
+    },
+    "shape105": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape105",
+      "abstract": true
+    },
+    "shape106": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape106",
+      "abstract": true
+    },
+    "shape107": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape107",
+      "abstract": true
+    },
+    "shape108": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape108",
+      "abstract": true
+    },
+    "shape109": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape109",
+      "abstract": true
+    },
+    "shape110": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape110",
+      "abstract": true
+    },
+    "shape111": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape111",
+      "abstract": true
+    },
+    "shape112": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape112",
+      "abstract": true
+    },
+    "shape113": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape113",
+      "abstract": true
+    },
+    "shape114": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape114",
+      "abstract": true
+    },
+    "shape115": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape115",
+      "abstract": true
+    },
+    "shape116": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape116",
+      "abstract": true
+    },
+    "shape117": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape117",
+      "abstract": true
+    },
+    "shape118": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape118",
+      "abstract": true
+    },
+    "shape119": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape119",
+      "abstract": true
+    },
+    "shape120": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape120",
+      "abstract": true
+    },
+    "shape121": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape121",
+      "abstract": true
+    },
+    "shape122": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape122",
+      "abstract": true
+    },
+    "shape123": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape123",
+      "abstract": true
+    },
+    "shape124": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape124",
+      "abstract": true
+    },
+    "shape125": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape125",
+      "abstract": true
+    },
+    "shape126": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape126",
+      "abstract": true
+    },
+    "shape127": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape127",
+      "abstract": true
+    },
+    "shape128": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape128",
+      "abstract": true
+    },
+    "shape129": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape129",
+      "abstract": true
+    },
+    "shape130": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape130",
+      "abstract": true
+    },
+    "shape131": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape131",
+      "abstract": true
+    },
+    "shape132": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape132",
+      "abstract": true
+    },
+    "shape133": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape133",
+      "abstract": true
+    },
+    "shape134": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape134",
+      "abstract": true
+    },
+    "shape135": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape135",
+      "abstract": true
+    },
+    "shape136": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape136",
+      "abstract": true
+    },
+    "shape137": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape137",
+      "abstract": true
+    },
+    "shape138": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape138",
+      "abstract": true
+    },
+    "shape139": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape139",
+      "abstract": true
+    },
+    "shape140": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape140",
+      "abstract": true
+    },
+    "shape141": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape141",
+      "abstract": true
+    },
+    "shape142": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape142",
+      "abstract": true
+    },
+    "shape143": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape143",
+      "abstract": true
+    },
+    "shape144": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape144",
+      "abstract": true
+    },
+    "shape145": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape145",
+      "abstract": true
+    },
+    "shape146": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape146",
+      "abstract": true
+    },
+    "shape147": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape147",
+      "abstract": true
+    },
+    "shape148": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape148",
+      "abstract": true
+    },
+    "shape149": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape149",
+      "abstract": true
+    },
+    "shape150": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "shape150",
+      "abstract": true
+    }
+  }
+}

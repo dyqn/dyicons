@@ -1,0 +1,17 @@
+{
+  "name": "Holidays",
+  "category": "Holiday",
+  "license": {
+    "title": "unknown"
+  },
+  "samples": [
+    "santa",
+    "christmas-tree",
+    "snowman",
+    "pumpkin",
+    "heart",
+    "egg",
+    "candle",
+    "ghost"
+  ]
+}

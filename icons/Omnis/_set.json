@@ -1,0 +1,12 @@
+{
+  "name": "Omnis",
+  "family": "Omnis",
+  "category": "Omnis",
+  "license": { "title": "unknown" },
+  "styles": {
+    "line": { "label": "线形", "labelEn": "Line", "name": "Omnis 线形" },
+    "solid": { "label": "面形", "labelEn": "Solid", "name": "Omnis 面形" },
+    "two_tone": { "label": "双色", "labelEn": "Two-tone", "name": "Omnis 双色" }
+  },
+  "samples": ["aim", "bag", "bell", "bitcoin", "bluetooth", "box", "briefcase", "calculator"]
+}

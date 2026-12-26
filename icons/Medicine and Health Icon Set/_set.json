@@ -1,0 +1,12 @@
+{
+  "name": "Medicine and Health Icon Set",
+  "family": "Medicine and Health Icon Set",
+  "category": "Health",
+  "license": { "title": "unknown" },
+  "styles": {
+    "Duotone": { "label": "双色", "name": "Medicine and Health Icon Set 双色" },
+    "Line": { "label": "线形", "name": "Medicine and Health Icon Set 线形" },
+    "Solid": { "label": "实心", "name": "Medicine and Health Icon Set 实心" }
+  },
+  "samples": ["beaker", "hand-sanitizer", "heart-rate", "hospital"]
+}

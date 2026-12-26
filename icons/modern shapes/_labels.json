@@ -1,0 +1,404 @@
+{
+  "schemaVersion": 1,
+  "generated": {
+    "by": "name-derived",
+    "model": "scripts/icon-terms.json",
+    "at": "2026-12-26",
+    "reviewed": false,
+    "note": "依据原英文名 + 词表生成的中英文标签，未逐图视觉复核"
+  },
+  "icons": {
+    "10": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "10",
+      "abstract": true
+    },
+    "11": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "11",
+      "abstract": true
+    },
+    "12": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "12",
+      "abstract": true
+    },
+    "13": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "13",
+      "abstract": true
+    },
+    "14": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "14",
+      "abstract": true
+    },
+    "15": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "15",
+      "abstract": true
+    },
+    "16": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "16",
+      "abstract": true
+    },
+    "17": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "17",
+      "abstract": true
+    },
+    "18": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "18",
+      "abstract": true
+    },
+    "19": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "19",
+      "abstract": true
+    },
+    "20": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "20",
+      "abstract": true
+    },
+    "21": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "21",
+      "abstract": true
+    },
+    "22": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "22",
+      "abstract": true
+    },
+    "23": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "23",
+      "abstract": true
+    },
+    "24": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "24",
+      "abstract": true
+    },
+    "25": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "25",
+      "abstract": true
+    },
+    "26": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "26",
+      "abstract": true
+    },
+    "27": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "27",
+      "abstract": true
+    },
+    "28": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "28",
+      "abstract": true
+    },
+    "29": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "29",
+      "abstract": true
+    },
+    "30": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "30",
+      "abstract": true
+    },
+    "31": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "31",
+      "abstract": true
+    },
+    "32": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "32",
+      "abstract": true
+    },
+    "33": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "33",
+      "abstract": true
+    },
+    "34": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "34",
+      "abstract": true
+    },
+    "35": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "35",
+      "abstract": true
+    },
+    "36": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "36",
+      "abstract": true
+    },
+    "37": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "37",
+      "abstract": true
+    },
+    "38": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "38",
+      "abstract": true
+    },
+    "39": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "39",
+      "abstract": true
+    },
+    "40": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "40",
+      "abstract": true
+    },
+    "41": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "41",
+      "abstract": true
+    },
+    "42": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "42",
+      "abstract": true
+    },
+    "43": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "43",
+      "abstract": true
+    },
+    "44": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "44",
+      "abstract": true
+    },
+    "45": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "45",
+      "abstract": true
+    },
+    "46": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "46",
+      "abstract": true
+    },
+    "47": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "47",
+      "abstract": true
+    },
+    "48": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "48",
+      "abstract": true
+    },
+    "49": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "49",
+      "abstract": true
+    },
+    "50": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "50",
+      "abstract": true
+    },
+    "51": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "51",
+      "abstract": true
+    },
+    "52": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "52",
+      "abstract": true
+    },
+    "53": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "53",
+      "abstract": true
+    },
+    "54": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "54",
+      "abstract": true
+    },
+    "55": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "55",
+      "abstract": true
+    },
+    "56": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "56",
+      "abstract": true
+    },
+    "01": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "01",
+      "abstract": true
+    },
+    "02": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "02",
+      "abstract": true
+    },
+    "03": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "03",
+      "abstract": true
+    },
+    "04": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "04",
+      "abstract": true
+    },
+    "05": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "05",
+      "abstract": true
+    },
+    "06": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "06",
+      "abstract": true
+    },
+    "07": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "07",
+      "abstract": true
+    },
+    "08": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "08",
+      "abstract": true
+    },
+    "09": {
+      "zh": "抽象图形",
+      "en": "abstract shape",
+      "aliases": [],
+      "original": "09",
+      "abstract": true
+    }
+  }
+}
