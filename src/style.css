@@ -832,6 +832,12 @@ kbd {
 .tile.active .tile-name { color: var(--link); }
 /* 键盘聚焦时用主题色描边；鼠标点选后由脚本主动收起焦点，不残留黑色焦点圈 */
 .tile:focus-visible { outline: 2px solid var(--link); outline-offset: 1px; }
+/* 首次加载占位瓦片：与真实瓦片同尺寸，撑住网格高度，数据就绪后原位替换 */
+.tile-skeleton {
+  background: var(--hairline-soft);
+  border-color: transparent;
+  pointer-events: none;
+}
 
 /* ---------- 套详情 ---------- */
 .set-header {

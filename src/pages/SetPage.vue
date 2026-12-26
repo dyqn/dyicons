@@ -1,8 +1,8 @@
 ﻿<script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import type { ChunkFile, IconEntry, SetMeta, SetSummary } from '../data/types'
-import { loadChunk, loadIndex, loadMeta } from '../data/manifest'
+import type { ChunkFile, IconEntry, IndexFile, SetMeta, SetSummary } from '../data/types'
+import { loadChunk, loadIndex, loadMeta, peekIndex } from '../data/manifest'
 import { labelText } from '../data/labels'
 import { toSvg } from '../data/svg'
 import { applySeo } from '../seo'
@@ -13,13 +13,33 @@ const props = defineProps<{ prefix: string, style?: string, category?: string }>
 const route = useRoute()
 const router = useRouter()
 
-const set = ref<SetSummary | null>(null)
-const siblings = ref<SetSummary[]>([])
+/** 从 L1 索引里定位当前路由对应的套：家族样式优先按 family + style 匹配 */
+function pickSet(index: IndexFile): SetSummary | undefined {
+  if (props.style) {
+    const byStyle = index.sets.find(s => s.family === props.prefix && s.style?.slug === props.style)
+    if (byStyle)
+      return byStyle
+  }
+  return index.sets.find(s => s.prefix === props.prefix) ?? index.sets.find(s => s.family === props.prefix)
+}
+
+/** 同家族的样式套（按 order 排序），用于工具栏的线形 / 面形 / 双色页签 */
+function pickSiblings(index: IndexFile, found: SetSummary): SetSummary[] {
+  return found.family
+    ? index.sets.filter(s => s.family === found.family).sort((a, b) => (a.style?.order ?? 0) - (b.style?.order ?? 0))
+    : []
+}
+
+// 首页已经加载过 L1：首帧就用已知的套信息渲染标题、工具栏与占位网格，不再先闪一屏「正在加载」
+const cachedIndex = peekIndex()
+const initialSet = cachedIndex ? pickSet(cachedIndex) ?? null : null
+
+const set = ref<SetSummary | null>(initialSet)
+const siblings = ref<SetSummary[]>(cachedIndex && initialSet ? pickSiblings(cachedIndex, initialSet) : [])
 const meta = ref<SetMeta | null>(null)
 const icons = ref<Record<string, Omit<IconEntry, 'name'>>>({})
 const query = ref('')
 const error = ref('')
-const loading = ref(true)
 
 // 图标尺寸与视图：只改 CSS 变量 / class，不重建列表、不重新请求
 const VIEW_KEY = 'dyicons_view_mode'
@@ -151,6 +171,9 @@ const groups = computed(() => {
 const showHeadings = computed(() => !!meta.value?.categories?.length)
 const matchCount = computed(() => groups.value.reduce((n, g) => n + g.icons.length, 0))
 
+/** 首次加载占位瓦片数量：直接取 L1 里已知的总数，占位网格与真实网格同尺寸同列宽 */
+const skeletonCount = computed(() => set.value?.total ?? 0)
+
 const selected = computed<IconEntry | null>(() => {
   const name = route.query.icon
   if (typeof name !== 'string' || !meta.value)
@@ -231,24 +254,17 @@ onMounted(() => window.addEventListener('keydown', onDetailArrow))
 onBeforeUnmount(() => window.removeEventListener('keydown', onDetailArrow))
 
 async function load() {
-  // 只有在没有可显示内容时（首次进入 / 上次加载失败）才进入整页加载态；
-  // 样式、套之间切换时保留当前网格，避免内容先消失再出现造成的闪白
+  // 只有在没有可显示内容时（首次进入 / 上次加载失败）才清空；样式、套之间切换保留当前网格，
+  // 避免内容先消失再出现造成的闪白
   const first = !meta.value
   if (first) {
-    loading.value = true
     icons.value = {}
     meta.value = null
   }
   error.value = ''
   try {
     const index = await loadIndex()
-    let found: SetSummary | undefined
-    if (props.style)
-      found = index.sets.find(s => s.family === props.prefix && s.style?.slug === props.style)
-    if (!found)
-      found = index.sets.find(s => s.prefix === props.prefix)
-    if (!found)
-      found = index.sets.find(s => s.family === props.prefix)
+    const found = pickSet(index)
     if (!found) {
       throw new Error(props.style
         ? t('set.notFoundStyle', { prefix: props.prefix, style: props.style })
@@ -256,11 +272,7 @@ async function load() {
     }
 
     set.value = found
-    siblings.value = found.family
-      ? index.sets
-          .filter(s => s.family === found!.family)
-          .sort((a, b) => (a.style?.order ?? 0) - (b.style?.order ?? 0))
-      : []
+    siblings.value = pickSiblings(index, found)
 
     // 把 /set/omnis-line、/set/omnis 这类写法收敛到规范路径，避免同一内容多个 URL
     const canonical = localizedPath(pathOf(found), locale.value)
@@ -284,9 +296,6 @@ async function load() {
   }
   catch (e) {
     error.value = e instanceof Error ? e.message : String(e)
-  }
-  finally {
-    loading.value = false
   }
 }
 
@@ -326,11 +335,11 @@ watch(() => [props.prefix, props.style], load)
       </router-link>
     </div>
 
-    <div v-else-if="loading" class="notice">
+    <div v-else-if="!set" class="notice">
       {{ t('set.loading', { prefix }) }}
     </div>
 
-    <template v-else-if="set && meta">
+    <template v-else>
       <div class="set-header">
         <div>
           <div class="crumb">
@@ -353,7 +362,7 @@ watch(() => [props.prefix, props.style], load)
           <div class="set-title-row">
             <h1>{{ set.name }}</h1>
             <div class="set-title-meta">
-              <span>{{ activeCategory ? t('set.count', { n: activeCategory.icons.length }) : t('set.count', { n: meta.total }) }}</span>
+              <span>{{ activeCategory ? t('set.count', { n: activeCategory.icons.length }) : t('set.count', { n: meta?.total ?? set.total }) }}</span>
               <span class="badge">{{ set.license.title }}</span>
               <span v-if="set.author?.name">{{ set.author.name }}</span>
             </div>
@@ -431,28 +440,34 @@ watch(() => [props.prefix, props.style], load)
       <div class="layout">
         <div class="grid-col">
           <div class="grid" :class="{ 'view-grid': viewMode === 'grid' }" :style="{ '--tile': `${tileSize}px` }">
-            <template v-for="group in groups" :key="group.slug || 'all'">
-              <h2 v-if="showHeadings" class="grid-group-title">
-                <router-link v-if="group.slug && group.slug !== categorySlug" :to="localizedPath(pathOf(set, group.slug))">
-                  {{ group.name }}
-                </router-link>
-                <span v-else>{{ group.name }}</span>
-                <span class="grid-group-count">{{ group.icons.length }}</span>
-              </h2>
-              <button
-                v-for="name in group.icons"
-                :key="name"
-                class="tile"
-                :class="{ active: selected?.name === name }"
-                :title="labelOf(name)"
-                @click="onTileClick(name, $event)"
-              >
-                <span
-                  class="icon-box light"
-                  v-html="icons[name] ? toSvg({ name, ...icons[name] }, defaults, { size: 28 }) : ''"
-                />
-                <span class="tile-name">{{ labelOf(name) }}</span>
-              </button>
+            <template v-if="meta">
+              <template v-for="group in groups" :key="group.slug || 'all'">
+                <h2 v-if="showHeadings" class="grid-group-title">
+                  <router-link v-if="group.slug && group.slug !== categorySlug" :to="localizedPath(pathOf(set, group.slug))">
+                    {{ group.name }}
+                  </router-link>
+                  <span v-else>{{ group.name }}</span>
+                  <span class="grid-group-count">{{ group.icons.length }}</span>
+                </h2>
+                <button
+                  v-for="name in group.icons"
+                  :key="name"
+                  class="tile"
+                  :class="{ active: selected?.name === name }"
+                  :title="labelOf(name)"
+                  @click="onTileClick(name, $event)"
+                >
+                  <span
+                    class="icon-box light"
+                    v-html="icons[name] ? toSvg({ name, ...icons[name] }, defaults, { size: 28 }) : ''"
+                  />
+                  <span class="tile-name">{{ labelOf(name) }}</span>
+                </button>
+              </template>
+            </template>
+            <!-- 数据未就绪：用同尺寸占位瓦片撑住网格高度，避免整页从一屏文字跳到几千像素 -->
+            <template v-else>
+              <div v-for="i in skeletonCount" :key="`skeleton-${i}`" class="tile tile-skeleton" aria-hidden="true" />
             </template>
           </div>
         </div>
@@ -467,7 +482,7 @@ watch(() => [props.prefix, props.style], load)
         />
       </div>
 
-      <p v-if="!matchCount" class="notice">
+      <p v-if="meta && !matchCount" class="notice">
         {{ t('set.empty', { query }) }}
       </p>
     </template>

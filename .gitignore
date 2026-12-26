@@ -12,6 +12,9 @@ preview/
 screenshots/
 .tmp/
 
+# 本地方案文档：只在本地保留，不纳入仓库
+docs/
+
 # 编辑器 / 工具本地状态
 .trae/
 .vscode/

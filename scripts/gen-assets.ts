@@ -47,8 +47,12 @@ function pngSize(file: string) {
   }
 }
 
-/** 用无头浏览器把一段 HTML 截成指定像素尺寸的 PNG（窗口大小 = 视口大小 = 输出尺寸） */
-function shoot(name: string, width: number, height: number, html: string) {
+/**
+ * 用无头浏览器把一段 HTML 截成指定像素尺寸的 PNG（窗口大小 = 视口大小 = 输出尺寸）。
+ * transparent：截图默认底色是不透明的白，只有显式传 --default-background-color=00000000
+ * 才会输出带 alpha 的 RGBA PNG；CSS 背景设成 transparent 单靠自己是没用的。
+ */
+function shoot(name: string, width: number, height: number, html: string, transparent = false) {
   const page = path.join(TMP, `${name}.html`)
   const out = path.join(TMP, `${name}.png`)
   fs.writeFileSync(page, html)
@@ -56,7 +60,7 @@ function shoot(name: string, width: number, height: number, html: string) {
   // 每次都用独立的 profile：Chrome 遇到已在跑的实例会直接转发参数并退出，不再截图
   for (let attempt = 0; attempt < 2; attempt++) {
     fs.rmSync(out, { force: true })
-    spawnSync(CHROME!, [
+    const args = [
       '--headless=new',
       '--disable-gpu',
       '--hide-scrollbars',
@@ -68,7 +72,10 @@ function shoot(name: string, width: number, height: number, html: string) {
       `--user-data-dir=${path.join(TMP, `profile-${name}-${attempt}`)}`,
       `--screenshot=${out}`,
       fileUrl(page),
-    ], { stdio: 'ignore', timeout: 60_000 })
+    ]
+    if (transparent)
+      args.unshift('--default-background-color=00000000')
+    spawnSync(CHROME!, args, { stdio: 'ignore', timeout: 60_000 })
 
     // Chrome 退出后截图偶尔还会晚一拍落盘，最多等 3 秒
     for (let i = 0; i < 30; i++) {
@@ -90,15 +97,17 @@ function sleep(ms: number) {
 }
 
 /**
- * 站点图标：白底 + 居中 logo。
- * 小尺寸（16/32/48）几乎不留边，保证图形本身够大；180 及以上的图标留白多一点。
+ * 站点图标：居中 logo。
+ * 浏览器标签页用的 16/32/48 出透明底——白色方块在深色标签栏 / 深色主题下很扎眼；
+ * 180 及以上的 iOS / Android 图标必须留白底，系统会把透明区域补成黑块。
+ * 小尺寸几乎不留边，保证图形本身够大；180 及以上的图标留白多一点。
  */
-function iconHtml(size: number) {
+function iconHtml(size: number, transparent: boolean) {
   const inset = size <= 48 ? 0.94 : 0.76
   const inner = Math.round(size * inset)
   return `<!doctype html>
 <html><head><meta charset="utf-8"><style>
-html,body{margin:0;padding:0;width:${size}px;height:${size}px;background:#ffffff;overflow:hidden}
+html,body{margin:0;padding:0;width:${size}px;height:${size}px;background:${transparent ? 'transparent' : '#ffffff'};overflow:hidden}
 .wrap{width:${size}px;height:${size}px;display:flex;align-items:center;justify-content:center}
 .wrap svg{width:${inner}px;height:${inner}px;display:block}
 </style></head><body><div class="wrap">${LOGO_INLINE}</div></body></html>`
@@ -173,15 +182,15 @@ function main() {
     written.push([name, width, height])
   }
 
-  // 站点图标
-  const png16 = shoot('favicon-16', 16, 16, iconHtml(16))
-  const png32 = shoot('favicon-32', 32, 32, iconHtml(32))
-  const png48 = shoot('favicon-48', 48, 48, iconHtml(48))
+  // 站点图标：标签页用的透明底；iOS / Android 的桌面图标保持白底
+  const png16 = shoot('favicon-16', 16, 16, iconHtml(16, true), true)
+  const png32 = shoot('favicon-32', 32, 32, iconHtml(32, true), true)
+  const png48 = shoot('favicon-48', 48, 48, iconHtml(48, true), true)
   write('favicon-16x16.png', png16, 16, 16)
   write('favicon-32x32.png', png32, 32, 32)
-  write('apple-touch-icon.png', shoot('apple-touch', 180, 180, iconHtml(180)), 180, 180)
-  write('android-chrome-192x192.png', shoot('android-192', 192, 192, iconHtml(192)), 192, 192)
-  write('android-chrome-512x512.png', shoot('android-512', 512, 512, iconHtml(512)), 512, 512)
+  write('apple-touch-icon.png', shoot('apple-touch', 180, 180, iconHtml(180, false)), 180, 180)
+  write('android-chrome-192x192.png', shoot('android-192', 192, 192, iconHtml(192, false)), 192, 192)
+  write('android-chrome-512x512.png', shoot('android-512', 512, 512, iconHtml(512, false)), 512, 512)
   write('favicon.ico', ico([
     { size: 16, data: png16 },
     { size: 32, data: png32 },

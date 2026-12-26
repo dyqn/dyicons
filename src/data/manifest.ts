@@ -19,14 +19,21 @@ function fetchJson<T>(file: string): Promise<T> {
 }
 
 let indexPromise: Promise<IndexFile> | null = null
+let indexValue: IndexFile | null = null
 
 /** L1：version.json → index.<hash>.json */
 export function loadIndex(): Promise<IndexFile> {
   indexPromise ??= (async () => {
     const version = await fetchJson<{ buildId: string, index: string }>('version.json')
-    return await fetchJson<IndexFile>(version.index)
+    indexValue = await fetchJson<IndexFile>(version.index)
+    return indexValue
   })()
   return indexPromise
+}
+
+/** 已缓存的 L1 索引（同步读取）。首页已经加载过 index，跳进套页时用它首帧就渲染出套信息与占位网格 */
+export function peekIndex(): IndexFile | null {
+  return indexValue
 }
 
 /** L2：每套的 meta */
