@@ -34,6 +34,16 @@ export interface IconEntry {
   height?: number
   left?: number
   top?: number
+  /** 构建期标记：该图标实际生效的描边宽度集合（无描边时不出现） */
+  sw?: number[]
+}
+
+/** 套级描边标记：前端据此决定是否显示「描边」控件以及用哪种缩放策略 */
+export interface StrokeInfo {
+  /** 全套所有描边元素的原始宽度（去重升序） */
+  widths: number[]
+  /** single：全套统一宽度，可用一个 CSS 变量覆盖；multi：逐元素等比缩放 */
+  mode: 'single' | 'multi'
 }
 
 /** 图标语义标签：中文站显示 zh、英文站显示 en，缺失时回退文件名 */
@@ -61,6 +71,8 @@ export interface SetSummary {
   style?: StyleRef
   /** 分类数量（只有分类模式的套才有），首页卡片用它在不加载 meta 时显示「N 个分类」 */
   categoryCount?: number
+  /** 描边标记：只有描边型套才有 */
+  stroke?: StrokeInfo
   samples: IconEntry[]
   meta: string
 }
@@ -90,6 +102,8 @@ export interface SetMeta {
   family?: string
   familyName?: string
   style?: StyleRef
+  /** 描边标记：只有描边型套才有 */
+  stroke?: StrokeInfo
   /** 按分类顺序分组后的图标名；无分类的套不出现 */
   categories?: CategoryGroup[]
   names: string[]

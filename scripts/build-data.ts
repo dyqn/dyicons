@@ -42,12 +42,21 @@ const PRESENTATION_ATTRS = new Set([
   'stroke-opacity', 'opacity', 'color', 'clip-rule', 'paint-order', 'vector-effect',
 ])
 
+/** 参与描边统计的可见图形元素 */
+const STROKE_SHAPES = new Set(['path', 'rect', 'circle', 'ellipse', 'line', 'polyline', 'polygon', 'text', 'tspan'])
+/** 子树不直接渲染，里面的描边不影响画面上看到的粗细 */
+const STROKE_SKIP = new Set([
+  'defs', 'mask', 'clipPath', 'symbol', 'pattern', 'marker', 'linearGradient', 'radialGradient', 'filter',
+])
+
 interface ParsedIcon {
   left: number
   top: number
   width: number
   height: number
   body: string
+  /** 该图标实际生效的描边宽度（去重升序）；无有效描边时为空 */
+  sw: number[]
 }
 
 /** 单个图标的语义标签（_labels.json 的一条） */
@@ -139,6 +148,63 @@ function parseAttrs(text: string) {
   for (const m of text.matchAll(/([:\w-]+)\s*=\s*"([^"]*)"/g))
     attrs[m[1]] = m[2]
   return attrs
+}
+
+function strokeVisible(value?: string) {
+  if (value === undefined)
+    return false
+  const v = value.trim().toLowerCase()
+  return v !== '' && v !== 'none' && v !== 'transparent'
+}
+
+/** stroke-width 取数值；带 px/pt 或无单位都按用户单位处理，其它单位视为无法识别 */
+function strokeNumber(value?: string) {
+  if (value === undefined)
+    return undefined
+  const m = value.trim().match(/^([-+]?(?:\d*\.)?\d+)\s*(px|pt)?$/i)
+  if (!m)
+    return undefined
+  const n = Number(m[1])
+  return Number.isFinite(n) ? n : undefined
+}
+
+/**
+ * 从内联后的 body 收集「实际生效」的描边宽度。
+ * 构建期 CSS 已内联成属性、根表现属性已下沉到 <g>，因此按标签栈继承 stroke / stroke-width 即可。
+ * 必须存在显式 stroke-width（继承也算）：Sketch 导出常在 stroke="none" 的分组上写 stroke-width="1"，
+ * 这种声明不产生描边，不应让整套被标记成描边型。
+ */
+function collectStrokeWidths(body: string) {
+  const widths = new Set<number>()
+  const stack: Array<{ stroke?: string, width?: number, explicit: boolean, skip: boolean }> = [
+    { explicit: false, skip: false },
+  ]
+  for (const m of body.matchAll(/<(\/?)([A-Za-z][\w:-]*)((?:"[^"]*"|'[^']*'|[^>"'])*?)(\/?)>/g)) {
+    const [, closing, tag, attrText, selfClose] = m
+    if (closing) {
+      if (stack.length > 1)
+        stack.pop()
+      continue
+    }
+    const attrs = parseAttrs(attrText)
+    const style: Record<string, string> = {}
+    for (const decl of (attrs.style ?? '').split(';')) {
+      const i = decl.indexOf(':')
+      if (i > 0)
+        style[decl.slice(0, i).trim()] = decl.slice(i + 1).trim()
+    }
+    const parent = stack[stack.length - 1]
+    const skip = parent.skip || STROKE_SKIP.has(tag)
+    const ownWidth = strokeNumber(style['stroke-width'] ?? attrs['stroke-width'])
+    const stroke = style.stroke ?? attrs.stroke ?? parent.stroke
+    const width = ownWidth ?? parent.width
+    const explicit = parent.explicit || ownWidth !== undefined
+    if (!skip && STROKE_SHAPES.has(tag) && strokeVisible(stroke) && explicit && width !== undefined && width > 0)
+      widths.add(width)
+    if (!selfClose)
+      stack.push({ stroke, width, explicit, skip })
+  }
+  return [...widths].sort((a, b) => a - b)
 }
 
 function parseSvg(raw: string, file: string): ParsedIcon {
@@ -237,7 +303,7 @@ function parseSvg(raw: string, file: string): ParsedIcon {
   if (!body)
     throw new Error(`图标内容为空：${file}`)
 
-  return { left, top, width, height, body }
+  return { left, top, width, height, body, sw: collectStrokeWidths(body) }
 }
 
 function readJson(file?: string): any | undefined {
@@ -627,8 +693,15 @@ async function main() {
       if (icon.height !== defaultHeight) entry.height = icon.height
       if (icon.left) entry.left = icon.left
       if (icon.top) entry.top = icon.top
+      if (icon.sw.length) entry.sw = icon.sw
       return { name, json: JSON.stringify(entry) }
     })
+
+    // 套级描边标记：取全套并集；只有一种宽度时前端可用一个 CSS 变量覆盖，多种宽度则需逐元素缩放
+    const strokeWidths = [...new Set([...parsed.values()].flatMap(icon => icon.sw))].sort((a, b) => a - b)
+    const stroke = strokeWidths.length
+      ? { widths: strokeWidths, mode: strokeWidths.length === 1 ? 'single' as const : 'multi' as const }
+      : undefined
 
     const chunks = chunkIcons(items)
     const setDir = path.join(OUT_DIR, info.prefix)
@@ -674,6 +747,7 @@ async function main() {
       style: info.style,
       categories,
       names,
+      ...(stroke ? { stroke } : {}),
       ...(Object.keys(labels).length ? { labels } : {}),
       chunks: chunkMeta,
     }
@@ -709,6 +783,7 @@ async function main() {
       familyName: info.familyName,
       style: info.style,
       ...(categories ? { categoryCount: categories.length } : {}),
+      ...(stroke ? { stroke } : {}),
       samples,
       meta: metaFile,
     })

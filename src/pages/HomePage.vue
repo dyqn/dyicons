@@ -226,13 +226,13 @@ onUnmounted(() => {
                 v-html="toSvg(sample, { width: card.width, height: card.height }, { size: 26 })"
               />
             </div>
+            <!-- 首页卡片：标题一行，其下为「徽标 · 数量 · 样式/分类」合并的一行（仅首页；/collections/ 保持原样） -->
             <div class="card-body">
               <div class="card-title">
                 <strong>{{ card.name }}</strong>
-                <span class="badge">{{ card.license }}</span>
               </div>
               <span class="muted">
-                {{ card.prefix }} · {{ t('card.total', { n: card.total }) }}<template v-if="card.styles.length"> · {{ t('card.styles', { n: card.styles.length, list: card.styles.map(s => locale === 'en' ? (s.labelEn ?? s.label) : s.label).join(' / ') }) }}</template><template v-else-if="card.categories"> · {{ t('card.categories', { n: card.categories }) }}</template>
+                <span class="badge">{{ card.license }}</span> · {{ t('card.total', { n: card.total }) }}<template v-if="card.styles.length"> · {{ t('card.styles', { n: card.styles.length, list: card.styles.map(s => locale === 'en' ? (s.labelEn ?? s.label) : s.label).join(' / ') }) }}</template><template v-else-if="card.categories"> · {{ t('card.categories', { n: card.categories }) }}</template>
               </span>
             </div>
           </router-link>

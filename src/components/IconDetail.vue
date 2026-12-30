@@ -10,6 +10,8 @@ const props = defineProps<{
   label?: string
   set: SetSummary
   defaults: { width: number, height: number }
+  /** 描边宽度倍数（1 = 原始宽度）；预览、源码、复制、下载共用 */
+  strokeScale?: number
 }>()
 
 const emit = defineEmits<{ close: [] }>()
@@ -70,7 +72,7 @@ async function copyText(text: string) {
 }
 
 /** 与「复制 SVG」完全同源：同一份 toSvg 输出 */
-const svgSource = computed(() => toSvg(props.icon, props.defaults, { size: 24 }))
+const svgSource = computed(() => toSvg(props.icon, props.defaults, { size: 24, strokeScale: props.strokeScale }))
 const license = computed(() => licenseComment(props.set.name, props.set.license, props.set.author))
 
 const PASCAL = (name: string) => {
@@ -186,7 +188,7 @@ const id = computed(() => `${props.set.prefix}:${props.icon.name}`)
 
       <div class="detail-main">
         <div class="detail-head">
-          <div class="detail-preview light" v-html="toSvg(icon, defaults, { size: 36 })" />
+          <div class="detail-preview light" v-html="toSvg(icon, defaults, { size: 36, strokeScale })" />
           <div class="detail-title">
             <h2>{{ label || icon.name }}</h2>
             <p class="detail-facts">

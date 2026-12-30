@@ -92,10 +92,9 @@ watch([cards, locale], () => {
             <div class="card-body">
               <div class="card-title">
                 <strong>{{ card.name }}</strong>
-                <span class="badge">{{ card.license }}</span>
               </div>
               <span class="muted">
-                {{ card.prefix }} · {{ t('card.total', { n: card.total }) }}<template v-if="card.styles.length"> · {{ t('card.styles', { n: card.styles.length, list: card.styles.map(s => locale === 'en' ? (s.labelEn ?? s.label) : s.label).join(' / ') }) }}</template><template v-else-if="card.categories"> · {{ t('card.categories', { n: card.categories }) }}</template>
+                <span class="badge">{{ card.license }}</span> · {{ t('card.total', { n: card.total }) }}<template v-if="card.styles.length"> · {{ t('card.styles', { n: card.styles.length, list: card.styles.map(s => locale === 'en' ? (s.labelEn ?? s.label) : s.label).join(' / ') }) }}</template><template v-else-if="card.categories"> · {{ t('card.categories', { n: card.categories }) }}</template>
               </span>
             </div>
           </router-link>

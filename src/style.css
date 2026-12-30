@@ -804,6 +804,10 @@ kbd {
 }
 .card-title { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
 .card-title .badge { margin-top: 0; }
+/* 卡片信息行（首页与 /collections/ 共用）：标题下方那行里的徽标无描边、与数量同行，
+   该行与标题的间距在原 gap(4px) 基础上 +5px */
+.card-body > .muted { margin-top: 5px; }
+.card-body > .muted .badge { border: 0; }
 
 .tile {
   display: flex;
@@ -945,6 +949,9 @@ kbd {
    （以及描边的半个线宽）裁掉，看起来就是下方被削平一点点。
    瓦片内的 svg 放开裁切，保证上下左右完整 */
 .grid .tile .icon-box svg { width: 100%; height: 100%; overflow: visible; }
+/* 描边宽度（单一宽度套）：CSS 声明优先于 SVG 的 presentation attribute，无需 !important；
+   --stroke-w 由网格内联样式写入，List / Grid 两种视图下同时生效 */
+.grid.stroke-css .icon-box svg [stroke-width] { stroke-width: var(--stroke-w, 1); }
 
 /* 图标尺寸滑杆 */
 .grid-col { min-width: 0; }
@@ -1201,6 +1208,8 @@ kbd {
   accent-color: var(--link);
   cursor: pointer;
 }
+/* 描边滑杆比尺寸滑杆短一档，给工具栏里多出的控件留出宽度 */
+.stroke-control .size-range { width: 104px; }
 .size-range:focus-visible {
   outline: 2px solid var(--link);
   outline-offset: 2px;
@@ -1463,7 +1472,9 @@ kbd {
   .set-toolbar { row-gap: 10px; }
   .view-toggle { order: 1; }
   .size-control { order: 2; flex: 1 1 0; min-width: 0; }
-  .set-toolbar .search { order: 3; width: 100%; flex: 0 0 auto; }
+  /* 描边控件排到第二行，保持「切换 + 尺寸」这一组不被拆散 */
+  .stroke-control { order: 3; flex: 0 1 auto; }
+  .set-toolbar .search { order: 4; width: 100%; flex: 0 0 auto; }
   .size-range { width: auto; flex: 1 1 auto; min-width: 40px; }
   .back-to-top { right: 16px; }
 }

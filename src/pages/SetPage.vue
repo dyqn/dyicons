@@ -4,7 +4,7 @@ import { useRoute, useRouter } from 'vue-router'
 import type { ChunkFile, IconEntry, IndexFile, SetMeta, SetSummary } from '../data/types'
 import { loadChunk, loadIndex, loadMeta, peekIndex } from '../data/manifest'
 import { labelText } from '../data/labels'
-import { toSvg } from '../data/svg'
+import { scaleStrokeWidths, toSvg } from '../data/svg'
 import { applySeo } from '../seo'
 import IconDetail from '../components/IconDetail.vue'
 import { locale, localizedPath, t } from '../i18n'
@@ -51,6 +51,33 @@ const RANGES: Record<ViewMode, { min: number, max: number, fallback: number, key
   grid: { min: 32, max: 96, fallback: 48, key: 'dyicons_tile_size_grid' },
 }
 
+// 描边宽度：以原始宽度为 1 倍做等比缩放，0.5–2 倍、0.25 一档
+const STROKE_KEY_PREFIX = 'dyicons_stroke_'
+const STROKE_MIN = 0.5
+const STROKE_MAX = 2
+const STROKE_STEP = 0.25
+
+/** 按套前缀读取描边偏好；与尺寸偏好分开存储，互不影响 */
+function readStroke(prefix?: string): number {
+  if (!prefix)
+    return 1
+  try {
+    const raw = Number(localStorage.getItem(STROKE_KEY_PREFIX + prefix))
+    if (!Number.isFinite(raw) || raw <= 0)
+      return 1
+    const clamped = Math.min(STROKE_MAX, Math.max(STROKE_MIN, raw))
+    return Math.round(clamped / STROKE_STEP) * STROKE_STEP
+  }
+  catch {
+    return 1
+  }
+}
+
+/** 0.5 / 1.25 这类倍数去掉多余的 0，输出到滑杆右侧；也用于 CSS 变量，保留 3 位以免小数宽度被截断 */
+function formatStroke(value: number) {
+  return String(Math.round(value * 1000) / 1000)
+}
+
 function readViewMode(): ViewMode {
   try {
     return localStorage.getItem(VIEW_KEY) === 'grid' ? 'grid' : 'list'
@@ -77,6 +104,7 @@ function readSize(mode: ViewMode): number {
 const viewMode = ref<ViewMode>(readViewMode())
 const listSize = ref(readSize('list'))
 const gridSize = ref(readSize('grid'))
+const strokeScale = ref(readStroke(initialSet?.prefix))
 
 const tileMin = computed(() => RANGES[viewMode.value].min)
 const tileMax = computed(() => RANGES[viewMode.value].max)
@@ -103,6 +131,47 @@ function persist(key: string, value: string) {
 watch(listSize, value => persist(RANGES.list.key, String(value)))
 watch(gridSize, value => persist(RANGES.grid.key, String(value)))
 watch(viewMode, value => persist(VIEW_KEY, value))
+
+// 描边：切换套时读取该套自己的偏好；拖动时写回该套的 key，不影响尺寸偏好
+watch(() => set.value?.prefix, (prefix) => {
+  strokeScale.value = readStroke(prefix)
+})
+watch(strokeScale, (value) => {
+  const prefix = set.value?.prefix
+  if (prefix)
+    persist(STROKE_KEY_PREFIX + prefix, String(value))
+})
+
+/** 套级描边标记：L1 的套信息先到（切换套时立即正确），L2 meta 作为兜底 */
+const strokeInfo = computed(() => set.value?.stroke ?? meta.value?.stroke)
+const canStroke = computed(() => !!strokeInfo.value)
+const strokeMode = computed(() => strokeInfo.value?.mode ?? 'single')
+/** 滑杆读数，例如 1×、1.5× */
+const strokeText = computed(() => `${formatStroke(strokeScale.value)}×`)
+/** 单一宽度套：CSS 变量直接给出当前绝对宽度，网格里不需要改 body */
+const strokeCssWidth = computed(() => {
+  const info = strokeInfo.value
+  if (!info || info.mode !== 'single')
+    return null
+  return formatStroke((info.widths[0] ?? 1) * strokeScale.value)
+})
+const gridStyle = computed(() => {
+  const style: Record<string, string> = { '--tile': `${tileSize.value}px` }
+  if (strokeCssWidth.value !== null)
+    style['--stroke-w'] = strokeCssWidth.value
+  return style
+})
+
+/** 多宽度套：逐元素按原始宽度等比缩放（解析结果有缓存），单一宽度套交给 CSS 变量 */
+function tileSvg(name: string) {
+  const icon = icons.value[name]
+  if (!icon)
+    return ''
+  const body = strokeMode.value === 'multi' && strokeScale.value !== 1
+    ? scaleStrokeWidths(icon.body, strokeScale.value)
+    : icon.body
+  return toSvg({ name, ...icon, body }, defaults.value, { size: 28 })
+}
 
 const viewModes: ViewMode[] = ['grid', 'list']
 
@@ -422,6 +491,22 @@ watch(() => [props.prefix, props.style], load)
             <output class="size-value" for="tile-size">{{ tileSize }}px</output>
           </div>
 
+          <div v-if="canStroke" class="size-control stroke-control">
+            <span class="size-label">{{ t('set.stroke') }}</span>
+            <input
+              id="stroke-width"
+              v-model.number="strokeScale"
+              class="size-range"
+              type="range"
+              :min="STROKE_MIN"
+              :max="STROKE_MAX"
+              :step="STROKE_STEP"
+              :aria-label="t('set.strokeAria', { min: STROKE_MIN, max: STROKE_MAX, step: STROKE_STEP })"
+              :aria-valuetext="t('set.strokeValue', { n: formatStroke(strokeScale) })"
+            >
+            <output class="size-value" for="stroke-width">{{ strokeText }}</output>
+          </div>
+
           <input
             v-model="query"
             class="search"
@@ -439,7 +524,11 @@ watch(() => [props.prefix, props.style], load)
 
       <div class="layout">
         <div class="grid-col">
-          <div class="grid" :class="{ 'view-grid': viewMode === 'grid' }" :style="{ '--tile': `${tileSize}px` }">
+          <div
+            class="grid"
+            :class="{ 'view-grid': viewMode === 'grid', 'stroke-css': canStroke && strokeMode === 'single' }"
+            :style="gridStyle"
+          >
             <template v-if="meta">
               <template v-for="group in groups" :key="group.slug || 'all'">
                 <h2 v-if="showHeadings" class="grid-group-title">
@@ -459,7 +548,7 @@ watch(() => [props.prefix, props.style], load)
                 >
                   <span
                     class="icon-box light"
-                    v-html="icons[name] ? toSvg({ name, ...icons[name] }, defaults, { size: 28 }) : ''"
+                    v-html="tileSvg(name)"
                   />
                   <span class="tile-name">{{ labelOf(name) }}</span>
                 </button>
@@ -478,6 +567,7 @@ watch(() => [props.prefix, props.style], load)
           :label="labelOf(selected.name)"
           :set="set"
           :defaults="defaults"
+          :stroke-scale="canStroke ? strokeScale : 1"
           @close="closeDetail"
         />
       </div>
